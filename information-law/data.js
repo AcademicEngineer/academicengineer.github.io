@@ -179,7 +179,7 @@ window.DB = {
    "jur": "jp",
    "kind": "政策文書",
    "name": "データ利活用基本方針",
-   "full": "データ利活用制度の在り方に関する基本方針（令和7年6月13日・デジタル行財政改革会議決定）",
+   "full": "データ利活用制度の在り方に関する基本方針（令和7年6月13日閣議決定・デジタル行財政改革会議決定）",
    "src": "https://www.cas.go.jp/jp/seisaku/digital_gyozaikaikaku/pdf/data_houshin_honbun.pdf"
   },
   {
@@ -5022,7 +5022,7 @@ window.DB = {
    "sec": "Ⅰ　文献（和文）",
    "text": "松下尚史「AIエージェントの実用化に向けた論点の整理――安全・プライバシー・責任をどう確保するか」JIPDECレポート，2026年4月22日．",
    "kind": "ref",
-   "url": "https://www.jipdec.or.jp/library/itreport/20260422jipdecreport.html（自律性",
+   "url": "https://www.jipdec.or.jp/library/itreport/20260422jipdecreport.html",
    "study": "s-matsushita"
   },
   {
@@ -5040,7 +5040,7 @@ window.DB = {
    "sec": "Ⅰ　文献（和文）",
    "text": "水町雅子「個人情報保護法2026年改正とAI統計特例解説 Part1―Part3」2026年5月28日，同月30日及び同年6月29日．",
    "kind": "ref",
-   "url": "https://www.mizu-machi.com/blog/category/work-update/（2026年9月23日最終確認",
+   "url": "https://www.mizu-machi.com/blog/category/work-update/",
    "study": "s-mizumachi"
   },
   {
@@ -5346,7 +5346,7 @@ window.DB = {
    "id": "b-055",
    "order": 55,
    "sec": "Ⅳ　判例",
-   "text": "Case C-582/14, Breyer v Bundesrepublik Deutschland, judgment of 19 October 2016, EU:C:2016:779．",
+   "text": "Case C-582/14, Breyer v Bundesrepublik Deutschland, judgment of 19 October 2016 (Second Chamber), EU:C:2016:779．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62014CJ0582",
    "case": "c-eu-breyer"
@@ -5355,7 +5355,7 @@ window.DB = {
    "id": "b-056",
    "order": 56,
    "sec": "Ⅳ　判例",
-   "text": "Case C-434/16, Nowak v Data Protection Commissioner, judgment of 20 December 2017, EU:C:2017:994．",
+   "text": "Case C-434/16, Nowak v Data Protection Commissioner, judgment of 20 December 2017 (Second Chamber), EU:C:2017:994．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0434",
    "case": "c-eu-nowak"
@@ -5364,7 +5364,7 @@ window.DB = {
    "id": "b-057",
    "order": 57,
    "sec": "Ⅳ　判例",
-   "text": "Case C-210/16, Wirtschaftsakademie Schleswig-Holstein, judgment of 5 June 2018, EU:C:2018:388．",
+   "text": "Case C-210/16, Wirtschaftsakademie Schleswig-Holstein, judgment of 5 June 2018 (Grand Chamber), EU:C:2018:388．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0210",
    "case": "c-eu-wirtschaft"
@@ -5373,7 +5373,7 @@ window.DB = {
    "id": "b-058",
    "order": 58,
    "sec": "Ⅳ　判例",
-   "text": "Case C-40/17, Fashion ID GmbH & Co. KG v Verbraucherzentrale NRW eV, judgment of 29 July 2019, EU:C:2019:629．",
+   "text": "Case C-40/17, Fashion ID GmbH & Co. KG v Verbraucherzentrale NRW eV, judgment of 29 July 2019 (Second Chamber), EU:C:2019:629．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0040",
    "case": "c-eu-fashionid"
@@ -5382,7 +5382,7 @@ window.DB = {
    "id": "b-059",
    "order": 59,
    "sec": "Ⅳ　判例",
-   "text": "Case C-184/20, OT v Vyriausioji tarnybinės etikos komisija, judgment of 1 August 2022, EU:C:2022:601．",
+   "text": "Case C-184/20, OT v Vyriausioji tarnybinės etikos komisija, judgment of 1 August 2022 (Grand Chamber), EU:C:2022:601．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0184",
    "case": "c-eu-ot"
@@ -5391,7 +5391,7 @@ window.DB = {
    "id": "b-060",
    "order": 60,
    "sec": "Ⅳ　判例",
-   "text": "Case C-77/21, Digi Távközlési és Szolgáltató Kft., judgment of 20 October 2022, EU:C:2022:805．",
+   "text": "Case C-77/21, Digi Távközlési és Szolgáltató Kft., judgment of 20 October 2022 (First Chamber), EU:C:2022:805．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0077",
    "case": "c-eu-digi"
@@ -5400,7 +5400,7 @@ window.DB = {
    "id": "b-061",
    "order": 61,
    "sec": "Ⅳ　判例",
-   "text": "Case C-487/21, Österreichische Datenschutzbehörde and CRIF, judgment of 4 May 2023, EU:C:2023:369．",
+   "text": "Case C-487/21, Österreichische Datenschutzbehörde and CRIF, judgment of 4 May 2023 (First Chamber), EU:C:2023:369．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0487"
   },
@@ -5408,7 +5408,7 @@ window.DB = {
    "id": "b-062",
    "order": 62,
    "sec": "Ⅳ　判例",
-   "text": "Case C-252/21, Meta Platforms Inc. and Others v Bundeskartellamt, judgment of 4 July 2023, EU:C:2023:537．",
+   "text": "Case C-252/21, Meta Platforms Inc. and Others v Bundeskartellamt, judgment of 4 July 2023 (Grand Chamber), EU:C:2023:537．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0252",
    "case": "c-eu-meta"
@@ -5417,7 +5417,7 @@ window.DB = {
    "id": "b-063",
    "order": 63,
    "sec": "Ⅳ　判例",
-   "text": "Case C-807/21, Deutsche Wohnen SE v Staatsanwaltschaft Berlin, judgment of 5 December 2023, EU:C:2023:950．",
+   "text": "Case C-807/21, Deutsche Wohnen SE v Staatsanwaltschaft Berlin, judgment of 5 December 2023 (Grand Chamber), EU:C:2023:950．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0807",
    "case": "c-eu-deutschewohnen"
@@ -5426,7 +5426,7 @@ window.DB = {
    "id": "b-064",
    "order": 64,
    "sec": "Ⅳ　判例",
-   "text": "Case C-634/21, SCHUFA Holding and Others (Scoring), judgment of 7 December 2023, EU:C:2023:957．",
+   "text": "Case C-634/21, SCHUFA Holding and Others (Scoring), judgment of 7 December 2023 (First Chamber), EU:C:2023:957．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634",
    "case": "c-eu-schufa"
@@ -5435,7 +5435,7 @@ window.DB = {
    "id": "b-065",
    "order": 65,
    "sec": "Ⅳ　判例",
-   "text": "Case C-203/22, Dun & Bradstreet Austria, judgment of 27 February 2025, EU:C:2025:117．",
+   "text": "Case C-203/22, Dun & Bradstreet Austria, judgment of 27 February 2025 (First Chamber), EU:C:2025:117．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203",
    "case": "c-eu-dun"
@@ -5444,7 +5444,7 @@ window.DB = {
    "id": "b-066",
    "order": 66,
    "sec": "Ⅳ　判例",
-   "text": "Case C-413/23 P, EDPS v SRB, judgment of 4 September 2025, EU:C:2025:645．",
+   "text": "Case C-413/23 P, EDPS v SRB, judgment of 4 September 2025 (First Chamber), EU:C:2025:645．",
    "kind": "ref",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0413",
    "case": "c-eu-srb"
@@ -5528,7 +5528,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「匿名加工情報に関する委員会規則等の方向性について」資料2．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/280603_siryou2.pdf（規則は一般的な加工手法その他最低限の規律を定め"
+   "url": "https://www.ppc.go.jp/files/pdf/280603_siryou2.pdf"
   },
   {
    "id": "b-077",
@@ -5536,7 +5536,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」2023年6月2日．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/news/press/2023/230602kouhou/（2026年9月30日最終確認"
+   "url": "https://www.ppc.go.jp/news/press/2023/230602kouhou/"
   },
   {
    "id": "b-078",
@@ -5574,7 +5574,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律等の一部を改正する法律 政令・規則・ガイドライン等の整備に関する今後の進め方について」第368回個人情報保護委員会，2026年9月9日．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "url": "https://www.ppc.go.jp/files/pdf/260909_kongonosusumekatanitsuite.pdf"
   },
   {
    "id": "b-083",
@@ -5597,7 +5597,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「「個人情報の保護に関する法律等の一部を改正する法律」の成立を受けた個人情報保護委員会の今後の取組（案）について」資料1，2026年7月31日．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "url": "https://www.ppc.go.jp/files/pdf/260731_kongonotorikumi.pdf"
   },
   {
    "id": "b-086",
@@ -5605,15 +5605,15 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則等で定める事項の全体像（案）について」第366回個人情報保護委員会 資料1，2026年8月26日．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "url": "https://www.ppc.go.jp/files/pdf/260826_shiryou-1.pdf"
   },
   {
    "id": "b-087",
    "order": 87,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
-   "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則の整備に向けた基本的な考え方について①（適正なデータ利活用の推進，リスクに適切に対応した規律①）」第369回個人情報保護委員会，2026年9月16日．",
+   "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則の整備に向けた基本的な考え方（案）について①（適正なデータ利活用の推進，リスクに適切に対応した規律①）」第369回個人情報保護委員会 資料1，2026年9月16日．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "url": "https://www.ppc.go.jp/files/pdf/260916_kihonntekinakanngaekatanitsuite_1.pdf"
   },
   {
    "id": "b-088",
@@ -5621,7 +5621,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則の整備に向けた基本的な考え方（案）について②（適正なデータ利活用の推進，リスクに適切に対応した規律②）」第370回個人情報保護委員会 資料1，2026年10月1日．",
    "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "url": "https://www.ppc.go.jp/files/pdf/261001_shiryou-1.pdf"
   },
   {
    "id": "b-089",
@@ -5634,7 +5634,7 @@ window.DB = {
    "id": "b-090",
    "order": 90,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
-   "text": "文部科学省「教育データの利活用に係る留意事項 第4版」2026年4月．",
+   "text": "文部科学省「教育データの利活用に係る留意事項【公立学校編】（第4版）」2026年4月．",
    "kind": "ref",
    "url": "https://www.mext.go.jp/a_menu/other/data_00007.htm"
   },
@@ -5663,7 +5663,7 @@ window.DB = {
    "id": "b-094",
    "order": 94,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
-   "text": "デジタル行財政改革会議「データ利活用制度の在り方に関する基本方針」2025年6月13日（同日，「デジタル社会の実現に向けた重点計画」の一部として閣議決定）．",
+   "text": "デジタル行財政改革会議「データ利活用制度の在り方に関する基本方針」2025年6月13日（閣議決定及びデジタル行財政改革会議決定）．",
    "kind": "ref"
   },
   {
@@ -5680,7 +5680,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "総務省政策統括官（統計基準担当）「匿名データの作成・提供に関するガイドライン」平成21年2月17日決定，令和6年11月21日最終改正．",
    "kind": "ref",
-   "url": "https://www.soumu.go.jp/main_content/000806227.pdf（識別情報の削除"
+   "url": "https://www.soumu.go.jp/main_content/000806227.pdf"
   },
   {
    "id": "b-097",
@@ -5688,7 +5688,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "「人工知能基本計画〜日本ＡＸ，より強く，より豊かに〜」令和8年7月14日閣議決定（第Ⅱ期）．",
    "kind": "ref",
-   "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html（2026年10月2日最終確認"
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html"
   },
   {
    "id": "b-098",
@@ -5696,15 +5696,15 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "中央教育審議会「我が国の「知の総和」向上の未来像〜高等教育システムの再構築〜（答申）」中教審第255号，令和7年2月21日．",
    "kind": "ref",
-   "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/1420275_00014.htm（2026年10月2日最終確認"
+   "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/1420275_00014.htm"
   },
   {
    "id": "b-099",
    "order": 99,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
-   "text": "日本学術会議 心理学・教育学委員会・情報学委員会合同 教育データ利活用分科会「教育のデジタル化を踏まえた学習データの利活用に関する提言――エビデンスに基づく教育に向けて」令和2年9月30日．",
+   "text": "日本学術会議 心理学・教育学委員会・情報学委員会合同 教育データ利活用分科会「教育のデジタル化を踏まえた学習データの利活用に関する提言――エビデンスに基づく教育に向けて――」令和2年9月30日．",
    "kind": "ref",
-   "url": "https://www.scj.go.jp/ja/info/kohyo/pdf/kohyo-24-t299-1.pdf（2026年10月2日最終確認"
+   "url": "https://www.scj.go.jp/ja/info/kohyo/pdf/kohyo-24-t299-1.pdf"
   },
   {
    "id": "b-100",
@@ -5712,7 +5712,7 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "日本学術会議 心理学・教育学委員会・情報学委員会合同 教育データ利活用分科会「教育データの利活用のさらなる促進に向けて」（見解）令和8年7月30日．",
    "kind": "ref",
-   "url": "https://www.scj.go.jp/ja/info/kohyo/pdf/kohyo-24-t299-1.pdf（2026年10月2日最終確認"
+   "url": "https://www.scj.go.jp/ja/info/kohyo/pdf/kohyo-24-t299-1.pdf"
   },
   {
    "id": "b-101",
@@ -5720,13 +5720,13 @@ window.DB = {
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "国立情報学研究所 匿名加工情報に関する技術検討ワーキンググループ「匿名加工情報の適正な加工の方法に関する報告書」2017年2月21日．",
    "kind": "ref",
-   "url": "https://www.nii.ac.jp/research/reports/pd/report-kihon-20170221.pdf（参照情報の入手容易性と照合容易性による多要素のリスク評価"
+   "url": "https://www.nii.ac.jp/research/reports/pd/report-kihon-20170221.pdf"
   },
   {
    "id": "b-102",
    "order": 102,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
-   "text": "独立行政法人大学改革支援・学位授与機構「高等教育に関する質保証関係用語集」．",
+   "text": "独立行政法人大学改革支援・学位授与機構「高等教育に関する質保証関係用語集」第5版，2021年8月．",
    "kind": "ref"
   },
   {
@@ -5755,16 +5755,14 @@ window.DB = {
    "order": 106,
    "sec": "Ⅵ　国会関係資料",
    "text": "衆議院 地域活性化・こども政策・デジタル社会形成に関する特別委員会「個人情報の保護に関する法律等の一部を改正する法律案に対する附帯決議」2026年5月21日．",
-   "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "kind": "ref"
   },
   {
    "id": "b-107",
    "order": 107,
    "sec": "Ⅵ　国会関係資料",
    "text": "参議院 デジタル社会の形成及び人工知能の活用等に関する特別委員会「個人情報の保護に関する法律等の一部を改正する法律案に対する附帯決議」2026年7月8日．",
-   "kind": "ref",
-   "url": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf"
+   "kind": "ref"
   },
   {
    "id": "b-108",
@@ -5801,7 +5799,7 @@ window.DB = {
    "id": "b-112",
    "order": 112,
    "sec": "Ⅶ　団体・学会等の資料",
-   "text": "麻布大学「インスティテューショナル・リサーチに関する規程」．",
+   "text": "麻布大学「麻布大学におけるインスティテューショナル・リサーチに関する規程」令和2年9月28日制定（令和7年6月17日改正，令和7年7月1日施行）．",
    "kind": "ref"
   },
   {
@@ -5871,7 +5869,7 @@ window.DB = {
    "id": "b-121",
    "order": 121,
    "sec": "Ⅷ　外国法令・政策文書等",
-   "text": "European Data Protection Board, Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models, 17 December 2024.",
+   "text": "European Data Protection Board, Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models, 17 December 2024.",
    "kind": "ref",
    "url": "https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf"
   },
@@ -5881,7 +5879,7 @@ window.DB = {
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, AI Act Service Desk, “Annex III” 及び “How are AI agents addressed within the AI Act?”.",
    "kind": "ref",
-   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-are-ai-agents-addressed-within-ai-act-0（2026年9月30日最終確認"
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-are-ai-agents-addressed-within-ai-act-0"
   },
   {
    "id": "b-123",
@@ -5976,7 +5974,7 @@ window.DB = {
    "id": "b-135",
    "order": 135,
    "sec": "Ⅷ　外国法令・政策文書等",
-   "text": "U.S. Department of Education, Privacy Technical Assistance Center, What Constitutes De-identified Records and Information.",
+   "text": "U.S. Department of Education, Privacy Technical Assistance Center, What constitutes de-identified records and information?（同センターのFAQ）.",
    "kind": "ref"
   },
   {
@@ -5998,7 +5996,7 @@ window.DB = {
    "id": "b-138",
    "order": 138,
    "sec": "Ⅷ　外国法令・政策文書等",
-   "text": "개인정보 보호법（個人情報保護法）2020年2月4日改正，同年8月5日施行．",
+   "text": "개인정보 보호법（個人情報保護法）법률 제16930호（2020年2月4日改正，同年8月5日施行）．",
    "kind": "ref"
   },
   {
