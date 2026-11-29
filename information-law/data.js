@@ -135,6 +135,14 @@ window.DB = {
    "src": "https://laws.e-gov.go.jp/law/415AC0000000057"
   },
   {
+   "id": "jp-bangou",
+   "jur": "jp",
+   "kind": "法律",
+   "name": "番号法",
+   "full": "行政手続における特定の個人を識別するための番号の利用等に関する法律（平成25年法律第27号）。個人情報保護法の特例を定める（30条）。本データベースでは、個人情報の取扱い一般ではなく特定個人情報に限って法律上の事前評価（28条の特定個人情報保護評価）が制度化されている例として参照する。",
+   "src": "https://laws.e-gov.go.jp/law/425AC0000000027"
+  },
+  {
    "id": "jp-rule",
    "jur": "jp",
    "kind": "規則",
@@ -374,7 +382,7 @@ window.DB = {
    "id": "erase",
    "label": "削除・利用停止とモデルへの反映",
    "q": "本人の請求が、学習済みモデルに取り込まれた影響にまで及ぶか。",
-   "compare": "学習済みモデルに取り込まれた影響に請求が及ぶかは、いずれの法域でも未解決である。日本35条、GDPR17条、UK GDPR17条はいずれも「個人データ」を対象とするため、モデル内部のパラメータに直接は届かない。米国は、20 U.S.C. §1232g(a)(2)が、記録が不正確・誤解を招く又はプライバシー権を侵害する場合に、聴聞を通じて内容を争い「correction or deletion」（訂正又は削除）の機会を与えることを連邦資金の交付条件とする（手続は34 C.F.R. §99.20〜§99.22）。もっともこれは記録の正確性を争うための削除であり、GDPR17条型の一般的な消去権ではない。韓国は28条の7により仮名情報について35条等の適用自体を外すため、権利行使の入口が閉じている。"
+   "compare": "学習済みモデルに取り込まれた影響に請求が及ぶかは、いずれの法域でも未解決である。日本35条、GDPR17条、UK GDPR17条はいずれも「個人データ」を対象とする。もっとも日本法について、モデルが保有個人データに当たらないと断定できるわけではない。モデルの出力又は他の情報との照合による識別可能性、特定の個人情報を検索できるよう体系的に構成されているか（16条1項1号）、事業者が開示・訂正等・利用停止等を行う権限を有するか（16条4項）を個別に評価すべきであり、抽出可能性が低いことは識別可能性に関する一つの手がかりにとどまる。該当する場合でも、個々の学習データの寄与を選択的に除去する手法は確立しておらず、履行可能性は別の水準の問題として残る。米国は、20 U.S.C. §1232g(a)(2)が、記録が不正確・誤解を招く又はプライバシー権を侵害する場合に、聴聞を通じて内容を争い「correction or deletion」（訂正又は削除）の機会を与えることを連邦資金の交付条件とする（手続は34 C.F.R. §99.20〜§99.22）。もっともこれは記録の正確性を争うための削除であり、GDPR17条型の一般的な消去権ではない。韓国は28条の7により仮名情報について35条等の適用自体を外すため、権利行使の入口が閉じている。"
   },
   {
    "id": "enforce",
@@ -386,13 +394,13 @@ window.DB = {
    "id": "infra",
    "label": "データ共用基盤・データスペース",
    "q": "データが流れる「場」そのものを規律する法律があるか。仲介者の中立性義務はあるか。",
-   "compare": "データが流れる場そのものを規律する法を持つのはEUのみであり、基盤法（データガバナンス法・データ法）と分野別法（EHDS）の二層構造をとる。ただしEUも教育・スキル分野には法律を置いていない。韓国は28条の3の結合専門機関による事前審査型の仕組みを持つ。日本はデータ利活用制度の在り方に関する基本方針が「データ仲介者」を定義し制度検討を予告する段階で、仲介者に課すべき義務の内容はまだ示されていない。"
+   "compare": "データが流れる場そのものを規律する法を持つのはEUのみであり、基盤法（データガバナンス法・データ法）と分野別法（EHDS）の二層構造をとる。ただしEUも教育・スキル分野には法律を置いていない。韓国は28条の3の結合専門機関による事前審査型の仕組みを持つ。日本はデータ利活用制度の在り方に関する基本方針が「データ仲介者」を定義し制度検討を予告する段階で、仲介者に課すべき義務の内容はまだ示されていない。もっとも、令和8年法律第57号による改正後の情報通信技術を活用した行政の推進等に関する法律（デジタル行政推進法）が、国等データ活用事業計画の認定という形式で場への参加を審査する制度を新設した（改正後26条から34条まで）。内閣総理大臣が国等データ活用事業指針を定め（26条1項）、主務大臣（当該事業を所管する大臣及び内閣総理大臣。37条1項）が計画を認定し（27条1項）、認定をしようとする場合において当該事業において用いられるデータに個人情報保護法2条1項の個人情報が含まれるときは、個人情報保護委員会に協議しなければならない（27条6項）。対象は、国の行政機関等の保有するデータを活用する同機関等以外の者の事業のうち、手続等に関連する民間事業者の業務の処理が改善されることを通じて国民の利便性の向上が図られるものに限られ（26条1項）、大学間の教育データの共用を直接に規律するものではない。施行期日は公布から1年6月以内の政令日で、政令は未公布である（附則1条）。"
   },
   {
    "id": "minor",
    "label": "未成年・在学関係",
    "q": "未成年の学習者や在学関係に固有の規律があるか。",
-   "compare": "子どもの同意年齢を法律で定めるのはEU（16歳、加盟国は13歳まで引下げ可）、英国（13歳）、米国COPPA（13歳未満）、韓国（14歳未満）である。日本は現行法に年齢の定めを持たずガイドラインが法定代理人の同意に言及するにとどまるが、令和8年改正（未施行）は40条の2に「十六歳未満の者の個人情報等の取扱いに関する読替規定」を、35条9項に十六歳未満の本人による請求権を置き、58条の3に未成年者の最善の利益を優先して考慮する責務を定める。米国FERPAは18歳に達し又は高等教育機関に在学することで権利が学生本人に移る点が特徴で（§1232g(d)）、高等教育を扱う場合はこの移転規定が起点になる。"
+   "compare": "子どもの同意年齢を法律で定めるのはEU（16歳、加盟国は13歳まで引下げ可）、英国（13歳）、米国COPPA（13歳未満）、韓国（14歳未満）である。日本は現行法に年齢の定めを持たずガイドラインが法定代理人の同意に言及するにとどまるが、令和8年改正（未施行）は40条の2に「十六歳未満の者の個人情報等の取扱いに関する読替規定」を、35条9項に十六歳未満の本人による請求権を置き、58条の3に未成年者の最善の利益を優先して考慮する責務を定める。米国FERPAは18歳に達し又は高等教育機関に在学することで権利が学生本人に移る点が特徴で（§1232g(d)、34 C.F.R. §99.5）、高等教育を扱う場合はこの移転規定が起点になる。なお日本では、未成年者一般についての最善の利益を踏まえた措置の努力義務と、十六歳未満を対象とする読替え・請求の特則とを区別する必要があり、かつ責務と本人請求の根拠条文が設置形態によって分かれる。私立大学は58条の3第1項と35条（十六歳未満の特則は同条9項・10項）。規律移行法人及び公立大学法人は、58条1項の適用除外の範囲に58条の3が含まれないため同項の責務が及び、請求は98条以下（125条2項・3項による適用と読替え）。地方公共団体が直接運営する大学の大学運営業務は、58条2項1号により58条の3第1項が適用される一方、125条1項の適用除外により当該取扱いに125条の2は適用されず、請求は98条以下（同条1項・3項による適用と読替え）。地方公共団体の機関等が公的部門の規律の下で行う取扱いは、125条の2第1項が責務を定め、十六歳未満に関する読替えは71条の3による。"
   },
   {
    "id": "vendor",
@@ -779,7 +787,7 @@ window.DB = {
     "jp-appi-58",
     "jp-appi-125"
    ],
-   "summary": "35条の利用停止等請求は保有個人データを対象とし、学習済みモデルに反映された影響には届かない。"
+   "summary": "35条の利用停止等請求は保有個人データを対象とする。モデルが保有個人データに当たるかは、出力又は照合による識別可能性、検索できるよう体系的に構成されているか（16条1項1号）、事業者の権限（16条4項）を個別に評価すべきであり、抽出可能性の低さだけで否定されるものではない。該当する場合でも、個々の学習データの寄与を選択的に除去する手法は確立していない。なお35条は、規律移行法人及び公立大学法人については58条1項により、地方公共団体の機関が大学を運営する業務については同条2項により適用されず、請求の根拠は98条（125条による適用と読替え）となる。"
   },
   {
    "axis": "erase",
@@ -2845,6 +2853,18 @@ window.DB = {
    "full": "34 C.F.R. § 99.67 How does the Secretary enforce decisions?\n(a) If an educational agency or institution or other recipient of Department funds under any program administered by the Secretary does not comply during the period of time set under § 99.66(c), the Secretary may take any legally available enforcement action in accordance with the Act, including, but not limited to, the following enforcement actions available in accordance with part D of the General Education Provisions Act—\n(1) Withhold further payments under any applicable program;\n(2) Issue a complaint to compel compliance through a cease and desist order; or\n(3) Terminate eligibility to receive funding under any applicable program.\n(b) If, after an investigation under § 99.66, the Secretary finds that an educational agency or institution, other recipient, or third party has complied voluntarily with the Act or this part, the Secretary provides the complainant and the agency or institution, other recipient, or third party with written notice of the decision and the basis for the decision.\n(c) If the Office finds that a third party, outside the educational agency or institution, violates § 99.31(a)(6)(iii)(B), then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the violation of § 99.31(a)(6)(iii)(B) access to personally identifiable information from education records for at least five years.\n(d) If the Office finds that a State or local educational authority, a Federal agency headed by an official listed in § 99.31(a)(3), or an authorized representative of a State or local educational authority or a Federal agency headed by an official listed in § 99.31(a)(3), improperly rediscloses personally identifiable information from education records, then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the improper redisclosure access to personally identifiable information from education records for at least five years.\n(e) If the Office finds that a third party, outside the educational agency or institution, improperly rediscloses personally identifiable information from education records in violation of § 99.33 or fails to provide the notification required under § 99.33(b)(2), then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the violation access to personally identifiable information from education records for at least five years.\n\n[76 FR 75643, Dec. 2, 2011]",
    "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-E/section-99.67",
    "text": "執行手段は連邦資金の停止に限られない。(a)は「any legally available enforcement action ... including, but not limited to」として、支払の留保、cease and desist orderに向けたcomplaintの発付、受給資格の打切りを例示列挙する。(c)(d)(e)は、一定の違反について、情報の出元である教育機関が当該第三者に5年以上アクセスを認めてはならないとする（法律上の根拠は20 U.S.C. §1232g(b)(4)(B)）。"
+  },
+  {
+   "id": "jp-bangou-28",
+   "inst": "jp-bangou",
+   "cite": "番号法28条",
+   "title": "特定個人情報保護評価",
+   "axes": [],
+   "status": "explicit",
+   "verified": true,
+   "full": "（特定個人情報保護評価）\n第二十八条　行政機関の長等は、特定個人情報ファイル（専ら当該行政機関の長等の職員又は職員であった者の人事、給与又は福利厚生に関する事項を記録するものその他の個人情報保護委員会規則で定めるものを除く。以下この条において同じ。）を保有しようとするときは、当該特定個人情報ファイルを保有する前に、個人情報保護委員会規則で定めるところにより、次に掲げる事項を評価した結果を記載した書面（以下この条において「評価書」という。）を公示し、広く国民の意見を求めるものとする。当該特定個人情報ファイルについて、個人情報保護委員会規則で定める重要な変更を加えようとするときも、同様とする。\n　一　特定個人情報ファイルを取り扱う事務に従事する者の数\n　二　特定個人情報ファイルに記録されることとなる特定個人情報の量\n　三　行政機関の長等における過去の個人情報ファイルの取扱いの状況\n　四　特定個人情報ファイルを取り扱う事務の概要\n　五　特定個人情報ファイルを取り扱うために使用する電子情報処理組織の仕組み及び電子計算機処理等の方式\n　六　特定個人情報ファイルに記録された特定個人情報を保護するための措置\n　七　前各号に掲げるもののほか、個人情報保護委員会規則で定める事項\n２　前項前段の場合において、行政機関の長等は、個人情報保護委員会規則で定めるところにより、同項前段の規定により得られた意見を十分考慮した上で評価書に必要な見直しを行った後に、当該評価書に記載された特定個人情報ファイルの取扱いについて委員会の承認を受けるものとする。当該特定個人情報ファイルについて、個人情報保護委員会規則で定める重要な変更を加えようとするときも、同様とする。\n３　委員会は、評価書の内容、第三十五条第一項の規定により得た情報その他の情報から判断して、当該評価書に記載された特定個人情報ファイルの取扱いが指針に適合していると認められる場合でなければ、前項の承認をしてはならない。",
+   "src": "https://laws.e-gov.go.jp/law/425AC0000000027",
+   "text": "特定個人情報ファイルを保有しようとするときに、評価書の公示と国民の意見聴取（1項）及び個人情報保護委員会の承認（2項）を求める。もっとも同条の委任を受けた特定個人情報保護評価指針は、対象人数等に応じて基礎項目評価・重点項目評価・全項目評価を区分し（指針第5の2のしきい値判断）、公示・意見聴取と委員会の承認がそろって要求されるのは行政機関等の全項目評価に限る。地方公共団体等の全項目評価では、委員会の承認に代えて、規則7条4項に基づき個人情報の保護に関する学識経験のある者を含む合議制の機関の意見を聴くこととされ、指針はこれを第三者点検と呼ぶ。基礎項目評価・重点項目評価は委員会への提出と公表のみで足りる。"
   }
  ],
  "glossary": [
