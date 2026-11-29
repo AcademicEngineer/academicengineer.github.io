@@ -131,7 +131,7 @@ window.DB = {
    "jur": "jp",
    "kind": "法律",
    "name": "個人情報保護法",
-   "full": "個人情報の保護に関する法律（平成15年法律第57号）。現行在効版は令和8年法律第62号による改正後（令和8年11月2日施行）。令和8年法律第56号（2026年7月17日公布）は未施行で、施行予定日は2027年1月17日及び2028年7月16日の二段階",
+   "full": "個人情報の保護に関する法律（平成15年法律第57号）。現行在効版は令和8年法律第62号による改正後（令和8年11月2日施行）。令和8年法律第56号（2026年7月17日公布）は未施行。附則1条3号に掲げる規定は公布後6か月（2027年1月17日）から施行され、統計作成等の特例を含むその他の規定は、公布の日から起算して2年を超えない範囲内において政令で定める日から施行される（政令はまだ定められていない）",
    "src": "https://laws.e-gov.go.jp/law/415AC0000000057"
   },
   {
@@ -344,7 +344,7 @@ window.DB = {
    "id": "exit",
    "label": "出口規制（成果物の個別決定への不使用）",
    "q": "統計・研究目的で作られた成果物を、特定個人への措置・決定に使うことを禁じているか。",
-   "compare": "成果物を特定個人への措置・決定に用いることを禁じる出口規制を明文で持つのはEU（GDPR前文162、EHDS54条）と英国（UK GDPR84C条3項）である。韓国は識別目的の処理禁止（28条の5）にとどまり、識別せずに個別決定へ用いる場合を捉えない。日本には対応する規定がなく、19条の不適正利用の禁止で代替するほかないが、同条は違法又は不当な行為を助長し又は誘発するおそれを要する。"
+   "compare": "成果物を特定個人への措置・決定に用いることを本文の条文で禁じるのは英国（UK GDPR84C条3項）と、医療分野に適用されるEHDS54条である。GDPR前文162は同じ内容を述べるが前文であり、89条1項の「適切な保障措置」の解釈上の手がかりという位置付けにとどまる。韓国は識別目的の処理禁止（28条の5）にとどまり、識別せずに個別決定へ用いる場合を捉えない。日本の令和8年改正は、特例で取り扱う情報及びその複製・加工物について、18条にかかわらず所定の行為に必要な範囲を超える取扱いを禁じ（30条の2第4項・9項）、27条・28条・31条にかかわらず再提供を制限する（同条10項・11項）。もっともこれらは特例の対象となった情報それ自体に課される制限であって、真に非個人的な成果物を特定個人への措置・決定に転用することを一般的に禁じる規定ではない。後者については19条の不適正利用の禁止で代替するほかないが、同条は違法又は不当な行為を助長し又は誘発するおそれを要する。"
   },
   {
    "id": "auto",
@@ -374,13 +374,13 @@ window.DB = {
    "id": "erase",
    "label": "削除・利用停止とモデルへの反映",
    "q": "本人の請求が、学習済みモデルに取り込まれた影響にまで及ぶか。",
-   "compare": "学習済みモデルに取り込まれた影響に請求が及ぶかは、いずれの法域でも未解決である。日本35条、GDPR17条、UK GDPR17条はいずれも「個人データ」を対象とするため、モデル内部のパラメータに直接は届かない。米国は訂正請求（§1232g(a)(2)）を置くのみで削除請求権がない。韓国は28条の7により仮名情報について35条等の適用自体を外すため、権利行使の入口が閉じている。"
+   "compare": "学習済みモデルに取り込まれた影響に請求が及ぶかは、いずれの法域でも未解決である。日本35条、GDPR17条、UK GDPR17条はいずれも「個人データ」を対象とするため、モデル内部のパラメータに直接は届かない。米国は、20 U.S.C. §1232g(a)(2)が、記録が不正確・誤解を招く又はプライバシー権を侵害する場合に、聴聞を通じて内容を争い「correction or deletion」（訂正又は削除）の機会を与えることを連邦資金の交付条件とする（手続は34 C.F.R. §99.20〜§99.22）。もっともこれは記録の正確性を争うための削除であり、GDPR17条型の一般的な消去権ではない。韓国は28条の7により仮名情報について35条等の適用自体を外すため、権利行使の入口が閉じている。"
   },
   {
    "id": "enforce",
    "label": "監督・執行",
    "q": "違反に対してどんな手段があるか。非営利の教育機関に実効性があるか。",
-   "compare": "金銭的制裁はEU（83条・最大2000万ユーロ又は全世界年間売上高の4%）、韓国（64条の2・全体売上高の3%）、英国（DPA 2018 Part 6）が備え、日本も令和8年改正で課徴金（148条の3以下）を新設した。ただし日本の算定は違反行為によって得られた財産的利益に紐づくため、収益を生まない非営利の教育機関には働きにくい。韓国が売上高のない場合に20億ウォンという定額の受け皿を置くのと対照的である。米国は連邦資金の停止のみで、私訴権は否定されている。"
+   "compare": "金銭的制裁はEU（83条・最大2000万ユーロ又は全世界年間売上高の4%）、韓国（64条の2・全体売上高の3%）、英国（DPA 2018 Part 6）が備え、日本も令和8年改正で課徴金（148条の3以下）を新設した。ただし日本の算定は違反行為によって得られた財産的利益に紐づくため、収益を生まない非営利の教育機関には働きにくい。韓国が売上高のない場合に20億ウォンという定額の受け皿を置くのと対照的である。米国は、20 U.S.C. §1232g(f)(g)が長官に執行権限と調査・審査組織の設置を義務づけ、34 C.F.R. §99.67(a)が「any legally available enforcement action ... including, but not limited to」として、支払の留保、遵守を強制するためのcomplaintの発付（cease and desist order）、受給資格の打切りを例示列挙する。さらに同条(c)(d)(e)は、研究目的開示条件違反（§99.31(a)(6)(iii)(B)）、州・地方教育当局等による不適切な再開示、第三者の§99.33違反について、情報の出元である教育機関が当該第三者に5年以上アクセスを認めてはならないと定める（法律上の根拠は§1232g(b)(4)(B)）。資金打切りは、自主的手段では遵守を確保できないと長官が判断した場合に限られる（§1232g(f)）。Gonzaga判決は、FERPAの非開示規定について42 U.S.C. §1983により執行可能な個人の権利の創設を否定した。"
   },
   {
    "id": "infra",
@@ -398,7 +398,7 @@ window.DB = {
    "id": "vendor",
    "label": "委託・第三者提供（AIベンダーへの提供）",
    "q": "大学が外部のAI事業者にデータを渡すとき、どの枠組みで処理されるか。委託と第三者提供はどう分かれるか。",
-   "compare": "日本は委託と第三者提供を区別し、27条5項1号により委託に伴う提供は第三者提供にあたらないとする独自の構造をとる。EU・英国・韓国にこの区別はなく、管理者と処理者の関係（GDPR28条）又は業務委託（PIPA26条）として一元的に処理される。米国には委託概念がなく、外部事業者を34 C.F.R. §99.31(a)(1)のschool officialに含める運用で処理する。AIベンダーへの提供がどの枠に入るかは、この構造の違いに左右される。"
+   "compare": "日本は委託と第三者提供を区別し、27条5項1号により委託に伴う提供は第三者提供にあたらないとする。委託と第三者提供の区別は日本法固有ではない。EU・英国は、処理の目的及び手段を決定するcontroller（GDPR4条7号）と、controllerのために処理するprocessor（同8号）を地位概念として区別し、28条1項が実体要件、3項が契約による規律を課し、目的・手段を自ら決定したprocessorは当該処理につきcontrollerとみなされる（10項）。韓国PIPAは、第三者提供を第3章第1節の17条（同意等を要件）で、処理委託を同章第2節の26条（文書化・委託内容と受託者の公開・受託者の教育監督・再委託への同意・受託者への各条準用）で、別個に規律する。米国FERPAも、外部委託先をschool officialとして扱う規定を置き、①本来は職員が行うinstitutional service or functionの遂行、②教育記録の利用・保管につき学校のdirect control下にあること、③§99.33(a)の再開示制限の適用を受けることを条件とする（34 C.F.R. §99.31(a)(1)(i)(B)）。したがって差異は区別の有無ではなく、区別の立て方（地位概念か、提供と委託という行為類型か、同意免除事由の一類型か）にある。AIベンダーへの提供がどの枠に入るかは、この構造の違いに左右される。"
   },
   {
    "id": "transfer",
@@ -483,9 +483,10 @@ window.DB = {
     "jp-appi-18-3",
     "jp-mirai-57",
     "jp-appi-30-2",
-    "jp-appi-31-3"
+    "jp-appi-31-3",
+    "jp-appi-72-3"
    ],
-   "summary": "令和8年改正が2条13項に「統計作成等」を定義し、同意なしの取得・提供を可能にした。もっとも委員会規則に委ねられているのは「個人の権利利益を害するおそれが少ないもの」の部分であり、大量の情報であること、解析を行うこと、成果物が個人に関する情報でないことは法律自身が定める。30条の2は、取り扱う目的の全部が統計作成等目的であることを要求する。"
+   "summary": "令和8年改正が2条13項に「統計作成等」を定義し、同意によらない取得・提供の経路を設けた（本法は未施行。統計作成等の特例の施行日はまだ政令で定められていない）。取得の特例（30条の2第1項）の対象は「現に公開されている要配慮個人情報」に限られ、個人情報一般の同意なし取得を認めるものではない。提供の特例（同条5項）は提供先・公表・書面合意を要する。もっとも委員会規則に委ねられているのは「個人の権利利益を害するおそれが少ないもの」の部分であり、大量の情報であること、解析を行うこと、成果物が個人に関する情報でないことは法律自身が定める。30条の2は、取り扱う目的の全部が統計作成等目的であることを要求する。"
   },
   {
    "axis": "stat",
@@ -534,7 +535,7 @@ window.DB = {
    "refs": [
     "jp-appi-19"
    ],
-   "summary": "成果物を特定個人への措置・決定に用いることを禁じる規定がない。19条の不適正利用禁止は「違法又は不当な行為を助長・誘発するおそれ」を要し、ハードルが高い。"
+   "summary": "特例で取り扱う情報及びその複製・加工物については、18条にかかわらず所定の行為に必要な範囲を超える取扱いが禁じられ（30条の2第4項・9項）、再提供も制限される（同条10項・11項）。もっとも、真に非個人的な成果物を特定個人への措置・決定に用いることを一般的に禁じる規定はない。19条の不適正利用禁止は「違法又は不当な行為を助長・誘発するおそれ」を要し、ハードルが高い。"
   },
   {
    "axis": "exit",
@@ -544,7 +545,7 @@ window.DB = {
     "eu-gdpr-r162",
     "eu-ehds-54"
    ],
-   "summary": "GDPR前文162が統計処理の結果を特定個人に関する措置・決定に用いないとし、EHDS 54条が禁止目的を条文として列挙する。"
+   "summary": "GDPR前文162が、統計処理の結果は集計データであり、その結果も当該個人データも特定個人に関する措置・決定を支持するために用いられないことを前提とすると述べる。ただしこれは前文であって条文ではなく、89条1項の保障措置の解釈上の手がかりという位置付けである。条文として禁止目的を列挙するのはEHDS 54条で、その適用は医療分野に限られる（53条・54条は原則として2029年3月26日から適用）。"
   },
   {
    "axis": "exit",
@@ -602,8 +603,8 @@ window.DB = {
    "jur": "uk",
    "status": "partial",
    "refs": [],
-   "summary": "UK GDPRには英国独自の22A条〜22D条が置かれ、EU GDPR 22条をそのまま継承していない。DUAA 2025がこの領域を改正した。",
-   "verified": false
+   "summary": "2025年データ（利用・アクセス）法80条1項がUK GDPR 22条を全面的に置き換え、22A条（定義。solely automatedは「no meaningful human involvement」、significant decisionは法的効果又は同様に重大な効果）、22B条（制限）、22C条（保障措置）、22D条（委任規定）を新設した（一部2025年6月19日、残部2026年2月5日施行・S.I. 2026/82）。EU GDPR 22条1項が通常の個人データを含む決定一般について「決定に服しない権利」という原則禁止を置くのに対し、22B条は原則禁止を特別カテゴリデータ（9条1項）に基づく決定と6条1項(ea)に依拠する処理の場合に限定する。それ以外については禁止ではなく、22C条2項が①決定に関する情報提供、②意見表明の機会、③管理者側の人による介入、④決定を争う手段という4つの保障措置を明文で義務づける。すなわち「原則禁止は限定、保障措置は明文強化」という組立てである。",
+   "verified": true
   },
   {
    "axis": "auto",
@@ -754,7 +755,8 @@ window.DB = {
    "jur": "us",
    "status": "absent",
    "refs": [
-    "us-ferpa-deid"
+    "us-ferpa-deid",
+    "us-ferpa-99-3"
    ],
    "summary": "再識別行為そのものを禁じる連邦法はない。34 C.F.R. §99.31(b)は非識別化記録の「開示の条件」として再識別が合理的に可能でないことを求めるにとどまり、英国DPA 2018 s.171のような犯罪化の例はない。なお§99.31(b)(2)は、教育研究のために連結符号を付した非識別化された学生単位データの開示を認める。"
   },
@@ -773,7 +775,9 @@ window.DB = {
    "jur": "jp",
    "status": "partial",
    "refs": [
-    "jp-appi-35"
+    "jp-appi-35",
+    "jp-appi-58",
+    "jp-appi-125"
    ],
    "summary": "35条の利用停止等請求は保有個人データを対象とし、学習済みモデルに反映された影響には届かない。"
   },
@@ -849,9 +853,10 @@ window.DB = {
    "jur": "us",
    "status": "partial",
    "refs": [
-    "us-ferpa-enf"
+    "us-ferpa-enf",
+    "us-ferpa-99-67"
    ],
-   "summary": "執行手段は連邦資金の停止（20 U.S.C. §1232g(f)）であり、Gonzaga University v. Doe, 536 U.S. 273 (2002)は本人の私訴権を否定した。"
+   "summary": "執行は米教育省が担い、§1232g(f)(g)が長官の執行権限と調査・審査組織の設置を定め、34 C.F.R. Part 99 Subpart E（§99.60〜§99.67）が手続を定める。§99.67(a)は支払の留保、cease and desist orderに向けたcomplaintの発付、受給資格の打切りを例示列挙し、同条(c)(d)(e)は一定の違反について、出元の教育機関が当該第三者に5年以上アクセスを認めてはならないとする（§1232g(b)(4)(B)）。Gonzaga University v. Doe, 536 U.S. 273 (2002)は、FERPAの非開示規定について42 U.S.C. §1983により執行可能な個人の権利の創設を否定したものであり、FERPA全体について私訴を一般的に否定したものではない。"
   },
   {
    "axis": "enforce",
@@ -953,7 +958,8 @@ window.DB = {
    "status": "explicit",
    "refs": [
     "us-coppa-consent",
-    "us-ferpa-eligible"
+    "us-ferpa-eligible",
+    "us-ferpa-99-5"
    ],
    "summary": "COPPAが13歳未満について検証可能な親の同意を要求。FERPAでは権利が18歳又は高等教育機関在学で学生本人に移る。"
   },
@@ -976,7 +982,9 @@ window.DB = {
     "jp-appi-27",
     "jp-appi-30-2",
     "jp-datautil-mid",
-    "jp-dpf-cert"
+    "jp-dpf-cert",
+    "jp-appi-30-3",
+    "jp-appi-58-2"
    ],
    "summary": "27条が第三者提供に本人同意を原則とし、27条5項1号により委託に伴う提供は第三者提供にあたらないとされる。25条が委託先の監督を求める。"
   },
@@ -1097,7 +1105,9 @@ window.DB = {
    "axis": "consent",
    "jur": "us",
    "status": "partial",
-   "refs": [],
+   "refs": [
+    "us-ferpa-99-37"
+   ],
    "summary": "34 C.F.R. §99.30が署名入りの書面による同意を要求するが、任意性そのものを審査する枠組みはない。",
    "verified": false
   },
@@ -1118,7 +1128,10 @@ window.DB = {
    "refs": [
     "jp-appi-18-3",
     "jp-appi-59",
-    "jp-appi-57"
+    "jp-appi-57",
+    "jp-appi-58",
+    "jp-appi-125",
+    "jp-appi-betsuhyo2"
    ],
    "summary": "18条3項5号6号・20条2項5号6号・27条1項5〜7号が学術研究目的の個別例外を置き、59条が学術研究機関等の責務を定める。いずれも「学術研究目的」に限られる。57条の適用除外は報道・著述・宗教・政治の4類型であり、学術研究機関等は含まれない。"
   },
@@ -1868,7 +1881,7 @@ window.DB = {
    "verified": true,
    "full": "Article 89\nSafeguards and derogations relating to processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes\n1.   Processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes, shall be subject to appropriate safeguards, in accordance with this Regulation, for the rights and freedoms of the data subject. Those safeguards shall ensure that technical and organisational measures are in place in particular in order to ensure respect for the principle of data minimisation. Those measures may include pseudonymisation provided that those purposes can be fulfilled in that manner. Where those purposes can be fulfilled by further processing which does not permit or no longer permits the identification of data subjects, those purposes shall be fulfilled in that manner.",
    "src": "https://www.legislation.gov.uk/eur/2016/679/article/89/adopted",
-   "text": "…処理は、本人の権利及び自由のための適切な保障措置に服さなければならない。当該措置は、データ最小化原則の尊重を確保するものでなければならず、仮名化を含む。"
+   "text": "…処理は、本規則に従い、本人の権利及び自由のための適切な保障措置に服さなければならない。当該保障措置は、とりわけデータ最小化原則の尊重を確保するための技術的・組織的措置が講じられることを確保しなければならない。仮名化は、その方法によって当該目的を達成できる場合に限り、当該措置に含め得る（provided that those purposes can be fulfilled in that manner）。さらに、本人の識別を許さない又はもはや許さない追加的な取扱いによって当該目的を達成できる場合には、その方法によって達成しなければならない。"
   },
   {
    "id": "eu-gdpr-r162",
@@ -2541,7 +2554,7 @@ window.DB = {
    "verified": true,
    "full": "Article 85\nProcessing and freedom of expression and information\n1.   Member States shall by law reconcile the right to the protection of personal data pursuant to this Regulation with the right to freedom of expression and information, including processing for journalistic purposes and the purposes of academic, artistic or literary expression.\n2.   For processing carried out for journalistic purposes or the purpose of academic artistic or literary expression, Member States shall provide for exemptions or derogations from Chapter II (principles), Chapter III (rights of the data subject), Chapter IV (controller and processor), Chapter V (transfer of personal data to third countries or international organisations), Chapter VI (independent supervisory authorities), Chapter VII (cooperation and consistency) and Chapter IX (specific data processing situations) if they are necessary to reconcile the right to the protection of personal data with the freedom of expression and information.\n3.   Each Member State shall notify to the Commission the provisions of its law which it has adopted pursuant to paragraph 2 and, without delay, any subsequent amendment law or amendment to them.",
    "src": "https://www.legislation.gov.uk/eur/2016/679/chapter/IX/adopted/data.htm",
-   "text": "加盟国は、本規則による個人データ保護の権利と、報道の目的及び学術上、芸術上又は文学上の表現の目的のための取扱いを含む表現及び情報伝達の自由の権利との調和を法律によって図らなければならない（1項）。報道又は学術上・芸術上・文学上の表現の目的のための取扱いについて、加盟国は、第2章（基本原則）、第3章（データ主体の権利）、第4章（管理者及び処理者）、第5章（第三国等への移転）、第6章（独立監督機関）、第7章（協力と一貫性）及び第9章（特別のデータ取扱いの状況）の例外又は特例を定めなければならない（2項）。"
+   "text": "加盟国は、本規則による個人データ保護の権利と、報道の目的及び学術上、芸術上又は文学上の表現の目的のための取扱いを含む表現及び情報伝達の自由の権利との調和を法律によって図らなければならない（1項）。報道又は学術上・芸術上・文学上の表現の目的のための取扱いについて、加盟国は、第2章（基本原則）、第3章（データ主体の権利）、第4章（管理者及び処理者）、第5章（第三国等への移転）、第6章（独立監督機関）、第7章（協力と一貫性）及び第9章（特別のデータ取扱いの状況）の例外又は特例を、個人データ保護の権利と表現及び情報伝達の自由とを調整するために必要な場合に、定めなければならない（2項）。"
   },
   {
    "id": "eu-cjeu-c634-21",
@@ -2682,6 +2695,156 @@ window.DB = {
    "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02016R0679-20160504",
    "full": "Article 28(10)\nWithout prejudice to Articles 82, 83 and 84, if a processor infringes this Regulation by determining the purposes and means of processing, the processor shall be considered to be a controller in respect of that processing.",
    "text": "82条、83条及び84条を妨げることなく、処理者が取扱いの目的及び手段を決定することによってこの規則に違反した場合、当該処理者は、その取扱いについて管理者とみなされる。"
+  },
+  {
+   "id": "jp-appi-58",
+   "inst": "jp-appi",
+   "cite": "58条",
+   "title": "適用除外等（別表第二法人・地方公共団体の機関によるみなし適用）",
+   "axes": [
+    "academic",
+    "erase",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "第五十八条　個人情報取扱事業者又は匿名加工情報取扱事業者のうち次に掲げる者については、第三十二条から第三十九条まで及び第四節の規定は、適用しない。\n　一　別表第二に掲げる法人\n　二　地方独立行政法人のうち地方独立行政法人法第二十一条第一号に掲げる業務を主たる目的とするもの又は同条第二号若しくは第三号（チに係る部分に限る。）に掲げる業務を目的とするもの\n２　次の各号に掲げる者が行う当該各号に定める業務における個人情報、仮名加工情報又は個人関連情報の取扱いについては、個人情報取扱事業者、仮名加工情報取扱事業者又は個人関連情報取扱事業者による個人情報、仮名加工情報又は個人関連情報の取扱いとみなして、この章（第三十二条から第三十九条まで及び第四節を除く。）及び第六章から第八章までの規定を適用する。\n　一　地方公共団体の機関　医療法第一条の五第一項に規定する病院（次号において「病院」という。）及び同条第二項に規定する診療所並びに学校教育法第一条に規定する大学の運営\n　二　独立行政法人労働者健康安全機構　病院の運営",
+   "src": "https://laws.e-gov.go.jp/law/415AC0000000057",
+   "text": "1項 別表第二法人（国立大学法人・大学共同利用機関法人を含む）には、32条から39条まで（本人関与＝開示・訂正・利用停止等）及び第4節（匿名加工情報）が適用されない。2項 地方公共団体の機関が大学を運営する業務については、個人情報取扱事業者による取扱いとみなして第4章（32条〜39条・第4節を除く）及び第6章から第8章までを適用する。"
+  },
+  {
+   "id": "jp-appi-125",
+   "inst": "jp-appi",
+   "cite": "125条",
+   "title": "適用除外（別表第二法人等についての公的部門の規律の適用関係と98条の読替え）",
+   "axes": [
+    "academic",
+    "erase"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "第百二十五条　第五十八条第二項各号に掲げる者が行う当該各号に定める業務における個人情報、仮名加工情報又は個人関連情報の取扱いについては、この章（第一節、第六十六条第二項（第四号及び第五号（同項第四号に係る部分に限る。）に係る部分に限る。）において準用する同条第一項、第七十五条、前二節、前条第二項及び第百二十七条を除く。）の規定、第百七十六条及び第百八十条の規定（これらの規定のうち第六十六条第二項第四号及び第五号（同項第四号に係る部分に限る。）に定める業務に係る部分を除く。）並びに第百八十一条の規定は、適用しない。\n２　第五十八条第一項各号に掲げる者による個人情報又は匿名加工情報の取扱いについては、同項第一号に掲げる者を独立行政法人等と、同項第二号に掲げる者を地方独立行政法人と、それぞれみなして、第一節、第七十五条、前二節、前条第二項、第百二十七条及び次章から第八章まで（第百七十六条、第百八十条及び第百八十一条を除く。）の規定を適用する。\n３　第五十八条第一項各号及び第二項各号に掲げる者（同項各号に定める業務を行う場合に限る。）についての第九十八条の規定の適用については、同条第一項第一号中「第六十一条第二項の規定に違反して保有されているとき、第六十三条の規定に違反して取り扱われているとき、第六十四条の規定に違反して取得されたものであるとき、又は第六十九条第一項及び第二項の規定に違反して利用されているとき」とあるのは「第十八条若しくは第十九条の規定に違反して取り扱われているとき、又は第二十条の規定に違反して取得されたものであるとき」と、同項第二号中「第六十九条第一項及び第二項又は第七十一条第一項」とあるのは「第二十七条第一項又は第二十八条」とする。",
+   "src": "https://laws.e-gov.go.jp/law/415AC0000000057",
+   "text": "3項が、別表第二法人等についての98条（利用停止請求）の読替えを定める。読替え後の請求事由は18条・19条違反の取扱い、20条違反の取得、27条1項又は28条違反の提供であり、令和8年改正は読替えの対象に30条の2第4項・9項、30条の3、31条の3第5項（1号）及び30条の2第10項・11項、31条の3第6項・7項、71条の2、72条の3（2号）を加える。もっとも35条7項（特定生体個人情報についての違反を要しない請求）に対応するものは読替えに現れない。"
+  },
+  {
+   "id": "jp-appi-betsuhyo2",
+   "inst": "jp-appi",
+   "cite": "別表第二",
+   "title": "別表第二（第二条、第五十八条関係）",
+   "axes": [
+    "academic",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "別表第二（第二条、第五十八条関係）\n名称／根拠法\n沖縄科学技術大学院大学学園／沖縄科学技術大学院大学学園法\n国立研究開発法人／独立行政法人通則法\n国立健康危機管理研究機構／国立健康危機管理研究機構法\n国立大学法人／国立大学法人法\n大学共同利用機関法人／国立大学法人法\n独立行政法人国立病院機構／独立行政法人国立病院機構法（平成十四年法律第百九十一号）\n独立行政法人地域医療機能推進機構／独立行政法人地域医療機能推進機構法（平成十七年法律第七十一号）\n福島国際研究教育機構／福島復興再生特別措置法\n放送大学学園／放送大学学園法",
+   "src": "https://laws.e-gov.go.jp/law/415AC0000000057",
+   "text": "国立大学法人及び大学共同利用機関法人が掲げられている。これにより58条1項1号の適用除外と125条2項のみなし適用が及ぶ。"
+  },
+  {
+   "id": "jp-appi-30-3",
+   "inst": "jp-appi",
+   "cite": "30条の3",
+   "title": "受託者である個人情報取扱事業者の義務",
+   "axes": [
+    "vendor",
+    "purpose"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（受託者である個人情報取扱事業者の義務）\n第三十条の三　他の個人情報取扱事業者又は行政機関等から個人情報の取扱いの全部又は一部の委託（二以上の段階にわたる委託を含む。）を受けた個人情報取扱事業者は、法令に基づく場合等を除くほか、その取扱いを委託された個人情報（当該個人情報取扱事業者において個人関連情報となるものを除く。）を、当該委託を受けた業務の遂行に必要な範囲を超えて取り扱ってはならない。",
+   "src": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717056.htm",
+   "text": "令和8年改正による新設。再委託を含め、受託した個人情報を委託業務の遂行に必要な範囲を超えて取り扱うことを受託者自身の義務として禁じる。違反は35条1項の利用停止等請求事由にもなる。"
+  },
+  {
+   "id": "jp-appi-58-2",
+   "inst": "jp-appi",
+   "cite": "58条の2",
+   "title": "取扱いの方法が契約により定められている受託個人情報取扱事業者等についての適用の特例",
+   "axes": [
+    "vendor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（取扱いの方法が契約により定められている受託個人情報取扱事業者等についての適用の特例）\n第五十八条の二　他の個人情報取扱事業者等又は行政機関等から、個人情報等の取扱いの全部又は一部の委託を受けた個人情報取扱事業者等（以下この条において「受託個人情報取扱事業者等」という。）が行う当該個人情報等（第一号及び第二号において「受託個人情報等」という。）の取扱いについては、当該他の個人情報取扱事業者等又は行政機関等（同号において「委託者」という。）と当該受託個人情報取扱事業者等との当該委託に係る契約において、個人情報保護委員会規則で定めるところにより、次に掲げる事項が定められている場合であって、当該取扱いが当該委託を受けた業務の遂行に必要な範囲内において第一号に掲げる事項に係る当該契約の定めに従って行われるときは、第二節から第四節まで（第二十三条から第二十六条まで、第三十条の二第十四項、第三十条の三、第三十一条の三第十項、第四十条の二第一項、第四十一条第二項及び第九項、第四十二条第三項、第四十三条第二項及び第六項並びに第四十六条を除く。）及び次条第一項の規定は適用せず、〔以下、適用除外に伴う読替えの定めが続く。全文は出典を参照〕\n　一　受託個人情報等の取扱いの方法（受託個人情報等の安全管理のための措置に係る事項及び個人の権利利益の保護に支障を及ぼすおそれのない事項を除く。）として個人情報保護委員会規則で定める事項\n　二　受託個人情報取扱事業者等が、受託個人情報等について第二十六条第一項に規定する事態が生じ、又は受託個人情報等が当該委託を受けた業務の遂行に必要な範囲を超え、若しくは前号に掲げる事項に係る契約の定めに違反して取り扱われたことを知ったときは、速やかに、委託者に対してその旨を報告すること。\n　三　その他個人情報保護委員会規則で定める事項",
+   "src": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717056.htm",
+   "text": "令和8年改正による新設。委託契約に規則所定の事項（取扱いの方法、事態発生時の委託者への報告等）が定められ、取扱いが委託業務の遂行に必要な範囲内でその定めに従って行われるときは、受託者について第4章第2節から第4節までの大半の義務を適用しない。"
+  },
+  {
+   "id": "jp-appi-72-3",
+   "inst": "jp-appi",
+   "cite": "72条の3",
+   "title": "統計作成等の特例に係る義務（行政機関の長等）",
+   "axes": [
+    "stat",
+    "exit",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（統計作成等の特例に係る義務）\n第七十二条の三　特例要配慮個人情報取得者から提供（二以上の段階にわたる提供を含む。）を受けた統計作成等用要配慮個人情報等を取り扱う行政機関の長等は、第六十九条の規定にかかわらず、法令に基づく場合等を除くほか、当該統計作成等用要配慮個人情報等を、次の各号に掲げる場合の区分に応じて、当該各号に定める行為を行うために必要な範囲を超えて取り扱ってはならない。\n　一　当該特例要配慮個人情報取得者が第三十条の二第二項の規定により当該統計作成等用要配慮個人情報等に係る要配慮個人情報を用いて行おうとする統計作成等の内容を公表している場合（第三号に掲げる場合を除く。）　当該公表されている内容の統計作成等\n　二　当該特例要配慮個人情報取得者が第三十条の二第二項の規定により同条第五項本文の規定による提供を行う目的で当該統計作成等用要配慮個人情報等に係る要配慮個人情報を取り扱う旨を公表している場合（次号に掲げる場合を除く。）　当該提供\n　三　当該特例要配慮個人情報取得者が第三十条の二第二項の規定により当該統計作成等用要配慮個人情報等に係る要配慮個人情報を用いて行おうとする統計作成等の内容及び同条第五項本文の規定による提供を行う目的で当該要配慮個人情報を取り扱う旨を公表している場合　当該公表されている内容の統計作成等及び当該提供\n２　第三十条の二第五項本文の規定により個人情報の提供を受けた行政機関の長等は、同項第一号の個人情報保護委員会規則で定める方法により、当該個人情報に係る提供統計作成等用個人情報等を取り扱っている期間、同号に規定する事項を継続して公表しなければならない。\n３　前項に規定する行政機関の長等は、〔公表事項の変更について、双方による事前公表を条件とする〕\n４　〔前項ただし書の場合の事後の公表〕\n５　提供統計作成等用個人情報等を取り扱う行政機関の長等は、第六十九条の規定にかかわらず、法令に基づく場合等を除くほか、当該提供統計作成等用個人情報等を、次の各号に掲げる場合の区分に応じて、当該各号に定める統計作成等を行うために必要な範囲を超えて取り扱ってはならない。\n６〜９　〔個人関連情報の提供を受けた場合についての公表義務及び目的の制限〕\n10項以降　〔第三者提供の制限等。全文は出典を参照〕",
+   "src": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717056.htm",
+   "text": "令和8年改正による新設。特例によって提供された情報を行政機関の長等が受領した場合について、69条にかかわらず公表された内容の統計作成等に必要な範囲を超える取扱いを禁じ、取扱期間中の継続公表を義務づける。民間側の30条の2第4項・9項に対応する規定である。"
+  },
+  {
+   "id": "us-ferpa-99-3",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.3",
+   "title": "Definitions — Personally Identifiable Information / Education records",
+   "axes": [
+    "reident",
+    "eddata"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "34 C.F.R. § 99.3 Definitions\n\nEducation records.\n(a) The term means those records that are:\n(1) Directly related to a student; and\n(2) Maintained by an educational agency or institution or by a party acting for the agency or institution.\n(b) The term does not include:\n(1) Records that are kept in the sole possession of the maker, are used only as a personal memory aid, and are not accessible or revealed to any other person except a temporary substitute for the maker of the record. ...\n\nPersonally Identifiable Information\nThe term includes, but is not limited to—\n(a) The student's name;\n(b) The name of the student's parent or other family members;\n(c) The address of the student or student's family;\n(d) A personal identifier, such as the student's social security number, student number, or biometric record;\n(e) Other indirect identifiers, such as the student's date of birth, place of birth, and mother's maiden name;\n(f) Other information that, alone or in combination, is linked or linkable to a specific student that would allow a reasonable person in the school community, who does not have personal knowledge of the relevant circumstances, to identify the student with reasonable certainty; or\n(g) Information requested by a person who the educational agency or institution reasonably believes knows the identity of the student to whom the education record relates.\n\n(Authority: 20 U.S.C. 1232g)",
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-A/section-99.3",
+   "text": "PIIの定義は、判断主体を「学校コミュニティの合理的な人であって、関連する事情についての個人的な知識を有しない者」とし、単独又は組合せによってその者が合理的な確実性をもって学生を識別できる情報を含める。education recordsの定義は、学生に直接関係し、かつ教育機関又はそのために行為する者により維持される記録をいう。"
+  },
+  {
+   "id": "us-ferpa-99-5",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.5",
+   "title": "What are the rights of students?（権利の移転）",
+   "axes": [
+    "minor",
+    "academic"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "34 C.F.R. § 99.5 What are the rights of students?\n(a)(1) When a student becomes an eligible student, the rights accorded to, and consent required of, parents under this part transfer from the parents to the student.\n(2) Nothing in this section prevents an educational agency or institution from disclosing education records, or personally identifiable information from education records, to a parent without the prior written consent of an eligible student if the disclosure meets the conditions in § 99.31(a)(8), § 99.31(a)(10), § 99.31(a)(15), or any other provision in § 99.31(a).\n(b) The Act and this part do not prevent educational agencies or institutions from giving students rights in addition to those given to parents.\n(c) An individual who is or has been a student at an educational institution and who applies for admission at another component of that institution does not have rights under this part with respect to records maintained by that other component, including records maintained in connection with the student's application for admission, unless the student is accepted and attends that other component of the institution.\n\n(Authority: 20 U.S.C. 1232g(d))",
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-A/section-99.5",
+   "text": "eligible student（18歳到達又は中等教育後の機関への在学）となった時点で、親の権利と親に求められる同意が本人に移転する。もっとも(a)(2)により、§99.31(a)の一定の例外に該当する場合には、本人の事前の書面による同意なしに親への開示が可能である。"
+  },
+  {
+   "id": "us-ferpa-99-37",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.37",
+   "title": "What conditions apply to disclosing directory information?",
+   "axes": [
+    "consent",
+    "eddata"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "34 C.F.R. § 99.37 What conditions apply to disclosing directory information?\n(a) An educational agency or institution may disclose directory information if it has given public notice to parents of students in attendance and eligible students in attendance at the agency or institution of:\n(1) The types of personally identifiable information that the agency or institution has designated as directory information;\n(2) A parent's or eligible student's right to refuse to let the agency or institution designate any or all of those types of information about the student as directory information; and\n(3) The period of time within which a parent or eligible student has to notify the agency or institution in writing that he or she does not want any or all of those types of information about the student designated as directory information.\n(b) An educational agency or institution may disclose directory information about former students without complying with the notice and opt out conditions in paragraph (a) of this section. However, the agency or institution must continue to honor any valid request to opt out of the disclosure of directory information made while a student was in attendance unless the student rescinds the opt out request.\n(c) A parent or eligible student may not use the right under paragraph (a)(2) of this section to opt out of directory information disclosures to—\n(1) Prevent an educational agency or institution from disclosing or requiring a student to disclose the student's name, identifier, or institutional email address in a class in which the student is enrolled; or\n(2) Prevent an educational agency or institution from requiring a student to wear, to display publicly, or to disclose a student ID card or badge that exhibits information that may be designated as directory information under § 99.3 and that has been properly designated by the educational agency or institution as directory information in the public notice provided under paragraph (a)(1) of this section.",
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-D/section-99.37",
+   "text": "ディレクトリ情報の開示は、①指定した情報の類型、②指定を拒否する権利、③拒否を書面で通知すべき期間を公示していることを条件とする。(c)は、在籍するクラス内での氏名・識別子・学内メールアドレスの開示や学生証の表示については拒否権を行使できないとする。"
+  },
+  {
+   "id": "us-ferpa-99-67",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.67",
+   "title": "How does the Secretary enforce decisions?",
+   "axes": [
+    "enforce"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "34 C.F.R. § 99.67 How does the Secretary enforce decisions?\n(a) If an educational agency or institution or other recipient of Department funds under any program administered by the Secretary does not comply during the period of time set under § 99.66(c), the Secretary may take any legally available enforcement action in accordance with the Act, including, but not limited to, the following enforcement actions available in accordance with part D of the General Education Provisions Act—\n(1) Withhold further payments under any applicable program;\n(2) Issue a complaint to compel compliance through a cease and desist order; or\n(3) Terminate eligibility to receive funding under any applicable program.\n(b) If, after an investigation under § 99.66, the Secretary finds that an educational agency or institution, other recipient, or third party has complied voluntarily with the Act or this part, the Secretary provides the complainant and the agency or institution, other recipient, or third party with written notice of the decision and the basis for the decision.\n(c) If the Office finds that a third party, outside the educational agency or institution, violates § 99.31(a)(6)(iii)(B), then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the violation of § 99.31(a)(6)(iii)(B) access to personally identifiable information from education records for at least five years.\n(d) If the Office finds that a State or local educational authority, a Federal agency headed by an official listed in § 99.31(a)(3), or an authorized representative of a State or local educational authority or a Federal agency headed by an official listed in § 99.31(a)(3), improperly rediscloses personally identifiable information from education records, then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the improper redisclosure access to personally identifiable information from education records for at least five years.\n(e) If the Office finds that a third party, outside the educational agency or institution, improperly rediscloses personally identifiable information from education records in violation of § 99.33 or fails to provide the notification required under § 99.33(b)(2), then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the violation access to personally identifiable information from education records for at least five years.\n\n[76 FR 75643, Dec. 2, 2011]",
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-E/section-99.67",
+   "text": "執行手段は連邦資金の停止に限られない。(a)は「any legally available enforcement action ... including, but not limited to」として、支払の留保、cease and desist orderに向けたcomplaintの発付、受給資格の打切りを例示列挙する。(c)(d)(e)は、一定の違反について、情報の出元である教育機関が当該第三者に5年以上アクセスを認めてはならないとする（法律上の根拠は20 U.S.C. §1232g(b)(4)(B)）。"
   }
  ],
  "glossary": [
@@ -3392,7 +3555,7 @@ window.DB = {
    "term": "出口規制",
    "reading": "でぐちきせい",
    "en": "",
-   "def": "本データベースが用いる整理の用語。データの取得・提供という入口ではなく、作成された成果物やモデルを特定の個人に対する措置・決定に用いることを禁じる規律をいう。GDPR前文162、欧州ヘルスデータスペース規則54条、UK GDPR 84C条3項が明文の例で、日本法に対応する規定はない。",
+   "def": "本データベースが用いる整理の用語。データの取得・提供という入口ではなく、作成された成果物やモデルを特定の個人に対する措置・決定に用いることを禁じる規律をいう。本文の条文で明示するのはUK GDPR 84C条3項と、医療分野に適用される欧州ヘルスデータスペース規則54条である。GDPR前文162は同趣旨を述べるが前文であり、89条1項の保障措置の解釈上の手がかりという位置付けにとどまる。日本法は、特例で取り扱う情報及びその加工物についての目的・再提供制限（30条の2第4項・9項から11項まで）を置くが、真に非個人的な成果物の個別決定への転用を一般的に禁じる規定は持たない。",
    "refs": [
     "eu-gdpr-r162",
     "eu-ehds-54",
