@@ -373,6 +373,14 @@ window.DB = {
    "name": "医療等情報検討会の文書",
    "full": "内閣府に置かれた医療等情報の利活用の推進に関する検討会の「中間まとめ」（令和8年1月23日）及び「とりまとめ ── 医療等情報の利活用に関するグランドデザイン・制度枠組み ──」（令和8年10月9日）。欧州ヘルスデータスペース規則を条文の水準で参照し、令和9年通常国会への法案提出を目指すとする。",
    "src": "https://www8.cao.go.jp/iryou/studygloup/pdf/torimatome.pdf"
+  },
+  {
+   "id": "us-copyright",
+   "jur": "us",
+   "kind": "法律",
+   "name": "米国著作権法",
+   "full": "Copyright Act of 1976, 17 U.S.C. §107（フェアユース）。四つの要素（利用の目的及び性格、著作物の性質、利用された部分の量及び実質性、potential market への影響）を考慮して判断する。第11巡回区連邦控訴裁判所は、各要素に固定の重みを与えることも「10パーセント又は1章」のような基準を設けることも許されないとした。",
+   "src": "https://www.law.cornell.edu/uscode/text/17/107"
   }
  ],
  "axes": [
@@ -965,7 +973,7 @@ window.DB = {
    "jur": "us",
    "status": "absent",
    "refs": [],
-   "summary": "連邦レベルの教育データ基盤法はない。州縦断的データシステムは補助金プログラムとして運用される。",
+   "summary": "連邦レベルの教育データ基盤法はない。州縦断的データシステムは補助金プログラムとして運用される。州及び学区のデータを共通基盤に集約しようとしたinBloomは2013年に運用を開始したが、保護者及びプライバシー擁護団体の反対により州が離脱し、ニューヨーク州が2014年の予算法で個人識別可能な学習者情報の集約基盤への提供を禁じたことが決定的となって同年閉鎖した。閉鎖後、400を超える州法案が提出され、SOPIPA等の事業者を名宛人とする州法が発達した。また、教材のオンライン配信については、ジョージア州立大学のe-reserve訴訟が2008年から2020年まで争われ、フェアユースは抜粋ごとの全体的な検討によるとされた。",
    "verified": false
   },
   {
@@ -3131,6 +3139,37 @@ window.DB = {
    "full": "文書全文は未収録（出典リンクを参照）。",
    "src": "https://www8.cao.go.jp/iryou/studygloup/pdf/chukanmatome.pdf",
    "text": "第5(3)に「個人情報保護法見直し案の統計作成等に関して本人の同意が不要という考え方は、現場感覚と乖離があり、丁寧に進めないと、最大のブレーキになるおそれ。」との構成員の意見が記録されている（発言者名は付されていない）。同じ第5には、不適切な利用の防止について「EHDS の53条、54条と同様の形がよい」との意見もある。"
+  },
+  {
+   "id": "jp-copyright-35",
+   "inst": "jp-copyright",
+   "cite": "35条",
+   "title": "学校その他の教育機関における複製等",
+   "axes": [
+    "infra",
+    "eddata",
+    "academic"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（学校その他の教育機関における複製等）\n第三十五条　学校その他の教育機関（営利を目的として設置されているものを除く。）において教育を担任する者及び授業を受ける者は、その授業の過程における利用に供することを目的とする場合には、その必要と認められる限度において、公表された著作物を複製し、若しくは公衆送信（自動公衆送信の場合にあつては、送信可能化を含む。以下この条において同じ。）を行い、又は公表された著作物であつて公衆送信されるものを受信装置を用いて公に伝達することができる。ただし、当該著作物の種類及び用途並びに当該複製の部数及び当該複製、公衆送信又は伝達の態様に照らし著作権者の利益を不当に害することとなる場合は、この限りでない。\n２　前項の規定により公衆送信を行う場合には、同項の教育機関を設置する者は、相当な額の補償金を著作権者に支払わなければならない。\n３　前項の規定は、公表された著作物について、第一項の教育機関における授業の過程において、当該授業を直接受ける者に対して当該著作物をその原作品若しくは複製物を提供し、若しくは提示して利用する場合又は当該著作物を第三十八条第一項の規定により上演し、演奏し、上映し、若しくは口述して利用する場合において、当該授業が行われる場所以外の場所において当該授業を同時に受ける者に対して公衆送信を行うときには、適用しない。",
+   "src": "https://laws.e-gov.go.jp/law/345AC0000000048",
+   "text": "営利を目的としない教育機関で教育を担任する者及び授業を受ける者は、授業の過程における利用に供する目的で、必要と認められる限度において、公表された著作物を複製・公衆送信・公の伝達することができる（著作権者の利益を不当に害することとなる場合を除く）。公衆送信を行う場合は、設置者が相当な額の補償金を著作権者に支払う（2項）。同時中継には2項を適用しない（3項）。"
+  },
+  {
+   "id": "us-copyright-107",
+   "inst": "us-copyright",
+   "cite": "17 U.S.C. §107",
+   "title": "Limitations on exclusive rights: Fair use",
+   "axes": [
+    "infra",
+    "eddata"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "条文全文は未収録（出典リンクを参照）。",
+   "src": "https://www.law.cornell.edu/uscode/text/17/107",
+   "text": "教育目的等の利用が公正な利用に当たるかを、①利用の目的及び性格、②著作物の性質、③利用された部分の量及び実質性、④potential market 又は価値への影響という四つの要素を考慮して判断する。"
   }
  ],
  "glossary": [
@@ -3949,6 +3988,36 @@ window.DB = {
     "infra",
     "exit"
    ]
+  },
+  {
+   "id": "g-授業目的公衆送信補償金",
+   "cat": "jp",
+   "term": "授業目的公衆送信補償金",
+   "reading": "じゅぎょうもくてきこうしゅうそうしんほしょうきん",
+   "en": "compensation for public transmission for educational purposes",
+   "def": "著作権法35条2項により、同条1項に基づいて公衆送信を行う場合に、教育機関を設置する者が著作権者に支払う相当な額の補償金。平成30年法律第30号により創設され、令和2年4月28日に施行された（遠隔授業の必要に応じて当初の予定から繰り上げられた）。文化庁長官が指定する管理団体（一般社団法人授業目的公衆送信補償金等管理協会）に設置者が一括して支払うことにより、個々の権利者から許諾を得る必要がなくなる。令和2年度の額は特例として無償とされ、令和3年度以降の額は令和2年12月18日に認可された。",
+   "refs": [
+    "jp-copyright-35"
+   ],
+   "axes": [
+    "infra",
+    "eddata"
+   ]
+  },
+  {
+   "id": "g-フェアユース",
+   "cat": "us",
+   "term": "フェアユース",
+   "reading": "ふぇあゆーす",
+   "en": "fair use",
+   "def": "17 U.S.C. §107が定める著作権の制限。四つの要素を考慮して個別に判断する。第11巡回区連邦控訴裁判所は、ジョージア州立大学のe-reserve訴訟において、四要素の均等な重み付け、「10パーセント又は1章」という基準、及び各要素への固定の比率の付与をいずれも誤りとし、抜粋ごとの全体的な検討を命じた。基準を事前に定立しないことが制度の帰結である。",
+   "refs": [
+    "us-copyright-107"
+   ],
+   "axes": [
+    "infra",
+    "eddata"
+   ]
   }
  ],
  "cases": [
@@ -4716,6 +4785,48 @@ window.DB = {
    "refs": [
     "eu-gdpr-22"
    ]
+  },
+  {
+   "id": "c-us-gsu",
+   "jur": "us",
+   "court": "ジョージア州北部地区連邦地方裁判所・第11巡回区連邦控訴裁判所",
+   "date": "2020-03-02",
+   "dateJa": "2020年3月2日（最終判断）",
+   "docket": "N.D. Ga. No. 1:08-cv-01425-ODE／11th Cir. Nos. 12-14676, 16-15726",
+   "name": "Cambridge University Press v. Becker / Patton / Albert（ジョージア州立大学 e-reserve 訴訟）",
+   "reporters": "769 F.3d 1232 (11th Cir. 2014)；446 F. Supp. 3d 1145 (N.D. Ga. 2020)",
+   "refLaws": "17 U.S.C. §107（フェアユース）",
+   "below": "地裁2012年（48件中5件を侵害）→第11巡回区2014年（破棄・差戻し）→地裁2016年（侵害4件）→第11巡回区2018年（破棄・差戻し）→地裁2020年3月2日（48件中11件を侵害、37件をフェアユース）",
+   "holding": "大学が授業用に教材の抜粋を電子的に配信すること（e-reserve）のフェアユース該当性は、各抜粋について四要素を全体的に検討して判断すべきであり、四要素を等しく重み付けすること、第三要素について「10パーセント又は1章」という基準を設けること、及び各要素に固定の比率を与えることはいずれも許されない。「分析のいかなる段階においても数式を適用してはならない」。",
+   "holdingSrc": "summary",
+   "points": [
+    "2008年の提訴から2020年の最終判断まで12年を要し、最終的に48件のうち11件が侵害、37件がフェアユースとされた。抜粋ごとに結論が分かれ、次の抜粋についてどう判断すべきかの一般的な指針は得られていない。",
+    "訴訟の対象となったのは個々の教員の行為ではなく、大学のフェアユース方針とチェックリストそれ自体であった。機関が事前に基準を立てようとしたことが争点になった。",
+    "日本の著作権法35条は、許容を条文の水準で事前に与え、公衆送信については設置者による一括の補償金（2項）に調整を移す。個別判断の負担を機関から外す構造であり、教育データスペースが教材を扱う場合の権利処理の型を示す。"
+   ],
+   "srcs": [
+    {
+     "label": "合衆国著作権局 フェアユース判例要旨（11th Cir. 2014）",
+     "url": "https://www.copyright.gov/fair-use/summaries/cambridgeuniv-patton-11thcir2014.pdf"
+    },
+    {
+     "label": "同（11th Cir. 2018）",
+     "url": "https://www.copyright.gov/fair-use/summaries/cambridge-university-pres-albert-11thcir2018.pdf"
+    },
+    {
+     "label": "同（N.D. Ga. 2020）",
+     "url": "https://www.copyright.gov/fair-use/summaries/cambridge-university-press-becker-ndga2020.pdf"
+    }
+   ],
+   "axes": [
+    "infra",
+    "eddata"
+   ],
+   "refs": [
+    "us-copyright-107",
+    "jp-copyright-35"
+   ],
+   "order": 23
   }
  ],
  "studies": [
@@ -5457,6 +5568,40 @@ window.DB = {
    ],
    "refs": [],
    "order": 40
+  },
+  {
+   "id": "s-bulger",
+   "kind": "報告書",
+   "authors": "Monica Bulger, Patrick McCormick & Mikaela Pitcan",
+   "title": "The Legacy of inBloom",
+   "venue": "Data & Society Research Institute, Working Paper",
+   "year": "2017",
+   "url": "https://datasociety.net/library/the-legacy-of-inbloom/",
+   "note": "ゲイツ財団及びカーネギー財団の1億ドルの資金により州・学区のデータを共通基盤に集約しようとしたinBloom（2013年運用開始、2014年閉鎖）の失敗を事後に検証する。原因を技術ではなく設計の過程に求め、ニューヨーク州教育局が扱おうとした400の類型の機微な学習者識別情報、「公立学区からの意見を一切入れずに」作られた制度（22頁）、「保護者は技術者から聞きたいわけではない」という指摘（23頁）、ベンダーが「自己のデータ関係から中間者を排除されることに関心がなかった」こと（12頁）を挙げる。教訓として「対象となる人々の賛同を得ることの決定的な重要性」（24頁）を挙げる。閉鎖後、400を超える州法案が提出された。",
+   "axes": [
+    "infra",
+    "eddata",
+    "minor"
+   ],
+   "refs": [],
+   "order": 41
+  },
+  {
+   "id": "s-radhika",
+   "kind": "論考（媒体記事）",
+   "authors": "Radhika",
+   "title": "Data In Schools: Learning From InBloom's Failures",
+   "venue": "Technology and Operations Management: MBA Student Perspectives（Harvard Business School Digital Initiative）",
+   "year": "2016",
+   "date": "2016-11-18",
+   "url": "https://d3.harvard.edu/platform-rctom/submission/data-in-schools-learning-from-inblooms-failures/",
+   "note": "inBloomの失敗を、信頼の欠如、安全性への懸念への対応の不十分さ、試行を経ない一斉の展開、及び400を超える項目の収集という四点に整理する。**査読を経た研究ではなく、ハーバード・ビジネス・スクールのコースフォーラムに投稿された授業の提出物である（798語）。** 事実の裏付けには用いず、論点の整理として参照するにとどめる。",
+   "axes": [
+    "infra",
+    "eddata"
+   ],
+   "refs": [],
+   "order": 42
   }
  ],
  "biblio": [
@@ -5815,8 +5960,24 @@ window.DB = {
    "study": "s-korir"
   },
   {
-   "id": "b-035",
+   "id": "b-158",
    "order": 41,
+   "sec": "Ⅱ　文献（欧文）",
+   "text": "Bulger, Monica, Patrick McCormick and Mikaela Pitcan, “The Legacy of inBloom” (Data & Society Research Institute, Working Paper, February 2, 2017).",
+   "kind": "ref",
+   "study": "s-bulger"
+  },
+  {
+   "id": "b-159",
+   "order": 42,
+   "sec": "Ⅱ　文献（欧文）",
+   "text": "Radhika, “Data In Schools: Learning From InBloom’s Failures,” Technology and Operations Management: MBA Student Perspectives (Harvard Business School Digital Initiative, November 18, 2016)（授業の提出物．本文の事実の裏付けには用いていない）.",
+   "kind": "ref",
+   "study": "s-radhika"
+  },
+  {
+   "id": "b-035",
+   "order": 43,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "学校教育法（昭和22年法律第26号）．",
    "kind": "ref",
@@ -5824,7 +5985,7 @@ window.DB = {
   },
   {
    "id": "b-036",
-   "order": 42,
+   "order": 44,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "個人情報の保護に関する法律（平成15年法律第57号）．",
    "kind": "ref",
@@ -5832,7 +5993,7 @@ window.DB = {
   },
   {
    "id": "b-037",
-   "order": 43,
+   "order": 45,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "地方独立行政法人法（平成15年法律第118号）．",
    "kind": "ref",
@@ -5840,7 +6001,7 @@ window.DB = {
   },
   {
    "id": "b-038",
-   "order": 44,
+   "order": 46,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "官民データ活用推進基本法（平成28年法律第103号）．",
    "kind": "ref",
@@ -5848,7 +6009,7 @@ window.DB = {
   },
   {
    "id": "b-039",
-   "order": 45,
+   "order": 47,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "個人情報の保護に関する法律施行規則（平成28年個人情報保護委員会規則第3号）．",
    "kind": "ref",
@@ -5856,7 +6017,7 @@ window.DB = {
   },
   {
    "id": "b-040",
-   "order": 46,
+   "order": 48,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "医療分野の研究開発に資するための匿名加工医療情報及び仮名加工医療情報に関する法律（平成29年法律第28号。題名は令和5年法律第35号による改正後のもの）．",
    "kind": "ref",
@@ -5864,7 +6025,7 @@ window.DB = {
   },
   {
    "id": "b-041",
-   "order": 47,
+   "order": 49,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "デジタル社会形成基本法（令和3年法律第35号）．",
    "kind": "ref",
@@ -5872,7 +6033,7 @@ window.DB = {
   },
   {
    "id": "b-042",
-   "order": 48,
+   "order": 50,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "人工知能関連技術の研究開発及び活用の推進に関する法律（令和7年法律第53号）．",
    "kind": "ref",
@@ -5880,7 +6041,7 @@ window.DB = {
   },
   {
    "id": "b-043",
-   "order": 49,
+   "order": 51,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "個人情報の保護に関する法律等の一部を改正する法律（令和8年法律第56号）．",
    "kind": "ref",
@@ -5888,42 +6049,49 @@ window.DB = {
   },
   {
    "id": "b-147",
-   "order": 50,
+   "order": 52,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "学校保健安全法（昭和33年法律第56号）．2条1項・2項，8条，9条，13条1項，14条．",
    "kind": "ref"
   },
   {
    "id": "b-148",
-   "order": 51,
+   "order": 53,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "個人情報の保護に関する法律施行令（平成15年政令第507号）．2条．",
    "kind": "ref"
   },
   {
    "id": "b-149",
-   "order": 52,
+   "order": 54,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "統計法（平成19年法律第53号）．32条〜37条，40条．",
    "kind": "ref"
   },
   {
    "id": "b-150",
-   "order": 53,
+   "order": 55,
    "sec": "Ⅲ　法令（日本・制定順）",
    "text": "障害を理由とする差別の解消の推進に関する法律（平成25年法律第65号）．7条2項，8条2項（8条2項は令和3年法律第56号により義務化．令和6年4月1日施行）．",
    "kind": "ref"
   },
   {
+   "id": "b-160",
+   "order": 56,
+   "sec": "Ⅲ　法令（日本・制定順）",
+   "text": "著作権法（昭和45年法律第48号）．30条の4第2号，35条．",
+   "kind": "ref"
+  },
+  {
    "id": "b-044",
-   "order": 54,
+   "order": 57,
    "sec": "Ⅳ　判例",
    "text": "【日本】",
    "kind": "sub"
   },
   {
    "id": "b-045",
-   "order": 55,
+   "order": 58,
    "sec": "Ⅳ　判例",
    "text": "最二小判昭和63年7月15日（昭和57年(オ)第915号）判時1287号65頁，判タ675号59頁（麹町中学校内申書事件）．",
    "kind": "ref",
@@ -5932,7 +6100,7 @@ window.DB = {
   },
   {
    "id": "b-046",
-   "order": 56,
+   "order": 59,
    "sec": "Ⅳ　判例",
    "text": "最三小判平成3年7月9日民集45巻6号1049頁．",
    "kind": "ref",
@@ -5941,7 +6109,7 @@ window.DB = {
   },
   {
    "id": "b-047",
-   "order": 57,
+   "order": 60,
    "sec": "Ⅳ　判例",
    "text": "大阪高判平成11年11月25日（平成10年(行コ)第18号）．",
    "kind": "ref",
@@ -5950,7 +6118,7 @@ window.DB = {
   },
   {
    "id": "b-048",
-   "order": 58,
+   "order": 61,
    "sec": "Ⅳ　判例",
    "text": "最二小判平成15年9月12日民集57巻8号973頁．",
    "kind": "ref",
@@ -5959,7 +6127,7 @@ window.DB = {
   },
   {
    "id": "b-049",
-   "order": 59,
+   "order": 62,
    "sec": "Ⅳ　判例",
    "text": "最三小判平成15年11月11日（平成11年(行ヒ)第12号）集民211号451頁，判時1846号3頁，判タ1143号214頁．",
    "kind": "ref",
@@ -5968,7 +6136,7 @@ window.DB = {
   },
   {
    "id": "b-050",
-   "order": 60,
+   "order": 63,
    "sec": "Ⅳ　判例",
    "text": "最三小決平成15年12月25日民集57巻11号2562頁．",
    "kind": "ref",
@@ -5977,7 +6145,7 @@ window.DB = {
   },
   {
    "id": "b-051",
-   "order": 61,
+   "order": 64,
    "sec": "Ⅳ　判例",
    "text": "最二小判平成18年1月13日民集60巻1号1頁．",
    "kind": "ref",
@@ -5986,7 +6154,7 @@ window.DB = {
   },
   {
    "id": "b-052",
-   "order": 62,
+   "order": 65,
    "sec": "Ⅳ　判例",
    "text": "最二小判平成25年1月11日民集67巻1号1頁．",
    "kind": "ref",
@@ -5995,7 +6163,7 @@ window.DB = {
   },
   {
    "id": "b-053",
-   "order": 63,
+   "order": 66,
    "sec": "Ⅳ　判例",
    "text": "最三小判令和2年6月30日（令和2年(行ヒ)第68号）民集74巻4号800頁．",
    "kind": "ref",
@@ -6004,14 +6172,14 @@ window.DB = {
   },
   {
    "id": "b-054",
-   "order": 64,
+   "order": 67,
    "sec": "Ⅳ　判例",
    "text": "【欧州連合】",
    "kind": "sub"
   },
   {
    "id": "b-055",
-   "order": 65,
+   "order": 68,
    "sec": "Ⅳ　判例",
    "text": "Case C-582/14, Breyer v Bundesrepublik Deutschland, judgment of 19 October 2016 (Second Chamber), EU:C:2016:779．",
    "kind": "ref",
@@ -6020,7 +6188,7 @@ window.DB = {
   },
   {
    "id": "b-056",
-   "order": 66,
+   "order": 69,
    "sec": "Ⅳ　判例",
    "text": "Case C-434/16, Nowak v Data Protection Commissioner, judgment of 20 December 2017 (Second Chamber), EU:C:2017:994．",
    "kind": "ref",
@@ -6029,7 +6197,7 @@ window.DB = {
   },
   {
    "id": "b-057",
-   "order": 67,
+   "order": 70,
    "sec": "Ⅳ　判例",
    "text": "Case C-210/16, Wirtschaftsakademie Schleswig-Holstein, judgment of 5 June 2018 (Grand Chamber), EU:C:2018:388．",
    "kind": "ref",
@@ -6038,7 +6206,7 @@ window.DB = {
   },
   {
    "id": "b-058",
-   "order": 68,
+   "order": 71,
    "sec": "Ⅳ　判例",
    "text": "Case C-40/17, Fashion ID GmbH & Co. KG v Verbraucherzentrale NRW eV, judgment of 29 July 2019 (Second Chamber), EU:C:2019:629．",
    "kind": "ref",
@@ -6047,7 +6215,7 @@ window.DB = {
   },
   {
    "id": "b-059",
-   "order": 69,
+   "order": 72,
    "sec": "Ⅳ　判例",
    "text": "Case C-184/20, OT v Vyriausioji tarnybinės etikos komisija, judgment of 1 August 2022 (Grand Chamber), EU:C:2022:601．",
    "kind": "ref",
@@ -6056,7 +6224,7 @@ window.DB = {
   },
   {
    "id": "b-060",
-   "order": 70,
+   "order": 73,
    "sec": "Ⅳ　判例",
    "text": "Case C-77/21, Digi Távközlési és Szolgáltató Kft., judgment of 20 October 2022 (First Chamber), EU:C:2022:805．",
    "kind": "ref",
@@ -6065,7 +6233,7 @@ window.DB = {
   },
   {
    "id": "b-061",
-   "order": 71,
+   "order": 74,
    "sec": "Ⅳ　判例",
    "text": "Case C-487/21, Österreichische Datenschutzbehörde and CRIF, judgment of 4 May 2023 (First Chamber), EU:C:2023:369．",
    "kind": "ref",
@@ -6073,7 +6241,7 @@ window.DB = {
   },
   {
    "id": "b-062",
-   "order": 72,
+   "order": 75,
    "sec": "Ⅳ　判例",
    "text": "Case C-252/21, Meta Platforms Inc. and Others v Bundeskartellamt, judgment of 4 July 2023 (Grand Chamber), EU:C:2023:537．",
    "kind": "ref",
@@ -6082,7 +6250,7 @@ window.DB = {
   },
   {
    "id": "b-063",
-   "order": 73,
+   "order": 76,
    "sec": "Ⅳ　判例",
    "text": "Case C-807/21, Deutsche Wohnen SE v Staatsanwaltschaft Berlin, judgment of 5 December 2023 (Grand Chamber), EU:C:2023:950．",
    "kind": "ref",
@@ -6091,7 +6259,7 @@ window.DB = {
   },
   {
    "id": "b-064",
-   "order": 74,
+   "order": 77,
    "sec": "Ⅳ　判例",
    "text": "Case C-634/21, SCHUFA Holding and Others (Scoring), judgment of 7 December 2023 (First Chamber), EU:C:2023:957．",
    "kind": "ref",
@@ -6100,7 +6268,7 @@ window.DB = {
   },
   {
    "id": "b-065",
-   "order": 75,
+   "order": 78,
    "sec": "Ⅳ　判例",
    "text": "Case C-203/22, Dun & Bradstreet Austria, judgment of 27 February 2025 (First Chamber), EU:C:2025:117．",
    "kind": "ref",
@@ -6109,7 +6277,7 @@ window.DB = {
   },
   {
    "id": "b-066",
-   "order": 76,
+   "order": 79,
    "sec": "Ⅳ　判例",
    "text": "Case C-413/23 P, EDPS v SRB, judgment of 4 September 2025 (First Chamber), EU:C:2025:645．",
    "kind": "ref",
@@ -6118,14 +6286,14 @@ window.DB = {
   },
   {
    "id": "b-067",
-   "order": 77,
+   "order": 80,
    "sec": "Ⅳ　判例",
    "text": "【米国】",
    "kind": "sub"
   },
   {
    "id": "b-068",
-   "order": 78,
+   "order": 81,
    "sec": "Ⅳ　判例",
    "text": "Owasso Independent School District No. I-011 v. Falvo, 534 U.S. 426 (2002)．",
    "kind": "ref",
@@ -6134,7 +6302,7 @@ window.DB = {
   },
   {
    "id": "b-069",
-   "order": 79,
+   "order": 82,
    "sec": "Ⅳ　判例",
    "text": "Gonzaga University et al. v. Doe, 536 U.S. 273 (2002)．",
    "kind": "ref",
@@ -6142,8 +6310,16 @@ window.DB = {
    "case": "c-us-gonzaga"
   },
   {
+   "id": "b-161",
+   "order": 83,
+   "sec": "Ⅳ　判例",
+   "text": "Cambridge University Press v. Becker, No. 1:08-cv-01425-ODE (N.D. Ga. 2012)；Cambridge University Press v. Patton, 769 F.3d 1232 (11th Cir. 2014)；Cambridge University Press v. Becker, No. 1:08-cv-01425-ODE (N.D. Ga. Mar. 31, 2016)；Cambridge University Press v. Albert, No. 16-15726 (11th Cir. Oct. 19, 2018)；Cambridge University Press v. Becker, 446 F. Supp. 3d 1145 (N.D. Ga. Mar. 2, 2020)．",
+   "kind": "ref",
+   "case": "c-us-gsu"
+  },
+  {
    "id": "b-070",
-   "order": 80,
+   "order": 84,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」．",
    "kind": "ref",
@@ -6151,7 +6327,7 @@ window.DB = {
   },
   {
    "id": "b-071",
-   "order": 81,
+   "order": 85,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（行政機関等編）」．",
    "kind": "ref",
@@ -6159,7 +6335,7 @@ window.DB = {
   },
   {
    "id": "b-072",
-   "order": 82,
+   "order": 86,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（仮名加工情報・匿名加工情報編）」平成28年11月制定，令和8年4月一部改正．",
    "kind": "ref",
@@ -6167,7 +6343,7 @@ window.DB = {
   },
   {
    "id": "b-073",
-   "order": 83,
+   "order": 87,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（認定個人情報保護団体編）」．",
    "kind": "ref",
@@ -6175,7 +6351,7 @@ window.DB = {
   },
   {
    "id": "b-074",
-   "order": 84,
+   "order": 88,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律についてのQ&A（行政機関等編）」．",
    "kind": "ref",
@@ -6183,7 +6359,7 @@ window.DB = {
   },
   {
    "id": "b-075",
-   "order": 85,
+   "order": 89,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「認定個人情報保護団体に関する手続」．",
    "kind": "ref",
@@ -6191,7 +6367,7 @@ window.DB = {
   },
   {
    "id": "b-076",
-   "order": 86,
+   "order": 90,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「匿名加工情報に関する委員会規則等の方向性について」資料2．",
    "kind": "ref",
@@ -6199,7 +6375,7 @@ window.DB = {
   },
   {
    "id": "b-077",
-   "order": 87,
+   "order": 91,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」2023年6月2日．",
    "kind": "ref",
@@ -6207,21 +6383,21 @@ window.DB = {
   },
   {
    "id": "b-078",
-   "order": 88,
+   "order": 92,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報保護法の制度的課題に対する考え方について」2025年3月5日．",
    "kind": "ref"
   },
   {
    "id": "b-079",
-   "order": 89,
+   "order": 93,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報保護法 いわゆる3年ごと見直しの制度改正方針」2026年1月9日．",
    "kind": "ref"
   },
   {
    "id": "b-080",
-   "order": 90,
+   "order": 94,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「令和7年度第4四半期における監視・監督権限の行使状況の概要」2026年6月10日．",
    "kind": "ref",
@@ -6229,7 +6405,7 @@ window.DB = {
   },
   {
    "id": "b-081",
-   "order": 91,
+   "order": 95,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「「個人情報の保護に関する法律等の一部を改正する法律」の公布について」令和8年7月17日．",
    "kind": "ref",
@@ -6237,7 +6413,7 @@ window.DB = {
   },
   {
    "id": "b-082",
-   "order": 92,
+   "order": 96,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律等の一部を改正する法律 政令・規則・ガイドライン等の整備に関する今後の進め方について」第368回個人情報保護委員会，2026年9月9日．",
    "kind": "ref",
@@ -6245,7 +6421,7 @@ window.DB = {
   },
   {
    "id": "b-083",
-   "order": 93,
+   "order": 97,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「匿名加工情報の加工基準について」平成29年1月31日．",
    "kind": "ref",
@@ -6253,14 +6429,14 @@ window.DB = {
   },
   {
    "id": "b-084",
-   "order": 94,
+   "order": 98,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「個人情報保護法における規律について」資料2，2025年5月16日．",
    "kind": "ref"
   },
   {
    "id": "b-085",
-   "order": 95,
+   "order": 99,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「「個人情報の保護に関する法律等の一部を改正する法律」の成立を受けた個人情報保護委員会の今後の取組（案）について」資料1，2026年7月31日．",
    "kind": "ref",
@@ -6268,7 +6444,7 @@ window.DB = {
   },
   {
    "id": "b-086",
-   "order": 96,
+   "order": 100,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則等で定める事項の全体像（案）について」第366回個人情報保護委員会 資料1，2026年8月26日．",
    "kind": "ref",
@@ -6276,7 +6452,7 @@ window.DB = {
   },
   {
    "id": "b-087",
-   "order": 97,
+   "order": 101,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則の整備に向けた基本的な考え方（案）について①（適正なデータ利活用の推進，リスクに適切に対応した規律①）」第369回個人情報保護委員会 資料1，2026年9月16日．",
    "kind": "ref",
@@ -6284,7 +6460,7 @@ window.DB = {
   },
   {
    "id": "b-088",
-   "order": 98,
+   "order": 102,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会事務局「個人情報の保護に関する法律等の一部を改正する法律 政令・規則の整備に向けた基本的な考え方（案）について②（適正なデータ利活用の推進，リスクに適切に対応した規律②）」第370回個人情報保護委員会 資料1，2026年10月1日．",
    "kind": "ref",
@@ -6292,14 +6468,14 @@ window.DB = {
   },
   {
    "id": "b-089",
-   "order": 99,
+   "order": 103,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "文部科学省「初等中等教育段階における生成AIの利活用に関するガイドライン Ver.2.0」2024年12月26日．",
    "kind": "ref"
   },
   {
    "id": "b-090",
-   "order": 100,
+   "order": 104,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "文部科学省「教育データの利活用に係る留意事項【公立学校編】（第4版）」2026年4月．",
    "kind": "ref",
@@ -6307,35 +6483,35 @@ window.DB = {
   },
   {
    "id": "b-091",
-   "order": 101,
+   "order": 105,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "文部科学省先導的大学改革推進委託事業「大学におけるIR（インスティテューショナル・リサーチ）の現状と在り方に関する調査研究」報告書，2014年．",
    "kind": "ref"
   },
   {
    "id": "b-092",
-   "order": 102,
+   "order": 106,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "デジタル庁・総務省・文部科学省・経済産業省「教育データ利活用ロードマップ」2022年1月7日．",
    "kind": "ref"
   },
   {
    "id": "b-093",
-   "order": 103,
+   "order": 107,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "デジタル庁・総務省・文部科学省・経済産業省「教育DXロードマップ」2025年6月13日．",
    "kind": "ref"
   },
   {
    "id": "b-094",
-   "order": 104,
+   "order": 108,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "デジタル行財政改革会議「データ利活用制度の在り方に関する基本方針」2025年6月13日（閣議決定及びデジタル行財政改革会議決定）．",
    "kind": "ref"
   },
   {
    "id": "b-095",
-   "order": 105,
+   "order": 109,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "総務省・経済産業省「AI事業者ガイドライン（第1.2版）」令和8年3月31日．",
    "kind": "ref",
@@ -6343,7 +6519,7 @@ window.DB = {
   },
   {
    "id": "b-096",
-   "order": 106,
+   "order": 110,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "総務省政策統括官（統計基準担当）「匿名データの作成・提供に関するガイドライン」平成21年2月17日決定，令和6年11月21日最終改正．",
    "kind": "ref",
@@ -6351,7 +6527,7 @@ window.DB = {
   },
   {
    "id": "b-097",
-   "order": 107,
+   "order": 111,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "「人工知能基本計画〜日本ＡＸ，より強く，より豊かに〜」令和8年7月14日閣議決定（第Ⅱ期）．",
    "kind": "ref",
@@ -6359,7 +6535,7 @@ window.DB = {
   },
   {
    "id": "b-098",
-   "order": 108,
+   "order": 112,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "中央教育審議会「我が国の「知の総和」向上の未来像〜高等教育システムの再構築〜（答申）」中教審第255号，令和7年2月21日．",
    "kind": "ref",
@@ -6367,7 +6543,7 @@ window.DB = {
   },
   {
    "id": "b-099",
-   "order": 109,
+   "order": 113,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "日本学術会議 心理学・教育学委員会・情報学委員会合同 教育データ利活用分科会「教育のデジタル化を踏まえた学習データの利活用に関する提言――エビデンスに基づく教育に向けて――」令和2年9月30日．",
    "kind": "ref",
@@ -6375,7 +6551,7 @@ window.DB = {
   },
   {
    "id": "b-100",
-   "order": 110,
+   "order": 114,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "日本学術会議 心理学・教育学委員会・情報学委員会合同 教育データ利活用分科会「教育データの利活用のさらなる促進に向けて」（見解）令和8年7月30日．",
    "kind": "ref",
@@ -6383,7 +6559,7 @@ window.DB = {
   },
   {
    "id": "b-101",
-   "order": 111,
+   "order": 115,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "国立情報学研究所 匿名加工情報に関する技術検討ワーキンググループ「匿名加工情報の適正な加工の方法に関する報告書」2017年2月21日．",
    "kind": "ref",
@@ -6391,98 +6567,105 @@ window.DB = {
   },
   {
    "id": "b-102",
-   "order": 112,
+   "order": 116,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "独立行政法人大学改革支援・学位授与機構「高等教育に関する質保証関係用語集」第5版，2021年8月．",
    "kind": "ref"
   },
   {
    "id": "b-151",
-   "order": 113,
+   "order": 117,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「『個人情報保護法 いわゆる3年ごと見直しに係る検討の中間整理』に関する意見募集結果」第299回個人情報保護委員会 資料1-1，令和6年9月4日．",
    "kind": "ref"
   },
   {
    "id": "b-152",
-   "order": 114,
+   "order": 118,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "個人情報保護委員会「個人情報の保護に関する法律等の一部を改正する法律について」資料1-3，令和3年4月27日．",
    "kind": "ref"
   },
   {
    "id": "b-153",
-   "order": 115,
+   "order": 119,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "医療等情報の利活用の推進に関する検討会「中間まとめ」令和8年1月23日；同「とりまとめ——医療等情報の利活用に関するグランドデザイン・制度枠組み——」令和8年10月9日．",
    "kind": "ref"
   },
   {
    "id": "b-154",
-   "order": 116,
+   "order": 120,
    "sec": "Ⅴ　政府・行政機関等の資料（日本）",
    "text": "内閣官房デジタル行財政改革会議事務局「データ利活用の推進に係る制度整備の検討状況について」令和8年1月27日．",
    "kind": "ref"
   },
   {
+   "id": "b-162",
+   "order": 121,
+   "sec": "Ⅴ　政府・行政機関等の資料（日本）",
+   "text": "文化庁「令和2年度における授業目的公衆送信補償金の無償認可について」令和2年4月24日，同「授業目的公衆送信補償金の額の認可について」（令和2年12月18日認可）．",
+   "kind": "ref"
+  },
+  {
    "id": "b-103",
-   "order": 117,
+   "order": 122,
    "sec": "Ⅵ　国会関係資料",
    "text": "第221回国会衆議院本会議第14号（2026年4月21日），同第20号（同年5月26日）．",
    "kind": "ref"
   },
   {
    "id": "b-104",
-   "order": 118,
+   "order": 123,
    "sec": "Ⅵ　国会関係資料",
    "text": "第221回国会衆議院 地域活性化・こども政策・デジタル社会形成に関する特別委員会第6号（2026年5月12日），同第7号（同月14日），同第8号（同月21日）．",
    "kind": "ref"
   },
   {
    "id": "b-105",
-   "order": 119,
+   "order": 124,
    "sec": "Ⅵ　国会関係資料",
    "text": "第221回国会参議院 デジタル社会の形成及び人工知能の活用等に関する特別委員会第5号（2026年6月17日），同（同年7月8日）．",
    "kind": "ref"
   },
   {
    "id": "b-106",
-   "order": 120,
+   "order": 125,
    "sec": "Ⅵ　国会関係資料",
    "text": "衆議院 地域活性化・こども政策・デジタル社会形成に関する特別委員会「個人情報の保護に関する法律等の一部を改正する法律案に対する附帯決議」2026年5月21日．",
    "kind": "ref"
   },
   {
    "id": "b-107",
-   "order": 121,
+   "order": 126,
    "sec": "Ⅵ　国会関係資料",
    "text": "参議院 デジタル社会の形成及び人工知能の活用等に関する特別委員会「個人情報の保護に関する法律等の一部を改正する法律案に対する附帯決議」2026年7月8日．",
    "kind": "ref"
   },
   {
    "id": "b-155",
-   "order": 122,
+   "order": 127,
    "sec": "Ⅵ　国会関係資料",
    "text": "第189回国会衆議院内閣委員会議録第5号（平成27年5月13日）・宇賀克也参考人発言．",
    "kind": "ref"
   },
   {
    "id": "b-156",
-   "order": 123,
+   "order": 128,
    "sec": "Ⅵ　国会関係資料",
    "text": "第204回国会衆議院内閣委員会総務委員会連合審査会議録第1号（令和3年3月24日）・福浦裕介政府参考人答弁．",
    "kind": "ref"
   },
   {
    "id": "b-108",
-   "order": 124,
+   "order": 129,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "大学ICT推進協議会 学術・教育コンテンツ共有流通部会「『教育・学習データ利活用ポリシー』のひな型の策定について」2023年1月26日．",
    "kind": "ref"
   },
   {
    "id": "b-109",
-   "order": 125,
+   "order": 130,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "一般社団法人大学IRコンソーシアム「IRシステム（IRiS）」．",
    "kind": "ref",
@@ -6490,7 +6673,7 @@ window.DB = {
   },
   {
    "id": "b-110",
-   "order": 126,
+   "order": 131,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "一般社団法人日本医療情報学会「2026年 個人情報保護法改正案『統計・AI例外（第30条の2第5項）』を懸念する意見書」2026年6月19日．",
    "kind": "ref",
@@ -6498,7 +6681,7 @@ window.DB = {
   },
   {
    "id": "b-111",
-   "order": 127,
+   "order": 132,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "自由民主党デジタル社会推進本部 AI・web3小委員会「AIホワイトペーパー2.0――AI駆動型国家への構造転換――」2026年5月19日．",
    "kind": "ref",
@@ -6506,28 +6689,28 @@ window.DB = {
   },
   {
    "id": "b-112",
-   "order": 128,
+   "order": 133,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "麻布大学「麻布大学におけるインスティテューショナル・リサーチに関する規程」令和2年9月28日制定（令和7年6月17日改正，令和7年7月1日施行）．",
    "kind": "ref"
   },
   {
    "id": "b-157",
-   "order": 129,
+   "order": 134,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "山口将大「医療等情報の利活用：日本版EHDSについて考える」PwC Japanグループ，2026年7月24日．",
    "kind": "ref"
   },
   {
    "id": "b-113",
-   "order": 130,
+   "order": 135,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【欧州連合】",
    "kind": "sub"
   },
   {
    "id": "b-114",
-   "order": 131,
+   "order": 136,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2016/679 (General Data Protection Regulation).",
    "kind": "ref",
@@ -6535,7 +6718,7 @@ window.DB = {
   },
   {
    "id": "b-115",
-   "order": 132,
+   "order": 137,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2022/868 on European data governance (Data Governance Act).",
    "kind": "ref",
@@ -6543,7 +6726,7 @@ window.DB = {
   },
   {
    "id": "b-116",
-   "order": 133,
+   "order": 138,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act).",
    "kind": "ref",
@@ -6551,7 +6734,7 @@ window.DB = {
   },
   {
    "id": "b-117",
-   "order": 134,
+   "order": 139,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2024/1689 (Artificial Intelligence Act). 2026年7月27日統合版を参照した．",
    "kind": "ref",
@@ -6559,7 +6742,7 @@ window.DB = {
   },
   {
    "id": "b-118",
-   "order": 135,
+   "order": 140,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2025/327 on the European Health Data Space.",
    "kind": "ref",
@@ -6567,7 +6750,7 @@ window.DB = {
   },
   {
    "id": "b-119",
-   "order": 136,
+   "order": 141,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI).",
    "kind": "ref",
@@ -6575,7 +6758,7 @@ window.DB = {
   },
   {
    "id": "b-120",
-   "order": 137,
+   "order": 142,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, Proposal for a Regulation … as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus), COM(2025) 837 final, 19 November 2025（手続番号 2025/0360(COD)．2026年11月現在，第一読会に係属中）．",
    "kind": "ref",
@@ -6583,7 +6766,7 @@ window.DB = {
   },
   {
    "id": "b-121",
-   "order": 138,
+   "order": 143,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Data Protection Board, Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models, 17 December 2024.",
    "kind": "ref",
@@ -6591,7 +6774,7 @@ window.DB = {
   },
   {
    "id": "b-122",
-   "order": 139,
+   "order": 144,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, AI Act Service Desk, “Annex III” 及び “How are AI agents addressed within the AI Act?”.",
    "kind": "ref",
@@ -6599,7 +6782,7 @@ window.DB = {
   },
   {
    "id": "b-123",
-   "order": 140,
+   "order": 145,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Article 29 Data Protection Working Party, Opinion 03/2013 on purpose limitation, 00569/13/EN (WP 203), adopted on 2 April 2013．",
    "kind": "ref",
@@ -6607,14 +6790,14 @@ window.DB = {
   },
   {
    "id": "b-124",
-   "order": 141,
+   "order": 146,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【英国】",
    "kind": "sub"
   },
   {
    "id": "b-125",
-   "order": 142,
+   "order": 147,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Data (Use and Access) Act 2025 (UK), s.86.",
    "kind": "ref",
@@ -6622,7 +6805,7 @@ window.DB = {
   },
   {
    "id": "b-126",
-   "order": 143,
+   "order": 148,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "UK GDPR, Articles 84A–84D（2026年2月5日施行後の現行規律）．",
    "kind": "ref",
@@ -6630,21 +6813,21 @@ window.DB = {
   },
   {
    "id": "b-127",
-   "order": 144,
+   "order": 149,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "The Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (S.I. 2026/82).",
    "kind": "ref"
   },
   {
    "id": "b-128",
-   "order": 145,
+   "order": 150,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【米国】",
    "kind": "sub"
   },
   {
    "id": "b-129",
-   "order": 146,
+   "order": 151,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Family Educational Rights and Privacy Act, 20 U.S.C. §1232g; 34 C.F.R. Part 99.",
    "kind": "ref",
@@ -6652,35 +6835,35 @@ window.DB = {
   },
   {
    "id": "b-130",
-   "order": 147,
+   "order": 152,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Protection of Pupil Rights Amendment, 20 U.S.C. §1232h; 34 C.F.R. Part 98.",
    "kind": "ref"
   },
   {
    "id": "b-131",
-   "order": 148,
+   "order": 153,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Individuals with Disabilities Education Act, 20 U.S.C. §1412(a)(8); 34 C.F.R. §§300.610–300.627.",
    "kind": "ref"
   },
   {
    "id": "b-132",
-   "order": 149,
+   "order": 154,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Children’s Online Privacy Protection Act, 15 U.S.C. §§6501–6506; 16 C.F.R. Part 312.",
    "kind": "ref"
   },
   {
    "id": "b-133",
-   "order": 150,
+   "order": 155,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "California Business and Professions Code §22584 (Student Online Personal Information Protection Act, SOPIPA).",
    "kind": "ref"
   },
   {
    "id": "b-134",
-   "order": 151,
+   "order": 156,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "U.S. Department of Education, “Family Educational Rights and Privacy Act (FERPA)” 及び同省の関連FAQ，“PPRA Model Notice and Consent/Opt-Out for Specific Activities”.",
    "kind": "ref",
@@ -6688,14 +6871,14 @@ window.DB = {
   },
   {
    "id": "b-135",
-   "order": 152,
+   "order": 157,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "U.S. Department of Education, Privacy Technical Assistance Center, What constitutes de-identified records and information?（同センターのFAQ）.",
    "kind": "ref"
   },
   {
    "id": "b-136",
-   "order": 153,
+   "order": 158,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Federal Trade Commission, “Children’s Online Privacy Protection Rule (COPPA)”.",
    "kind": "ref",
@@ -6703,21 +6886,21 @@ window.DB = {
   },
   {
    "id": "b-137",
-   "order": 154,
+   "order": 159,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【韓国】",
    "kind": "sub"
   },
   {
    "id": "b-138",
-   "order": 155,
+   "order": 160,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "개인정보 보호법（個人情報保護法）법률 제16930호（2020年2月4日改正，同年8月5日施行）．",
    "kind": "ref"
   },
   {
    "id": "b-139",
-   "order": 156,
+   "order": 161,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "개인정보 보호법 법률 제21910호（2026年9月8日公布，2027年3月9日施行予定．28条の12から28条の15までを新設）．",
    "kind": "ref",
@@ -6725,7 +6908,7 @@ window.DB = {
   },
   {
    "id": "b-140",
-   "order": 157,
+   "order": 162,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "교육부・개인정보보호위원회「교육분야 가명·익명정보 처리 가이드라인」（教育部・個人情報保護委員会「教育分野 仮名・匿名情報処理ガイドライン」）2020年11月公表，2022年7月版及び2024年8月改訂版（掲載情報）．韓国個人情報保護法の法律第21910号による改正（2026年9月8日公布）は注(30)参照．",
    "kind": "ref",
