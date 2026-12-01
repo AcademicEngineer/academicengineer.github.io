@@ -381,6 +381,30 @@ window.DB = {
    "name": "米国著作権法",
    "full": "Copyright Act of 1976, 17 U.S.C. §107（フェアユース）。四つの要素（利用の目的及び性格、著作物の性質、利用された部分の量及び実質性、potential market への影響）を考慮して判断する。第11巡回区連邦控訴裁判所は、各要素に固定の重みを与えることも「10パーセント又は1章」のような基準を設けることも許されないとした。",
    "src": "https://www.law.cornell.edu/uscode/text/17/107"
+  },
+  {
+   "id": "eu-dsm",
+   "jur": "eu",
+   "kind": "指令",
+   "name": "DSM著作権指令",
+   "full": "Directive (EU) 2019/790 on copyright and related rights in the Digital Single Market（2019年4月17日）。5条が「デジタル及び越境の教授活動における著作物等の利用」を定める。",
+   "src": "https://www.legislation.gov.uk/eudr/2019/790/article/5/data.xht"
+  },
+  {
+   "id": "uk-cdpa",
+   "jur": "uk",
+   "kind": "法律",
+   "name": "英国著作権意匠特許法",
+   "full": "Copyright, Designs and Patents Act 1988。36条が教育機関による著作物の抜粋の複製及び伝達を定める（2014年改正）。英国は離脱により指令(EU)2019/790を国内法化していない。",
+   "src": "https://legislation.gov.uk/ukpga/1988/48/section/36"
+  },
+  {
+   "id": "kr-copyright",
+   "jur": "kr",
+   "kind": "法律",
+   "name": "韓国著作権法",
+   "full": "저작권법。25조が学校教育目的等への利用と補償金を定める。補償金受領団体は社団法人韓国複写伝送権協会であり、額は文化体育観光部の告示による。",
+   "src": "https://www.mcst.go.kr/kor/s_policy/copyright/class/classPopup.jsp"
   }
  ],
  "axes": [
@@ -485,6 +509,12 @@ window.DB = {
    "label": "要配慮個人情報の該当性（記述と推知）",
    "q": "教育データは要配慮個人情報か。機微な事項を推知できることは、その情報を機微なものとして扱う理由になるか。",
    "compare": "日本と韓国は限定列挙を採り、列挙された事項を内容とする記述が含まれることを要求する。推知させるにすぎない情報は含まない。EUとUKは特別カテゴリという列挙を置くが、明らかにする（revealing）という文言により、記述として含まれていなくても当該情報が特別カテゴリの事項を明らかにする場合を取り込む余地がある。米国FERPAは機微性による区分をもたず、教育記録であること自体で保護する。すなわち、記述の有無で線を引く法域と、情報が何を明らかにするかで線を引く法域と、記録の種類で線を引く法域がある。"
+  },
+  {
+   "id": "material",
+   "label": "教材の権利処理（著作権の層）",
+   "q": "教育データスペースに載る教材について、著作権の処理を誰が、いつ、どの水準で判断するのか。個別の事案ごとの事後的な評価か、事前の基準と集合的な調整か。",
+   "compare": "五法域のうち四つは、許容の範囲を法律又は指令の水準で事前に定め、残る調整を補償金又はライセンスという集合的な仕組みに移している。違いは、事前の基準を質的に置くか（日本の「不当に害する」、韓国の「授業に必要と認められる範囲」）量的に置くか（英国の5パーセント）、補償を必須とするか（日本・韓国）任意とするか（EU）、ライセンス市場を例外に優先させるか（英国・EU5条2項）である。米国だけが事前の基準を持たず、しかも第11巡回区は基準の定立それ自体を禁じた。すなわち個別判断に委ねる方式は一般的な解ではなく、少数の立場である。"
   }
  ],
  "cells": [
@@ -1344,6 +1374,51 @@ window.DB = {
     "kr-pipa-child"
    ],
    "summary": "23条が민감정보（センシティブ情報）として思想・信条、労働組合・政党への加入、政治的見解、健康、性生活等に関する情報及び大統領令で定める情報を掲げ、別途の同意等がなければ処理できないとする。日本と同じく列挙の方式である。"
+  },
+  {
+   "axis": "material",
+   "jur": "jp",
+   "status": "explicit",
+   "refs": [
+    "jp-copyright-35"
+   ],
+   "summary": "著作権法35条1項が、営利を目的としない教育機関において教育を担任する者及び授業を受ける者が、授業の過程における利用に供する目的で、必要と認められる限度で公表された著作物を複製・公衆送信・公の伝達することを認める。限界はただし書の「著作権者の利益を不当に害することとなる場合」という質的な基準である。2項は公衆送信について設置者に相当な額の補償金の支払を義務づけ、文化庁長官が指定する管理団体（一般社団法人授業目的公衆送信補償金等管理協会）への一括払いにより個々の権利者の許諾を不要にする。3項は授業の同時中継に2項を適用しない。"
+  },
+  {
+   "axis": "material",
+   "jur": "us",
+   "status": "none",
+   "refs": [
+    "us-copyright-107"
+   ],
+   "summary": "教育目的の利用を正面から許容する規定はなく、17 U.S.C. §107のフェアユースの四要素による個別判断に委ねられる。第11巡回区連邦控訴裁判所は、ジョージア州立大学のe-reserve訴訟において、四要素の均等な重み付け、「10パーセント又は1章」という基準、及び各要素への固定の比率の付与をいずれも誤りとし、「分析のいかなる段階においても数式を適用してはならない」として抜粋ごとの全体的な検討を命じた。補償金の仕組みはない。"
+  },
+  {
+   "axis": "material",
+   "jur": "eu",
+   "status": "explicit",
+   "refs": [
+    "eu-dsm-5"
+   ],
+   "summary": "DSM著作権指令5条1項が、教授の例示のための著作物のデジタル利用を非営利の目的の範囲内で認める例外を置くよう加盟国に義務づける（教育機関の責任の下、施設内又は生徒及び教職員のみがアクセスし得る安全な電子環境において。出所の明示を要する）。2項は、主として教育市場向けの資料及び楽譜について、適切なライセンスが容易に利用可能である場合に限り例外の適用を排除することを加盟国に認める。3項は安全な電子環境を通じた利用を教育機関の設立国で行われたものとみなす。4項は公正な補償を定めることを加盟国の裁量とする。"
+  },
+  {
+   "axis": "material",
+   "jur": "uk",
+   "status": "explicit",
+   "refs": [
+    "uk-cdpa-36"
+   ],
+   "summary": "1988年著作権意匠特許法36条が、教育機関により又はそのために、非営利の教授の目的で著作物の抜粋を複製し、当該教育機関の生徒及び教職員に伝達することを侵害としない（施設外への伝達は、生徒及び教職員のみがアクセスし得る安全な電子ネットワークを通じる場合に限る）。12か月の期間において複製し得るのは著作物の5パーセントまで。ライセンスが利用可能で教育機関がそれを知り又は知るべきであった場合には同条は適用されないが、5パーセントを下回るように制限するライセンス条項は効力を有しない。"
+  },
+  {
+   "axis": "material",
+   "jur": "kr",
+   "status": "explicit",
+   "refs": [
+    "kr-copyright-25"
+   ],
+   "summary": "著作権法25条が、学校その他の教育機関による授業の目的上必要と認められる範囲での公表された著作物の一部の複製・配布・公演・放送・伝送を認める（詩や楽曲のように一部では足りない場合は全部の利用を認める。コンピュータ・プログラムは別の基準）。大学等は利用の後に補償金を支払い、文化体育観光部長官が指定する社団法人韓国複写伝送権協会が受領して権利者に分配する。額は同部の告示により、従量方式又は包括方式で定まる。"
   }
  ],
  "provisions": [
@@ -3170,6 +3245,67 @@ window.DB = {
    "full": "条文全文は未収録（出典リンクを参照）。",
    "src": "https://www.law.cornell.edu/uscode/text/17/107",
    "text": "教育目的等の利用が公正な利用に当たるかを、①利用の目的及び性格、②著作物の性質、③利用された部分の量及び実質性、④potential market 又は価値への影響という四つの要素を考慮して判断する。"
+  },
+  {
+   "id": "eu-dsm-5",
+   "inst": "eu-dsm",
+   "cite": "5条",
+   "title": "デジタル及び越境の教授活動における著作物等の利用",
+   "axes": [
+    "material",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "条文全文は未収録（出典リンクを参照）。",
+   "src": "https://www.legislation.gov.uk/eudr/2019/790/article/5/data.xht",
+   "text": "1項：教育機関の責任の下で、その施設若しくは他の場所において、又は当該教育機関の生徒及び教職員のみがアクセスし得る安全な電子環境において、教授の例示のために著作物をデジタルに利用することを、非営利の目的の範囲内で認めるよう加盟国に求める。出所（著作者名を含む）の明示を要件とする。2項：主として教育市場向けに作成された資料又は楽譜について、教育機関の必要に応じた適切なライセンスが容易に利用可能である場合に限り、加盟国は例外の適用を排除できる。排除する場合はライセンスの存在を周知する。3項：安全な電子環境を通じて行われる利用は、当該教育機関が設立された加盟国においてのみ行われたものとみなす。4項：加盟国は権利者に対する公正な補償を定めることができる。"
+  },
+  {
+   "id": "uk-cdpa-36",
+   "inst": "uk-cdpa",
+   "cite": "36条",
+   "title": "教育機関による著作物の抜粋の複製及び使用",
+   "axes": [
+    "material",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "条文全文は未収録（出典リンクを参照）。",
+   "src": "https://legislation.gov.uk/ukpga/1988/48/section/36",
+   "text": "教育機関により又はそのために、非営利の教授の目的で著作物の抜粋を複製することを侵害としない（出所の明示を要する。実際上不可能な場合を除く）。当該複製物を当該教育機関の生徒及び教職員に伝達することも許容されるが、施設外への伝達は、生徒及び教職員のみがアクセスし得る安全な電子ネットワークを通じる場合に限る。12か月の期間において複製し得るのは著作物の5パーセントまで。ライセンスが利用可能であり、教育機関がその存在を知り又は知るべきであった場合には同条は適用されない。もっとも、5パーセントを下回るように複製し得る割合を制限するライセンス条項は効力を有しない。対象からは放送及び他の著作物に組み込まれていない美術の著作物が除かれる。"
+  },
+  {
+   "id": "kr-copyright-25",
+   "inst": "kr-copyright",
+   "cite": "25조",
+   "title": "학교교육 목적 등에의 이용（学校教育目的等への利用）",
+   "axes": [
+    "material",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "条文全文は未収録（出典リンクを参照）。",
+   "src": "https://www.mcst.go.kr/kor/s_policy/copyright/class/classPopup.jsp",
+   "text": "学校その他の教育機関が授業の目的上必要と認められる範囲において、公表された著作物の一部を複製・配布・公演・放送・伝送することを認める。詩や楽曲のように一部の利用では足りない場合は全部の利用を認める（コンピュータ・プログラムは別の基準による）。大学等は利用の後に補償金を支払い、文化体育観光部長官が指定する補償金受領団体（社団法人韓国複写伝送権協会）がこれを受領して権利者に分配する。額は同部の告示により定められ、教育機関は利用量に応じた従量方式と在学者数に応じた包括方式のいずれかを選択する。"
+  },
+  {
+   "id": "jp-toukei-33-2",
+   "inst": "jp-toukei",
+   "cite": "33条の2",
+   "title": "一般からの求めに応じた調査票情報の提供",
+   "axes": [
+    "stat",
+    "academic",
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "第三十三条の二　行政機関の長又は指定独立行政法人等は、前条第一項に定めるもののほか、総務省令で定めるところにより、一般からの求めに応じ、その行った統計調査に係る調査票情報を学術研究の発展に資する統計の作成等その他の行政機関の長又は指定独立行政法人等が行った統計調査に係る調査票情報の提供を受けて行うことについて相当の公益性を有する統計の作成等として総務省令で定めるものを行う者に提供することができる。\n２　前条第二項及び第四項の規定は前項の規定により調査票情報を提供した行政機関の長又は指定独立行政法人等について、同条第三項の規定は前項の規定により調査票情報の提供を受けた者について、それぞれ準用する。（以下略）",
+   "src": "https://laws.e-gov.go.jp/law/419AC0000000053",
+   "text": "一般からの求めに応じ、調査票情報を、学術研究の発展に資する統計の作成等その他相当の公益性を有する統計の作成等を行う者に提供することができる（平成30年法律第34号により新設）。33条2項・4項（公表等）を準用する。"
   }
  ],
  "glossary": [
@@ -6608,64 +6744,78 @@ window.DB = {
    "kind": "ref"
   },
   {
-   "id": "b-103",
+   "id": "b-163",
    "order": 122,
+   "sec": "Ⅴ　政府・行政機関等の資料（日本）",
+   "text": "文部科学省「調査票情報の二次的利用について」https://www.mext.go.jp/b_menu/toukei/mext_00005.html．",
+   "kind": "ref"
+  },
+  {
+   "id": "b-164",
+   "order": 123,
+   "sec": "Ⅴ　政府・行政機関等の資料（日本）",
+   "text": "渡邉雅之「教育データの個人情報保護法上の取扱いについて」教育データの利活用に関する有識者会議（第10回）資料2-3，令和4年6月24日．",
+   "kind": "ref"
+  },
+  {
+   "id": "b-103",
+   "order": 124,
    "sec": "Ⅵ　国会関係資料",
    "text": "第221回国会衆議院本会議第14号（2026年4月21日），同第20号（同年5月26日）．",
    "kind": "ref"
   },
   {
    "id": "b-104",
-   "order": 123,
+   "order": 125,
    "sec": "Ⅵ　国会関係資料",
    "text": "第221回国会衆議院 地域活性化・こども政策・デジタル社会形成に関する特別委員会第6号（2026年5月12日），同第7号（同月14日），同第8号（同月21日）．",
    "kind": "ref"
   },
   {
    "id": "b-105",
-   "order": 124,
+   "order": 126,
    "sec": "Ⅵ　国会関係資料",
    "text": "第221回国会参議院 デジタル社会の形成及び人工知能の活用等に関する特別委員会第5号（2026年6月17日），同（同年7月8日）．",
    "kind": "ref"
   },
   {
    "id": "b-106",
-   "order": 125,
+   "order": 127,
    "sec": "Ⅵ　国会関係資料",
    "text": "衆議院 地域活性化・こども政策・デジタル社会形成に関する特別委員会「個人情報の保護に関する法律等の一部を改正する法律案に対する附帯決議」2026年5月21日．",
    "kind": "ref"
   },
   {
    "id": "b-107",
-   "order": 126,
+   "order": 128,
    "sec": "Ⅵ　国会関係資料",
    "text": "参議院 デジタル社会の形成及び人工知能の活用等に関する特別委員会「個人情報の保護に関する法律等の一部を改正する法律案に対する附帯決議」2026年7月8日．",
    "kind": "ref"
   },
   {
    "id": "b-155",
-   "order": 127,
+   "order": 129,
    "sec": "Ⅵ　国会関係資料",
    "text": "第189回国会衆議院内閣委員会議録第5号（平成27年5月13日）・宇賀克也参考人発言．",
    "kind": "ref"
   },
   {
    "id": "b-156",
-   "order": 128,
+   "order": 130,
    "sec": "Ⅵ　国会関係資料",
    "text": "第204回国会衆議院内閣委員会総務委員会連合審査会議録第1号（令和3年3月24日）・福浦裕介政府参考人答弁．",
    "kind": "ref"
   },
   {
    "id": "b-108",
-   "order": 129,
+   "order": 131,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "大学ICT推進協議会 学術・教育コンテンツ共有流通部会「『教育・学習データ利活用ポリシー』のひな型の策定について」2023年1月26日．",
    "kind": "ref"
   },
   {
    "id": "b-109",
-   "order": 130,
+   "order": 132,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "一般社団法人大学IRコンソーシアム「IRシステム（IRiS）」．",
    "kind": "ref",
@@ -6673,7 +6823,7 @@ window.DB = {
   },
   {
    "id": "b-110",
-   "order": 131,
+   "order": 133,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "一般社団法人日本医療情報学会「2026年 個人情報保護法改正案『統計・AI例外（第30条の2第5項）』を懸念する意見書」2026年6月19日．",
    "kind": "ref",
@@ -6681,7 +6831,7 @@ window.DB = {
   },
   {
    "id": "b-111",
-   "order": 132,
+   "order": 134,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "自由民主党デジタル社会推進本部 AI・web3小委員会「AIホワイトペーパー2.0――AI駆動型国家への構造転換――」2026年5月19日．",
    "kind": "ref",
@@ -6689,28 +6839,28 @@ window.DB = {
   },
   {
    "id": "b-112",
-   "order": 133,
+   "order": 135,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "麻布大学「麻布大学におけるインスティテューショナル・リサーチに関する規程」令和2年9月28日制定（令和7年6月17日改正，令和7年7月1日施行）．",
    "kind": "ref"
   },
   {
    "id": "b-157",
-   "order": 134,
+   "order": 136,
    "sec": "Ⅶ　団体・学会等の資料",
    "text": "山口将大「医療等情報の利活用：日本版EHDSについて考える」PwC Japanグループ，2026年7月24日．",
    "kind": "ref"
   },
   {
    "id": "b-113",
-   "order": 135,
+   "order": 137,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【欧州連合】",
    "kind": "sub"
   },
   {
    "id": "b-114",
-   "order": 136,
+   "order": 138,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2016/679 (General Data Protection Regulation).",
    "kind": "ref",
@@ -6718,7 +6868,7 @@ window.DB = {
   },
   {
    "id": "b-115",
-   "order": 137,
+   "order": 139,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2022/868 on European data governance (Data Governance Act).",
    "kind": "ref",
@@ -6726,7 +6876,7 @@ window.DB = {
   },
   {
    "id": "b-116",
-   "order": 138,
+   "order": 140,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act).",
    "kind": "ref",
@@ -6734,7 +6884,7 @@ window.DB = {
   },
   {
    "id": "b-117",
-   "order": 139,
+   "order": 141,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2024/1689 (Artificial Intelligence Act). 2026年7月27日統合版を参照した．",
    "kind": "ref",
@@ -6742,7 +6892,7 @@ window.DB = {
   },
   {
    "id": "b-118",
-   "order": 140,
+   "order": 142,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2025/327 on the European Health Data Space.",
    "kind": "ref",
@@ -6750,7 +6900,7 @@ window.DB = {
   },
   {
    "id": "b-119",
-   "order": 141,
+   "order": 143,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI).",
    "kind": "ref",
@@ -6758,7 +6908,7 @@ window.DB = {
   },
   {
    "id": "b-120",
-   "order": 142,
+   "order": 144,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, Proposal for a Regulation … as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus), COM(2025) 837 final, 19 November 2025（手続番号 2025/0360(COD)．2026年11月現在，第一読会に係属中）．",
    "kind": "ref",
@@ -6766,7 +6916,7 @@ window.DB = {
   },
   {
    "id": "b-121",
-   "order": 143,
+   "order": 145,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Data Protection Board, Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models, 17 December 2024.",
    "kind": "ref",
@@ -6774,7 +6924,7 @@ window.DB = {
   },
   {
    "id": "b-122",
-   "order": 144,
+   "order": 146,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, AI Act Service Desk, “Annex III” 及び “How are AI agents addressed within the AI Act?”.",
    "kind": "ref",
@@ -6782,7 +6932,7 @@ window.DB = {
   },
   {
    "id": "b-123",
-   "order": 145,
+   "order": 147,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Article 29 Data Protection Working Party, Opinion 03/2013 on purpose limitation, 00569/13/EN (WP 203), adopted on 2 April 2013．",
    "kind": "ref",
@@ -6790,14 +6940,14 @@ window.DB = {
   },
   {
    "id": "b-124",
-   "order": 146,
+   "order": 148,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【英国】",
    "kind": "sub"
   },
   {
    "id": "b-125",
-   "order": 147,
+   "order": 149,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Data (Use and Access) Act 2025 (UK), s.86.",
    "kind": "ref",
@@ -6805,7 +6955,7 @@ window.DB = {
   },
   {
    "id": "b-126",
-   "order": 148,
+   "order": 150,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "UK GDPR, Articles 84A–84D（2026年2月5日施行後の現行規律）．",
    "kind": "ref",
@@ -6813,21 +6963,21 @@ window.DB = {
   },
   {
    "id": "b-127",
-   "order": 149,
+   "order": 151,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "The Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (S.I. 2026/82).",
    "kind": "ref"
   },
   {
    "id": "b-128",
-   "order": 150,
+   "order": 152,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【米国】",
    "kind": "sub"
   },
   {
    "id": "b-129",
-   "order": 151,
+   "order": 153,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Family Educational Rights and Privacy Act, 20 U.S.C. §1232g; 34 C.F.R. Part 99.",
    "kind": "ref",
@@ -6835,35 +6985,35 @@ window.DB = {
   },
   {
    "id": "b-130",
-   "order": 152,
+   "order": 154,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Protection of Pupil Rights Amendment, 20 U.S.C. §1232h; 34 C.F.R. Part 98.",
    "kind": "ref"
   },
   {
    "id": "b-131",
-   "order": 153,
+   "order": 155,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Individuals with Disabilities Education Act, 20 U.S.C. §1412(a)(8); 34 C.F.R. §§300.610–300.627.",
    "kind": "ref"
   },
   {
    "id": "b-132",
-   "order": 154,
+   "order": 156,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Children’s Online Privacy Protection Act, 15 U.S.C. §§6501–6506; 16 C.F.R. Part 312.",
    "kind": "ref"
   },
   {
    "id": "b-133",
-   "order": 155,
+   "order": 157,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "California Business and Professions Code §22584 (Student Online Personal Information Protection Act, SOPIPA).",
    "kind": "ref"
   },
   {
    "id": "b-134",
-   "order": 156,
+   "order": 158,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "U.S. Department of Education, “Family Educational Rights and Privacy Act (FERPA)” 及び同省の関連FAQ，“PPRA Model Notice and Consent/Opt-Out for Specific Activities”.",
    "kind": "ref",
@@ -6871,14 +7021,14 @@ window.DB = {
   },
   {
    "id": "b-135",
-   "order": 157,
+   "order": 159,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "U.S. Department of Education, Privacy Technical Assistance Center, What constitutes de-identified records and information?（同センターのFAQ）.",
    "kind": "ref"
   },
   {
    "id": "b-136",
-   "order": 158,
+   "order": 160,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Federal Trade Commission, “Children’s Online Privacy Protection Rule (COPPA)”.",
    "kind": "ref",
@@ -6886,21 +7036,21 @@ window.DB = {
   },
   {
    "id": "b-137",
-   "order": 159,
+   "order": 161,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【韓国】",
    "kind": "sub"
   },
   {
    "id": "b-138",
-   "order": 160,
+   "order": 162,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "개인정보 보호법（個人情報保護法）법률 제16930호（2020年2月4日改正，同年8月5日施行）．",
    "kind": "ref"
   },
   {
    "id": "b-139",
-   "order": 161,
+   "order": 163,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "개인정보 보호법 법률 제21910호（2026年9月8日公布，2027年3月9日施行予定．28条の12から28条の15までを新設）．",
    "kind": "ref",
@@ -6908,11 +7058,32 @@ window.DB = {
   },
   {
    "id": "b-140",
-   "order": 162,
+   "order": 164,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "교육부・개인정보보호위원회「교육분야 가명·익명정보 처리 가이드라인」（教育部・個人情報保護委員会「教育分野 仮名・匿名情報処理ガイドライン」）2020年11月公表，2022年7月版及び2024年8月改訂版（掲載情報）．韓国個人情報保護法の法律第21910号による改正（2026年9月8日公布）は注(30)参照．",
    "kind": "ref",
    "url": "https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20739"
+  },
+  {
+   "id": "b-165",
+   "order": 165,
+   "sec": "Ⅷ　外国法令・政策文書等",
+   "text": "Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on copyright and related rights in the Digital Single Market, Art. 5.",
+   "kind": "ref"
+  },
+  {
+   "id": "b-166",
+   "order": 166,
+   "sec": "Ⅷ　外国法令・政策文書等",
+   "text": "Copyright, Designs and Patents Act 1988 (UK), s. 36.",
+   "kind": "ref"
+  },
+  {
+   "id": "b-167",
+   "order": 167,
+   "sec": "Ⅷ　外国法令・政策文書等",
+   "text": "저작권법（韓国著作権法）25조．補償金の制度については大韓民国文化体育観光部「대학의 수업목적 저작물 이용과 보상금 제도」https://www.mcst.go.kr/kor/s_policy/copyright/class/classPopup.jsp．",
+   "kind": "ref"
   }
  ]
 };
