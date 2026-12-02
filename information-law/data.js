@@ -426,6 +426,32 @@ window.DB = {
     "material"
    ],
    "note": "各大学が生成AIの利用方針を定める際の出発点として機能している。教育機関としての方針、各授業における方針（シラバスへの記載方法）、及び成績評価への利用という三つの層で整理する構えを与えるが、AIに入力してよい情報の範囲については基準を示さない。"
+  },
+  {
+   "id": "us-harvard-sandbox",
+   "name": "AI Sandbox（ハーバード大学）",
+   "jur": "us",
+   "kind": "機関の運用",
+   "cite": "Harvard University Information Technology",
+   "year": "2023",
+   "axes": [
+    "vendor",
+    "transfer"
+   ],
+   "note": "複数の事業者のモデルを一つの画面から利用させる学内環境。入力した情報は大規模言語モデルの学習には用いられないとし、同大学の情報の格付けにおける第3水準までの機密情報について承認されているとする。利用できる範囲は一部の部局に限られる。"
+  },
+  {
+   "id": "ms-edp",
+   "name": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
+   "jur": "us",
+   "kind": "事業者の公表資料",
+   "cite": "Microsoft Learn",
+   "year": "2025",
+   "axes": [
+    "vendor",
+    "transfer"
+   ],
+   "note": "プロンプト、応答及びMicrosoft Graphを通じてアクセスされたデータについては、基盤モデルの学習に用いず、データ保護補遺（DPA）及び製品条項に基づき同社が処理者として取り扱うとする。他方、ウェブ検索のクエリについては、利用者及びテナントの識別子を除いて送信されるとしつつ、同社が独立した管理者として取り扱い、当該クエリはDPAの対象外でありEUデータ境界も適用されないとする。すなわち同一の役務の中に、委託として構成し得る部分と、事業者が自らの目的のために取り扱う部分とが併存する。"
   }
  ],
  "axes": [
@@ -498,7 +524,7 @@ window.DB = {
   {
    "id": "vendor",
    "label": "委託・第三者提供（AIベンダーへの提供）",
-   "q": "大学が外部のAI事業者にデータを渡すとき、どの枠組みで処理されるか。委託と第三者提供はどう分かれるか。",
+   "q": "大学が外部のAI事業者にデータを渡すとき、どの枠組みで処理されるか。委託と第三者提供はどう分かれるか。学習への再利用を契約で排除した「ウォールド・ガーデン」は、この区別にどう効くか。",
    "compare": "日本は委託と第三者提供を区別し、27条5項1号により委託に伴う提供は第三者提供にあたらないとする。委託と第三者提供の区別は日本法固有ではない。EU・英国は、処理の目的及び手段を決定するcontroller（GDPR4条7号）と、controllerのために処理するprocessor（同8号）を地位概念として区別し、28条1項が実体要件、3項が契約による規律を課し、目的・手段を自ら決定したprocessorは当該処理につきcontrollerとみなされる（10項）。韓国PIPAは、第三者提供を第3章第1節の17条（同意等を要件）で、処理委託を同章第2節の26条（文書化・委託内容と受託者の公開・受託者の教育監督・再委託への同意・受託者への各条準用）で、別個に規律する。米国FERPAも、外部委託先をschool officialとして扱う規定を置き、①本来は職員が行うinstitutional service or functionの遂行、②教育記録の利用・保管につき学校のdirect control下にあること、③§99.33(a)の再開示制限の適用を受けることを条件とする（34 C.F.R. §99.31(a)(1)(i)(B)）。したがって差異は区別の有無ではなく、区別の立て方（地位概念か、提供と委託という行為類型か、同意免除事由の一類型か）にある。AIベンダーへの提供がどの枠に入るかは、この構造の違いに左右される。"
   },
   {
@@ -4206,6 +4232,16 @@ window.DB = {
     "infra",
     "eddata"
    ]
+  },
+  {
+   "id": "g-walled-garden",
+   "term": "ウォールド・ガーデン（学内標準AI環境）",
+   "def": "外部事業者が提供する言語モデルを通信により利用しながら、機関との契約によって、入力された情報を当該事業者の基盤モデルの学習に再利用しないことを約させた環境。ハーバード大学のAIサンドボックス（入力情報を大規模言語モデルの学習に用いず、同大学の情報の格付けにおける第3水準までの機密情報について承認）や、九州大学が標準環境と位置付けるマイクロソフト365コパイロットがその例。法的には、受託者が独自の目的を持たないことを担保し、当該取扱いを委託（個人情報保護法27条5項1号）の枠内にとどめる方向に働くが、外国にある第三者への提供（28条）を解消するものではなく、また境界は機関が既に持つ情報の格付けに乗って引かれるため、答えるのは情報の所在の問いにとどまる。",
+   "axes": [
+    "vendor",
+    "transfer"
+   ],
+   "order": 1
   }
  ],
  "cases": [
@@ -7165,15 +7201,22 @@ window.DB = {
    "kind": "ref"
   },
   {
-   "id": "b-113",
+   "id": "b-190",
    "order": 156,
+   "sec": "Ⅶ　団体・学会等の資料",
+   "text": "九州大学「九州大学クラウドサービス利用ガイドライン」2026年4月1日；同「九州大学情報セキュリティ基本対策ガイドライン」．",
+   "kind": "ref"
+  },
+  {
+   "id": "b-113",
+   "order": 157,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【欧州連合】",
    "kind": "sub"
   },
   {
    "id": "b-114",
-   "order": 157,
+   "order": 158,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2016/679 (General Data Protection Regulation).",
    "kind": "ref",
@@ -7181,7 +7224,7 @@ window.DB = {
   },
   {
    "id": "b-115",
-   "order": 158,
+   "order": 159,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2022/868 on European data governance (Data Governance Act).",
    "kind": "ref",
@@ -7189,7 +7232,7 @@ window.DB = {
   },
   {
    "id": "b-116",
-   "order": 159,
+   "order": 160,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act).",
    "kind": "ref",
@@ -7197,7 +7240,7 @@ window.DB = {
   },
   {
    "id": "b-117",
-   "order": 160,
+   "order": 161,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2024/1689 (Artificial Intelligence Act). 2026年7月27日統合版を参照した．",
    "kind": "ref",
@@ -7205,7 +7248,7 @@ window.DB = {
   },
   {
    "id": "b-118",
-   "order": 161,
+   "order": 162,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2025/327 on the European Health Data Space.",
    "kind": "ref",
@@ -7213,7 +7256,7 @@ window.DB = {
   },
   {
    "id": "b-119",
-   "order": 162,
+   "order": 163,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI).",
    "kind": "ref",
@@ -7221,7 +7264,7 @@ window.DB = {
   },
   {
    "id": "b-120",
-   "order": 163,
+   "order": 164,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, Proposal for a Regulation … as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus), COM(2025) 837 final, 19 November 2025（手続番号 2025/0360(COD)．2026年11月現在，第一読会に係属中）．",
    "kind": "ref",
@@ -7229,7 +7272,7 @@ window.DB = {
   },
   {
    "id": "b-121",
-   "order": 164,
+   "order": 165,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Data Protection Board, Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models, 17 December 2024.",
    "kind": "ref",
@@ -7237,7 +7280,7 @@ window.DB = {
   },
   {
    "id": "b-122",
-   "order": 165,
+   "order": 166,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "European Commission, AI Act Service Desk, “Annex III” 及び “How are AI agents addressed within the AI Act?”.",
    "kind": "ref",
@@ -7245,7 +7288,7 @@ window.DB = {
   },
   {
    "id": "b-123",
-   "order": 166,
+   "order": 167,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Article 29 Data Protection Working Party, Opinion 03/2013 on purpose limitation, 00569/13/EN (WP 203), adopted on 2 April 2013．",
    "kind": "ref",
@@ -7253,14 +7296,14 @@ window.DB = {
   },
   {
    "id": "b-124",
-   "order": 167,
+   "order": 168,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【英国】",
    "kind": "sub"
   },
   {
    "id": "b-125",
-   "order": 168,
+   "order": 169,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Data (Use and Access) Act 2025 (UK), s.86.",
    "kind": "ref",
@@ -7268,7 +7311,7 @@ window.DB = {
   },
   {
    "id": "b-126",
-   "order": 169,
+   "order": 170,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "UK GDPR, Articles 84A–84D（2026年2月5日施行後の現行規律）．",
    "kind": "ref",
@@ -7276,21 +7319,21 @@ window.DB = {
   },
   {
    "id": "b-127",
-   "order": 170,
+   "order": 171,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "The Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (S.I. 2026/82).",
    "kind": "ref"
   },
   {
    "id": "b-128",
-   "order": 171,
+   "order": 172,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【米国】",
    "kind": "sub"
   },
   {
    "id": "b-129",
-   "order": 172,
+   "order": 173,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Family Educational Rights and Privacy Act, 20 U.S.C. §1232g; 34 C.F.R. Part 99.",
    "kind": "ref",
@@ -7298,35 +7341,35 @@ window.DB = {
   },
   {
    "id": "b-130",
-   "order": 173,
+   "order": 174,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Protection of Pupil Rights Amendment, 20 U.S.C. §1232h; 34 C.F.R. Part 98.",
    "kind": "ref"
   },
   {
    "id": "b-131",
-   "order": 174,
+   "order": 175,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Individuals with Disabilities Education Act, 20 U.S.C. §1412(a)(8); 34 C.F.R. §§300.610–300.627.",
    "kind": "ref"
   },
   {
    "id": "b-132",
-   "order": 175,
+   "order": 176,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Children’s Online Privacy Protection Act, 15 U.S.C. §§6501–6506; 16 C.F.R. Part 312.",
    "kind": "ref"
   },
   {
    "id": "b-133",
-   "order": 176,
+   "order": 177,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "California Business and Professions Code §22584 (Student Online Personal Information Protection Act, SOPIPA).",
    "kind": "ref"
   },
   {
    "id": "b-134",
-   "order": 177,
+   "order": 178,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "U.S. Department of Education, “Family Educational Rights and Privacy Act (FERPA)” 及び同省の関連FAQ，“PPRA Model Notice and Consent/Opt-Out for Specific Activities”.",
    "kind": "ref",
@@ -7334,14 +7377,14 @@ window.DB = {
   },
   {
    "id": "b-135",
-   "order": 178,
+   "order": 179,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "U.S. Department of Education, Privacy Technical Assistance Center, What constitutes de-identified records and information?（同センターのFAQ）.",
    "kind": "ref"
   },
   {
    "id": "b-136",
-   "order": 179,
+   "order": 180,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Federal Trade Commission, “Children’s Online Privacy Protection Rule (COPPA)”.",
    "kind": "ref",
@@ -7349,21 +7392,21 @@ window.DB = {
   },
   {
    "id": "b-137",
-   "order": 180,
+   "order": 181,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "【韓国】",
    "kind": "sub"
   },
   {
    "id": "b-138",
-   "order": 181,
+   "order": 182,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "개인정보 보호법（個人情報保護法）법률 제16930호（2020年2月4日改正，同年8月5日施行）．",
    "kind": "ref"
   },
   {
    "id": "b-139",
-   "order": 182,
+   "order": 183,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "개인정보 보호법 법률 제21910호（2026年9月8日公布，2027年3月9日施行予定．28条の12から28条の15までを新設）．",
    "kind": "ref",
@@ -7371,7 +7414,7 @@ window.DB = {
   },
   {
    "id": "b-140",
-   "order": 183,
+   "order": 184,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "교육부・개인정보보호위원회「교육분야 가명·익명정보 처리 가이드라인」（教育部・個人情報保護委員会「教育分野 仮名・匿名情報処理ガイドライン」）2020年11月公表，2022年7月版及び2024年8月改訂版（掲載情報）．韓国個人情報保護法の法律第21910号による改正（2026年9月8日公布）は注(30)参照．",
    "kind": "ref",
@@ -7379,30 +7422,44 @@ window.DB = {
   },
   {
    "id": "b-165",
-   "order": 184,
+   "order": 185,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on copyright and related rights in the Digital Single Market, Art. 5.",
    "kind": "ref"
   },
   {
    "id": "b-166",
-   "order": 185,
+   "order": 186,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Copyright, Designs and Patents Act 1988 (UK), s. 36.",
    "kind": "ref"
   },
   {
    "id": "b-167",
-   "order": 186,
+   "order": 187,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "저작권법（韓国著作権法）25조．補償金の制度については大韓民国文化体育観光部「대학의 수업목적 저작물 이용과 보상금 제도」https://www.mcst.go.kr/kor/s_policy/copyright/class/classPopup.jsp．",
    "kind": "ref"
   },
   {
    "id": "b-187",
-   "order": 187,
+   "order": 188,
    "sec": "Ⅷ　外国法令・政策文書等",
    "text": "Swarthmore College, Library and ITS Guidance For Students On Artificial Intelligence.",
+   "kind": "ref"
+  },
+  {
+   "id": "b-188",
+   "order": 189,
+   "sec": "Ⅷ　外国法令・政策文書等",
+   "text": "Harvard University Information Technology, \"AI Sandbox\".",
+   "kind": "ref"
+  },
+  {
+   "id": "b-189",
+   "order": 190,
+   "sec": "Ⅷ　外国法令・政策文書等",
+   "text": "Microsoft, \"Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat\" (Microsoft Learn).",
    "kind": "ref"
   }
  ]

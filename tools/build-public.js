@@ -44,9 +44,9 @@ DB.axes.forEach(a => { if (a.thesis !== undefined) { delete a.thesis; removed.th
 DB.cells.forEach(c => { if (c.memo) removed.cellMemo++; delete c.memo; });
 DB.provisions.forEach(p => { if (p.memo) removed.provMemo++; delete p.memo; });
 
-// 判例・先行研究・参考文献。memo と thesis（本稿との接続）に加えて、
+// 判例・先行研究・参考文献・用語・法令等。memo と thesis（検討メモ）に加えて、
 // 節番号 at も落とす。公開版では登場順（order）だけを残す。
-['cases', 'studies', 'biblio'].forEach(k => {
+['cases', 'studies', 'biblio', 'glossary', 'instruments'].forEach(k => {
   (DB[k] || []).forEach(o => {
     if (o.thesis !== undefined) { delete o.thesis; removed.thesis++; }
     if (o.memo !== undefined) { delete o.memo; removed.provMemo++; }
