@@ -9,7 +9,7 @@ window.DB = {
  "meta": {
   "title": "教育データ情報法データベース",
   "subtitle": "大学の教育データのAI利活用における情報法的考察 ── 比較法データベース",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "note": "条文は一次資料から全文を収録している（取得できなかったものは「条文全文は未取得」と表示する）。要旨・比較要約は作成者による要約であり、引用に用いる際は必ず出典リンクから原典を確認すること。「要検証」タグの付いた項目は未確認。"
  },
  "sources": [
@@ -478,6 +478,104 @@ window.DB = {
     }
    ],
    "verified": true
+  },
+  {
+   "id": "jp-digigyosei",
+   "jur": "jp",
+   "kind": "法律",
+   "name": "デジタル行政推進法",
+   "full": "情報通信技術を活用した行政の推進等に関する法律（平成14年法律第151号）。令和元年の改正で旧「行政手続等における情報通信の技術の利用に関する法律」（いわゆるデジタル手続法）から改称。現行在効版は令和8年法律第62号による改正後（令和8年11月2日施行）",
+   "src": "https://laws.e-gov.go.jp/law/414AC0000000151"
+  },
+  {
+   "id": "jp-digigyosei-rei",
+   "jur": "jp",
+   "kind": "政令",
+   "name": "デジタル行政推進法施行令",
+   "full": "情報通信技術を活用した行政の推進等に関する法律施行令（平成15年政令第27号）",
+   "src": "https://laws.e-gov.go.jp/law/415CO0000000027"
+  },
+  {
+   "id": "jp-kanmin",
+   "jur": "jp",
+   "kind": "法律",
+   "name": "官民データ活用推進基本法",
+   "full": "官民データ活用推進基本法（平成28年法律第103号）",
+   "src": "https://laws.e-gov.go.jp/law/428AC1000000103"
+  },
+  {
+   "id": "jp-shohisha",
+   "jur": "jp",
+   "kind": "法律",
+   "name": "消費者契約法",
+   "full": "消費者契約法（平成12年法律第61号）",
+   "src": "https://laws.e-gov.go.jp/law/412AC0000000061"
+  },
+  {
+   "id": "jp-minpo",
+   "jur": "jp",
+   "kind": "法律",
+   "name": "民法",
+   "full": "民法（明治29年法律第89号）。定型約款の規定（548条の2〜548条の4）は平成29年法律第44号により新設（令和2年4月1日施行）",
+   "src": "https://laws.e-gov.go.jp/law/129AC0000000089"
+  },
+  {
+   "id": "jp-ppc-gl",
+   "jur": "jp",
+   "kind": "ガイドライン",
+   "name": "個人情報保護法ガイドライン（通則編）",
+   "full": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」平成28年11月（令和8年6月一部改正）",
+   "src": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/"
+  },
+  {
+   "id": "jp-ppc-qa",
+   "jur": "jp",
+   "kind": "ガイドライン",
+   "name": "ガイドラインに関するQ&A",
+   "full": "個人情報保護委員会「「個人情報の保護に関する法律についてのガイドライン」に関するＱ＆Ａ」（令和8年10月30日更新）",
+   "src": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/"
+  },
+  {
+   "id": "jp-ppc-genai",
+   "jur": "jp",
+   "kind": "注意喚起",
+   "name": "生成AIサービスの利用に関する注意喚起等",
+   "full": "個人情報保護委員会「生成AIサービスの利用に関する注意喚起等」令和5年6月2日（別添1）",
+   "src": "https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf"
+  },
+  {
+   "id": "jp-mext-ryuiji",
+   "jur": "jp",
+   "kind": "通知",
+   "name": "教育データの利活用に係る留意事項（第4版）",
+   "full": "文部科学省「教育データの利活用に係る留意事項」第4版（令和8年4月）。公立学校編・国立学校編・私立学校編の3編構成で、国立学校編と私立学校編は第4版で新たに作成された。対象は初等中等教育段階",
+   "src": "https://www.mext.go.jp/a_menu/other/data_00007.htm"
+  },
+  {
+   "id": "eu-edpb-consent",
+   "jur": "eu",
+   "kind": "ガイドライン",
+   "name": "EDPB 同意ガイドライン",
+   "full": "European Data Protection Board, Guidelines 05/2020 on consent under Regulation 2016/679, Version 1.1 (adopted 4 May 2020)",
+   "src": "https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf"
+  },
+  {
+   "id": "us-harvard-genai",
+   "jur": "us",
+   "kind": "機関の運用",
+   "name": "Generative AI Guidelines（ハーバード大学）",
+   "full": "Harvard University Information Technology, \"Guidelines for the use of Generative AI tools at Harvard\"（定期的に更新。日付の表示なし）",
+   "src": "https://www.huit.harvard.edu/ai/guidelines",
+   "note": "ハーバード大学の生成AIガイドラインは、機密情報（第2水準以上。学生記録、非公開の研究データ、財務、人事、医療情報等を含む）を一般公開の生成AIツールに入力してはならないとし、大学の情報セキュリティ・データプライバシー部門が評価・承認したツールに限って入力を認める。調達したツールには、入力したデータが事業者のモデルの学習に用いられない旨の保証を含む契約上の保護があるとする。規律の対象は入力してよい情報とツールの範囲であり、大学自身が学生のデータを用いてモデルを学習させる場面は扱っていない。"
+  },
+  {
+   "id": "us-mit-genai",
+   "jur": "us",
+   "kind": "機関の運用",
+   "name": "Using Generative AI at MIT（MIT）",
+   "full": "MIT Information Systems and Technology (IS&T), \"Using Generative AI at MIT\"（初版の公表は2024年4月3日）",
+   "src": "https://ist.mit.edu/ai-guidance",
+   "note": "MITの指針は、大学の情報の格付け（低・中・高の3水準）に応じて、MITがライセンスした生成AIツールには低・中リスクの情報を入力でき、高リスクの情報はいかなる生成AIツールにも入力してはならないとする。一般公開のツールには中・高リスクの情報を入力できず、低リスクの情報も推奨されない。格付けの例では、FERPAの対象となる一部の学生情報（成績証明書等）が高リスクとされる。研究・人を対象とする情報は一意の識別子と結び付く場合に一段上の水準とされる。ハーバードと同じく、規律の対象は入力であってモデルの学習ではない。"
   }
  ],
  "axes": [
@@ -594,6 +692,12 @@ window.DB = {
    "label": "ハードローとソフトローの配分",
    "q": "規律の内容は、法律及び委任立法（ハードロー）と、指針・質疑応答・団体の規程・機関の方針（ソフトロー）とのどちらに置かれているか。両者はどう接続されているか。",
    "compare": "ハードローの層が最も厚いのはEUであり、GDPR・AI Act・欧州ヘルスデータスペース規則・データガバナンス法・DSM指令がいずれも規則又は指令の水準で要件を定める。しかも行動規範（GDPR40条）及び認証（42条）によって、ソフトローにハードローが位置を与えている。英国は実質要件を法律本文に書き込む傾向が強く、CDPA36条は12か月5パーセントという数量基準を法律で定めたうえで、これを下回らせる契約条項を無効とする。米国の連邦のハードローはFERPAと著作権法107条にとどまり、教材の権利処理は1976年のClassroom Guidelinesという私的合意に委ねられたが、裁判所がその規範性を否定したため事案ごとの司法判断に回帰した。韓国はガイドラインが実務を強く規律する点で日本に似るが、教育分野の具体的なガイドラインが現に存在する点で異なる。日本は、教育分野に固有のハードローを欠き、委任の密度が高く、2条13項の規則要件が未制定のまま、実際の規律の大半をガイドライン・質疑応答・機関の方針が担う。AI推進法13条は国に指針の整備を求めるが、分野も基準も示さない。授業目的公衆送信補償金規程は、私的団体の規程でありながら文化庁長官の認可を要し、著作権法35条2項に基づく点で両者の中間に位置する。"
+  },
+  {
+   "id": "private",
+   "label": "プライバシー権・契約による規律（個人情報保護法の外側）",
+   "q": "個人情報保護法を守っていても、プライバシー侵害の不法行為や約款規制によって違法・無効となる余地はあるか。学生は何を根拠に争えるか。",
+   "compare": "日本では個人情報保護法の遵守と私法上の評価が別の層に分かれ、学生が自ら争う経路は主として不法行為（プライバシー侵害）と、在学契約の条項に対する消費者契約法10条・定型約款の規律である。最高裁は在学契約を消費者契約に当たるとしており、入学時の包括的な同意条項はこの審査に服しうる。米国FERPAは私人の訴権を認めず（Gonzaga）、行政的な執行に集中させる。"
   }
  ],
  "cells": [
@@ -948,7 +1052,8 @@ window.DB = {
    "refs": [
     "jp-appi-35",
     "jp-appi-58",
-    "jp-appi-125"
+    "jp-appi-125",
+    "jp-ppc-qa-5-2"
    ],
    "summary": "35条の利用停止等請求は保有個人データを対象とする。モデルが保有個人データに当たるかは、出力又は照合による識別可能性、検索できるよう体系的に構成されているか（16条1項1号）、事業者の権限（16条4項）を個別に評価すべきであり、抽出可能性の低さだけで否定されるものではない。該当する場合でも、個々の学習データの寄与を選択的に除去する手法は確立していない。なお35条は、規律移行法人及び公立大学法人については58条1項により、地方公共団体の機関が大学を運営する業務については同条2項により適用されず、請求の根拠は98条（125条による適用と読替え）となる。"
   },
@@ -957,7 +1062,8 @@ window.DB = {
    "jur": "eu",
    "status": "partial",
    "refs": [
-    "eu-gdpr-17"
+    "eu-gdpr-17",
+    "eu-gdpr-5-1e"
    ],
    "summary": "17条の消去権は個人データを対象とする。学習済みモデルへの反映の扱いは解釈に委ねられ、確立した準則はない。",
    "verified": false
@@ -1049,7 +1155,9 @@ window.DB = {
     "jp-std",
     "jp-datautil-edu",
     "jp-datautil-mid",
-    "jp-dpf-cert"
+    "jp-dpf-cert",
+    "jp-digigyosei-3",
+    "jp-kanmin-3"
    ],
    "summary": "大学間の教育データ共用を直接規律する分野別法はない。場の構造を規律する一般的な制度としては、令和8年法律第57号による改正後のデジタル行政推進法が国等データ活用事業計画の認定を新設したが（改正後26条から34条まで）、その対象は国の行政機関等の保有するデータを活用する事業に限られる。教育DXロードマップは「国は個人の教育データを一元的に管理せず」として自治体による分散管理を前提としつつ、デジタル公共基盤の整備と教育分野の認証基盤の整理・実証を改定の主なポイントに掲げ、主体・データの真正性確保について2025年度の調査研究、2026年度の技術実証、2027年度以降の実証・実装支援という工程を置く。データ利活用制度の在り方に関する基本方針（2025年6月13日）は、教育データの認証基盤整備と文部科学省による制度検討（2026年度中をめど）を明記し、官民データ活用推進基本法の抜本改正や新法の検討を掲げる。"
   },
@@ -1063,9 +1171,10 @@ window.DB = {
     "eu-ehds-53",
     "eu-dga-ch4",
     "eu-opendata-research",
-    "eu-dataact-21"
+    "eu-dataact-21",
+    "eu-dga-3-2"
    ],
-   "summary": "基盤法（データガバナンス法・データ法）と分野別データスペース法の二層構造をとる。もっとも分野別法として成立したのは欧州ヘルスデータスペース規則のみで、金融データアクセス枠組規則（2023/0205(COD)）は議会の第一読会の立場を待つ段階、モビリティについては規則が存在しない。教育・スキル分野には法律がない。なおデータガバナンス法とオープンデータ指令は、いずれもデジタル・オムニバス規則案による廃止が提案されている。"
+   "summary": "基盤法（データガバナンス法・データ法）と分野別データスペース法の二層構造をとる。もっとも分野別法として成立したのは欧州ヘルスデータスペース規則のみで、金融データアクセス枠組規則（2023/0205(COD)）は議会の第一読会の立場を待つ段階、モビリティについては規則が存在しない。教育・スキル分野には法律がない。なおデータガバナンス法とオープンデータ指令は、いずれもデジタル・オムニバス規則案による廃止が提案されている。なお、データガバナンス法第2章（公的部門が保有する保護されたデータの再利用）は、教育施設が保有するデータを適用対象から除いている（3条2項(c)）。"
   },
   {
    "axis": "infra",
@@ -1184,9 +1293,11 @@ window.DB = {
    "status": "partial",
    "refs": [
     "us-ferpa-official",
-    "us-ferpa-studies"
+    "us-ferpa-studies",
+    "us-ferpa-99-33",
+    "us-ferpa-99-32"
    ],
-   "summary": "FERPAに「委託」概念はない。外部事業者は34 C.F.R. §99.31(a)(1)の school official に含める運用（outsourcing）で処理される。",
+   "summary": "FERPAに「委託」概念はない。外部事業者は34 C.F.R. §99.31(a)(1)の school official に含める運用（outsourcing）で処理される。受領者は開示の目的のためにのみ情報を利用でき（§99.33(a)(2)）、他への再開示には本人の事前同意を要する。もっとも学校職員の例外による開示は開示記録の対象外とされる（§99.32(d)(2)）。",
    "verified": false
   },
   {
@@ -1247,8 +1358,12 @@ window.DB = {
    "axis": "consent",
    "jur": "jp",
    "status": "absent",
-   "refs": [],
-   "summary": "同意の有効性に関する一般規定がない。在学関係に固有の規律もなく、ガイドラインとQ&Aで処理される。",
+   "refs": [
+    "jp-ppc-gl-2-16",
+    "jp-ppc-gl-3-1-1",
+    "jp-ppc-qa-4-18"
+   ],
+   "summary": "同意の有効性に関する一般規定がない。在学関係に固有の規律もなく、ガイドラインとQ&Aで処理される。ガイドライン通則編2-16は同意を「示された取扱方法」への承諾とし、判断に必要な合理的かつ適切な方法によることを求めるが、任意性には触れない。3-1-1は、行動・関心等を分析する場合には本人が予測・想定できる程度に利用目的を特定しなければならないとする。",
    "verified": false
   },
   {
@@ -1258,9 +1373,13 @@ window.DB = {
    "refs": [
     "eu-gdpr-4-11",
     "eu-gdpr-7-4",
-    "eu-dga-ch4"
+    "eu-dga-ch4",
+    "eu-gdpr-r43",
+    "eu-gdpr-7",
+    "eu-edpb-consent-imbalance",
+    "eu-edpb-consent-granularity"
    ],
-   "summary": "4条(11)が同意を「自由に与えられた」ものと定義し、7条4項が条件性を戒める。前文43は公的機関との関係など明らかな不均衡がある場合、同意は有効な法的根拠にならないとする。"
+   "summary": "4条(11)が同意を「自由に与えられた」ものと定義し、7条4項が条件性を戒める。前文43は公的機関との関係など明らかな不均衡がある場合、同意は有効な法的根拠にならないとする。EDPBの同意ガイドラインは、公立学校が学生に同意を求める例を挙げ、教育やサービスを拒まれない限りで真の選択たりうるとする。"
   },
   {
    "axis": "consent",
@@ -1277,7 +1396,9 @@ window.DB = {
    "jur": "us",
    "status": "partial",
    "refs": [
-    "us-ferpa-99-37"
+    "us-ferpa-99-37",
+    "us-ferpa-99-30",
+    "us-ferpa-99-7"
    ],
    "summary": "34 C.F.R. §99.30が署名入りの書面による同意を要求するが、任意性そのものを審査する枠組みはない。",
    "verified": false
@@ -1557,6 +1678,25 @@ window.DB = {
     "kr-pipa-28-12"
    ],
    "summary": "個人情報保護法と著作権法25条というハードローの下で、個人情報保護委員会の仮名情報処理ガイドライン及び教育部のガイドラインが実務を強く規律する。ガイドラインへの依存という点では日本に似るが、教育分野について具体的なガイドラインが現に存在する点で異なる。"
+  },
+  {
+   "axis": "private",
+   "jur": "jp",
+   "status": "partial",
+   "refs": [
+    "jp-shohisha-10",
+    "jp-minpo-548-2"
+   ],
+   "summary": "個人情報保護法の遵守とは別に、プライバシー侵害は不法行為として争われる（早稲田名簿事件、ベネッセ事件）。在学契約は消費者契約に当たるため（学納金返還訴訟）、入学時の同意条項は消費者契約法10条又は定型約款の不当条項規制（民法548条の2第2項）の審査に服しうる。国公立大学には憲法13条の層が加わる（住基ネット判決）。"
+  },
+  {
+   "axis": "private",
+   "jur": "us",
+   "status": "partial",
+   "refs": [
+    "us-ferpa-enf"
+   ],
+   "summary": "FERPAは私人の訴権を認めず（Gonzaga, 536 U.S. 273）、執行は教育省への苦情と連邦資金の打切りという行政的経路に集中する。州法上のプライバシー不法行為や州の学生データ保護法による救済は別の層となる。"
   }
  ],
  "provisions": [
@@ -3579,6 +3719,371 @@ window.DB = {
    "status": "explicit",
    "verified": false,
    "text": "政府は、人工知能関連技術をめぐる国際的な動向その他の社会経済情勢の変化を勘案しつつ、この法律の施行の状況について検討を加え、その結果に基づいて必要な措置を講ずるものとする。"
+  },
+  {
+   "id": "eu-gdpr-5-1e",
+   "inst": "eu-gdpr",
+   "cite": "5条1項(e)",
+   "title": "storage limitation（保存の制限）",
+   "axes": [
+    "erase",
+    "stat"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+   "full": "Article 5\nPrinciples relating to processing of personal data\n1.   Personal data shall be:\n(e) kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed; personal data may be stored for longer periods insofar as the personal data will be processed solely for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) subject to implementation of the appropriate technical and organisational measures required by this Regulation in order to safeguard the rights and freedoms of the data subject (‘storage limitation’);",
+   "text": "個人データは、取扱いの目的に必要な期間を超えてデータ主体を識別できる形式で保存してはならない。ただし、公共の利益における保管、科学的・歴史的研究又は統計の目的のためにのみ89条1項に従って取り扱われる限り、データ主体の権利及び自由を保護するために求められる適切な技術的・組織的措置を講じることを条件に、より長い期間保存することができる。"
+  },
+  {
+   "id": "eu-gdpr-6-1",
+   "inst": "eu-gdpr",
+   "cite": "6条1項",
+   "title": "Lawfulness of processing（取扱いの適法性）",
+   "axes": [
+    "consent",
+    "academic",
+    "vendor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+   "full": "Article 6\nLawfulness of processing\n1.   Processing shall be lawful only if and to the extent that at least one of the following applies:\n(a) the data subject has given consent to the processing of his or her personal data for one or more specific purposes;\n(b) processing is necessary for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract;\n(c) processing is necessary for compliance with a legal obligation to which the controller is subject;\n(d) processing is necessary in order to protect the vital interests of the data subject or of another natural person;\n(e) processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller;\n(f) processing is necessary for the purposes of the legitimate interests pursued by the controller or by a third party, except where such interests are overridden by the interests or fundamental rights and freedoms of the data subject which require protection of personal data, in particular where the data subject is a child.\nPoint (f) of the first subparagraph shall not apply to processing carried out by public authorities in the performance of their tasks.",
+   "text": "取扱いは、(a)同意、(b)契約の履行、(c)法的義務の遵守、(d)生命に関する利益の保護、(e)公共の利益又は公的権限の行使としての職務の遂行、(f)正当な利益（データ主体の利益又は基本権が優越する場合を除く）のいずれかに当たる場合に限り適法である。(f)は、公的機関がその職務の遂行として行う取扱いには適用されない。"
+  },
+  {
+   "id": "eu-gdpr-7",
+   "inst": "eu-gdpr",
+   "cite": "7条1項〜3項",
+   "title": "Conditions for consent（同意の条件）",
+   "axes": [
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+   "full": "Article 7\nConditions for consent\n1.   Where processing is based on consent, the controller shall be able to demonstrate that the data subject has consented to processing of his or her personal data.\n2.   If the data subject's consent is given in the context of a written declaration which also concerns other matters, the request for consent shall be presented in a manner which is clearly distinguishable from the other matters, in an intelligible and easily accessible form, using clear and plain language. Any part of such a declaration which constitutes an infringement of this Regulation shall not be binding.\n3.   The data subject shall have the right to withdraw his or her consent at any time. The withdrawal of consent shall not affect the lawfulness of processing based on consent before its withdrawal. Prior to giving consent, the data subject shall be informed thereof. It shall be as easy to withdraw as to give consent.",
+   "text": "同意に基づく場合、管理者は同意があったことを証明できなければならない（1項）。他の事項も扱う書面の中で同意を求める場合は、他の事項と明確に区別できる方法で、理解しやすく容易にアクセスできる形式により、明確かつ平易な言葉で求めなければならず、本規則に違反する部分は拘束力を持たない（2項）。データ主体はいつでも同意を撤回でき、撤回は同意と同じく容易でなければならない（3項）。4項は既収録（eu-gdpr-7-4）。"
+  },
+  {
+   "id": "eu-gdpr-r43",
+   "inst": "eu-gdpr",
+   "cite": "前文43",
+   "title": "Recital 43（明らかな不均衡と同意）",
+   "axes": [
+    "consent",
+    "minor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+   "full": "(43) In order to ensure that consent is freely given, consent should not provide a valid legal ground for the processing of personal data in a specific case where there is a clear imbalance between the data subject and the controller, in particular where the controller is a public authority and it is therefore unlikely that consent was freely given in all the circumstances of that specific situation. Consent is presumed not to be freely given if it does not allow separate consent to be given to different personal data processing operations despite it being appropriate in the individual case, or if the performance of a contract, including the provision of a service, is dependent on the consent despite such consent not being necessary for such performance.",
+   "text": "データ主体と管理者との間に明らかな不均衡がある場合、とりわけ管理者が公的機関である場合には、同意は有効な法的根拠とならない。異なる取扱いに個別の同意を与える機会がない場合、又は契約の履行が必要のない同意に依存させられている場合には、同意は自由に与えられたものでないと推定される。"
+  },
+  {
+   "id": "eu-gdpr-r50",
+   "inst": "eu-gdpr",
+   "cite": "前文50",
+   "title": "Recital 50（目的外の取扱いと合理的な期待）",
+   "axes": [
+    "consent",
+    "stat"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+   "full": "(50) The processing of personal data for purposes other than those for which the personal data were initially collected should be allowed only where the processing is compatible with the purposes for which the personal data were initially collected. In such a case, no legal basis separate from that which allowed the collection of the personal data is required. [...] Further processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes should be considered to be compatible lawful processing operations. [...] In order to ascertain whether a purpose of further processing is compatible with the purpose for which the personal data are initially collected, the controller, after having met all the requirements for the lawfulness of the original processing, should take into account, inter alia: any link between those purposes and the purposes of the intended further processing; the context in which the personal data have been collected, in particular the reasonable expectations of data subjects based on their relationship with the controller as to their further use; the nature of the personal data; the consequences of the intended further processing for data subjects; and the existence of appropriate safeguards in both the original and intended further processing operations.",
+   "text": "当初の目的以外の取扱いは、当初の目的と両立する場合にのみ認められ、その場合は収集時と別の法的根拠を要しない。統計・研究目的等の更なる取扱いは両立するものとみなされる。両立性の判断では、目的間の関連、収集の文脈（とりわけ管理者との関係に基づく更なる利用についてのデータ主体の合理的な期待）、データの性質、データ主体への帰結、適切な保護措置の有無を考慮する。"
+  },
+  {
+   "id": "eu-dga-3-2",
+   "inst": "eu-dga",
+   "cite": "3条2項",
+   "title": "Categories of data（第2章の適用除外）",
+   "axes": [
+    "infra",
+    "eddata"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0868",
+   "full": "Article 3\nCategories of data\n2.   This Chapter does not apply to:\n(a) data held by public undertakings;\n(b) data held by public service broadcasters and their subsidiaries, and by other bodies or their subsidiaries for the fulfilment of a public service broadcasting remit;\n(c) data held by cultural establishments and educational establishments;\n(d) data held by public sector bodies which are protected for reasons of public security, defence or national security; or\n(e) data the supply of which is an activity falling outside the scope of the public task of the public sector bodies concerned as defined by law or by other binding rules in the Member State concerned, or, in the absence of such rules, as defined in accordance with common administrative practice in that Member State, provided that the scope of the public tasks is transparent and subject to review.",
+   "text": "第2章（公的部門が保有する保護されたデータの再利用）は、公企業、公共放送事業者、文化施設及び教育施設が保有するデータ、公共の安全・防衛・国家安全保障を理由に保護されたデータ、公的任務の範囲外の提供には適用されない。"
+  },
+  {
+   "id": "us-ferpa-99-7",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.7",
+   "title": "What must an educational agency or institution include in its annual notification?（年次通知）",
+   "axes": [
+    "consent",
+    "vendor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-A/section-99.7",
+   "full": "(a)(1) Each educational agency or institution shall annually notify parents of students currently in attendance, or eligible students currently in attendance, of their rights under the Act and this part.\n(2) The notice must inform parents or eligible students that they have the right to—\n(i) Inspect and review the student's education records;\n(ii) Seek amendment of the student's education records that the parent or eligible student believes to be inaccurate, misleading, or otherwise in violation of the student's privacy rights;\n(iii) Consent to disclosures of personally identifiable information contained in the student's education records, except to the extent that the Act and § 99.31 authorize disclosure without consent; and\n(iv) File with the Department a complaint under §§ 99.63 and 99.64 concerning alleged failures by the educational agency or institution to comply with the requirements of the Act and this part.\n(3) The notice must include all of the following:\n(i) The procedure for exercising the right to inspect and review education records.\n(ii) The procedure for requesting amendment of records under § 99.20.\n(iii) If the educational agency or institution has a policy of disclosing education records under § 99.31(a)(1), a specification of criteria for determining who constitutes a school official and what constitutes a legitimate educational interest.\n(b) An educational agency or institution may provide this notice by any means that are reasonably likely to inform the parents or eligible students of their rights. [...]",
+   "text": "教育機関は、在籍する学生（又は親）に対し、閲覧・訂正・開示への同意・苦情申立ての権利を毎年通知しなければならない。学校職員の例外（§99.31(a)(1)）により開示する方針をとる場合には、誰が学校職員に当たり、何が正当な教育上の利益に当たるかの基準を通知に含めなければならない。"
+  },
+  {
+   "id": "us-ferpa-99-30",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.30",
+   "title": "Under what conditions is prior consent required to disclose information?（事前同意の要件）",
+   "axes": [
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-D/section-99.30",
+   "full": "(a) The parent or eligible student shall provide a signed and dated written consent before an educational agency or institution discloses personally identifiable information from the student's education records, except as provided in § 99.31.\n(b) The written consent must:\n(1) Specify the records that may be disclosed;\n(2) State the purpose of the disclosure; and\n(3) Identify the party or class of parties to whom the disclosure may be made.\n(c) When a disclosure is made under paragraph (a) of this section:\n(1) If a parent or eligible student so requests, the educational agency or institution shall provide him or her with a copy of the records disclosed; and\n(2) If the parent of a student who is not an eligible student so requests, the agency or institution shall provide the student with a copy of the records disclosed.\n(d) \"Signed and dated written consent\" under this part may include a record and signature in electronic form that—\n(1) Identifies and authenticates a particular person as the source of the electronic consent; and\n(2) Indicates such person's approval of the information contained in the electronic consent.",
+   "text": "§99.31の例外に当たらない開示には、署名と日付のある書面による同意を要する。同意書には、①開示しうる記録、②開示の目的、③開示先（又はその類型）を特定しなければならない。"
+  },
+  {
+   "id": "us-ferpa-99-32",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.32",
+   "title": "What recordkeeping requirements exist concerning requests and disclosures?（開示記録の作成・保存）",
+   "axes": [
+    "vendor",
+    "enforce"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-D/section-99.32",
+   "text": "教育機関は、教育記録からの個人識別情報の閲覧請求及び開示ごとに、請求者・受領者と、その者が有していた正当な利益を記録し、当該教育記録が保存される限り保存しなければならない（(a)）。学生本人（又は親）はこの記録を閲覧できる（(c)）。ただし、本人・学校職員・本人の書面同意を得た者・ディレクトリ情報の請求者への開示等は記録の対象外（(d)）。"
+  },
+  {
+   "id": "us-ferpa-99-33",
+   "inst": "us-ferpa",
+   "cite": "34 C.F.R. §99.33",
+   "title": "What limitations apply to the redisclosure of information?（再開示の制限）",
+   "axes": [
+    "vendor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "src": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-D/section-99.33",
+   "full": "(a)(1) An educational agency or institution may disclose personally identifiable information from an education record only on the condition that the party to whom the information is disclosed will not disclose the information to any other party without the prior consent of the parent or eligible student.\n(2) The officers, employees, and agents of a party that receives information under paragraph (a)(1) of this section may use the information, but only for the purposes for which the disclosure was made.\n[...]\n(d) An educational agency or institution must inform a party to whom disclosure is made of the requirements of paragraph (a) of this section except for disclosures made under §§ 99.31(a)(8), (9), (11), (12), (14), (15), and (16), and to information that postsecondary institutions are required to disclose under the Clery Act to the accuser and accused regarding the outcome of any campus disciplinary proceeding brought alleging a sexual offense.",
+   "text": "教育機関は、受領者が本人（又は親）の事前同意なく他に開示しないことを条件としてのみ開示できる（(a)(1)）。受領者の役員・従業員・代理人は、開示の目的のためにのみ情報を利用できる（(a)(2)）。教育機関は受領者にこの制限を告知しなければならない（(d)）。"
+  },
+  {
+   "id": "jp-shohisha-10",
+   "inst": "jp-shohisha",
+   "cite": "10条",
+   "title": "消費者の利益を一方的に害する条項の無効",
+   "axes": [
+    "private",
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（消費者の利益を一方的に害する条項の無効）\n第十条　消費者の不作為をもって当該消費者が新たな消費者契約の申込み又はその承諾の意思表示をしたものとみなす条項その他の法令中の公の秩序に関しない規定の適用による場合に比して消費者の権利を制限し又は消費者の義務を加重する消費者契約の条項であって、民法第一条第二項に規定する基本原則に反して消費者の利益を一方的に害するものは、無効とする。",
+   "text": "任意規定の適用による場合に比べて消費者の権利を制限し又は義務を加重する条項であって、信義則に反して消費者の利益を一方的に害するものは無効とする。"
+  },
+  {
+   "id": "jp-minpo-548-2",
+   "inst": "jp-minpo",
+   "cite": "548条の2",
+   "title": "定型約款の合意",
+   "axes": [
+    "private",
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（定型約款の合意）\n第五百四十八条の二　定型取引（ある特定の者が不特定多数の者を相手方として行う取引であって、その内容の全部又は一部が画一的であることがその双方にとって合理的なものをいう。以下同じ。）を行うことの合意（次条において「定型取引合意」という。）をした者は、次に掲げる場合には、定型約款（定型取引において、契約の内容とすることを目的としてその特定の者により準備された条項の総体をいう。以下同じ。）の個別の条項についても合意をしたものとみなす。\n一　定型約款を契約の内容とする旨の合意をしたとき。\n二　定型約款を準備した者（以下「定型約款準備者」という。）があらかじめその定型約款を契約の内容とする旨を相手方に表示していたとき。\n２　前項の規定にかかわらず、同項の条項のうち、相手方の権利を制限し、又は相手方の義務を加重する条項であって、その定型取引の態様及びその実情並びに取引上の社会通念に照らして第一条第二項に規定する基本原則に反して相手方の利益を一方的に害すると認められるものについては、合意をしなかったものとみなす。",
+   "text": "定型約款を契約の内容とする旨の合意等があれば個別の条項にも合意したものとみなす（1項）。ただし、相手方の権利を制限し又は義務を加重する条項であって、取引の態様・実情・社会通念に照らして信義則に反し相手方の利益を一方的に害すると認められるものは、合意しなかったものとみなす（2項）。"
+  },
+  {
+   "id": "jp-digigyosei-1",
+   "inst": "jp-digigyosei",
+   "cite": "1条",
+   "title": "目的",
+   "axes": [
+    "infra",
+    "purpose"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（目的）\n第一条　この法律は、デジタル社会形成基本法（令和三年法律第三十五号）第十七条及び官民データ活用推進基本法（平成二十八年法律第百三号）第七条の規定に基づく法制上の措置として、国、地方公共団体、民間事業者、国民その他の者があらゆる活動において情報通信技術（デジタル社会形成基本法第二条に規定する情報通信技術をいう。以下同じ。）の便益を享受できる社会が実現されるよう、情報通信技術を活用した行政の推進について、その基本原則及び情報システムの整備、情報通信技術の利用のための能力又は利用の機会における格差の是正その他の情報通信技術を利用する方法により手続等を行うために必要となる事項を定めるとともに、民間手続における情報通信技術の活用の促進に関する施策、国の公的基礎情報データベース（デジタル社会形成基本法第三十一条に規定する公的基礎情報データベースをいう。第四章において同じ。）の整備及び改善の推進に関する施策並びに情報通信技術の効果的な活用の推進に関する施策について定めることにより、手続等に係る関係者の利便性の向上、行政運営の簡素化及び効率化並びに社会経済活動の更なる円滑化を図り、もって国民生活の向上及び国民経済の健全な発展に寄与することを目的とする。",
+   "text": "デジタル社会形成基本法17条及び官民データ活用推進基本法7条に基づく法制上の措置として、手続等を情報通信技術を利用して行うために必要な事項等を定め、利便性の向上、行政運営の簡素化・効率化等を図る。"
+  },
+  {
+   "id": "jp-digigyosei-3",
+   "inst": "jp-digigyosei",
+   "cite": "3条2号・3号",
+   "title": "定義（行政機関等・国の行政機関等）",
+   "axes": [
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（定義）\n第三条　この法律において、次の各号に掲げる用語の意義は、当該各号に定めるところによる。\n二　行政機関等　次に掲げるものをいう。\nイ　内閣、法律の規定に基づき内閣に置かれる機関若しくは内閣の所轄の下に置かれる機関、宮内庁、内閣府設置法（平成十一年法律第八十九号）第四十九条第一項若しくは第二項に規定する機関、国家行政組織法（昭和二十三年法律第百二十号）第三条第二項に規定する機関若しくは会計検査院又はこれらに置かれる機関\nロ　イに掲げる機関の職員であって法律上独立に権限を行使することを認められたもの\nハ　地方公共団体又はその機関（議会を除く。）\nニ　独立行政法人（独立行政法人通則法（平成十一年法律第百三号）第二条第一項に規定する独立行政法人をいう。ヘにおいて同じ。）\nホ　地方独立行政法人（地方独立行政法人法（平成十五年法律第百十八号）第二条第一項に規定する地方独立行政法人をいう。ヘにおいて同じ。）\nヘ　法律により直接に設立された法人、特別の法律により特別の設立行為をもって設立された法人（独立行政法人を除く。）又は特別の法律により設立され、かつ、その設立に関し行政庁の認可を要する法人（地方独立行政法人を除く。）のうち、政令で定めるもの\nト　行政庁が法律の規定に基づく試験、検査、検定、登録その他の行政上の事務について当該法律に基づきその全部又は一部を行わせる者を指定した場合におけるその指定を受けた者\nチ　ニからトまでに掲げる者（トに掲げる者については、当該者が法人である場合に限る。）の長\n三　国の行政機関等　次に掲げるものをいう。\nイ　前号イ及びロに掲げるもの\nロ　前号ニ及びヘからチまでに掲げる者のうちその者に係る手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化のために当該手続等における情報通信技術の利用の確保が必要なものとして政令で定めるもの",
+   "text": "「行政機関等」は、国の行政機関、地方公共団体、独立行政法人、地方独立行政法人（ホ）及び特殊法人等のうち政令で定めるもの（ヘ）等をいう。「国の行政機関等」は、国の行政機関と、ニ及びヘからチまでの者のうち政令で定めるものに限られる。"
+  },
+  {
+   "id": "jp-digigyosei-rei-1",
+   "inst": "jp-digigyosei-rei",
+   "cite": "1条",
+   "title": "法第三条第二号ヘの政令で定める法人",
+   "axes": [
+    "infra"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "text": "法3条2号ヘの政令で定める法人として、国立大学法人、大学共同利用機関法人、放送大学学園、沖縄科学技術大学院大学学園、日本私立学校振興・共済事業団などを列挙する（全文は列挙が長いため要約のみ収録）。"
+  },
+  {
+   "id": "jp-kanmin-2",
+   "inst": "jp-kanmin",
+   "cite": "2条1項",
+   "title": "定義（官民データ）",
+   "axes": [
+    "infra",
+    "eddata"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（定義）\n第二条　この法律において「官民データ」とは、電磁的記録（電子的方式、磁気的方式その他人の知覚によっては認識することができない方式で作られる記録をいう。第十三条第二項において同じ。）に記録された情報（国の安全を損ない、公の秩序の維持を妨げ、又は公衆の安全の保護に支障を来すことになるおそれがあるものを除く。）であって、国若しくは地方公共団体又は独立行政法人（独立行政法人通則法（平成十一年法律第百三号）第二条第一項に規定する独立行政法人をいう。）若しくはその他の事業者により、その事務又は事業の遂行に当たり、管理され、利用され、又は提供されるものをいう。",
+   "text": "「官民データ」とは、電磁的記録に記録された情報であって、国、地方公共団体、独立行政法人又はその他の事業者により、その事務又は事業の遂行に当たり管理・利用・提供されるもの（国の安全等を害するおそれのあるものを除く）をいう。"
+  },
+  {
+   "id": "jp-kanmin-3",
+   "inst": "jp-kanmin",
+   "cite": "3条",
+   "title": "基本理念",
+   "axes": [
+    "infra",
+    "purpose",
+    "norm"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "（基本理念）\n第三条　官民データ活用の推進は、デジタル社会形成基本法（令和三年法律第三十五号）及びサイバーセキュリティ基本法（平成二十六年法律第百四号）、個人情報の保護に関する法律（平成十五年法律第五十七号）、行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）その他の関係法律による施策と相まって、個人及び法人の権利利益を保護しつつ情報の円滑な流通の確保を図ることを旨として、行われなければならない。\n２　官民データ活用の推進は、地域経済の活性化及び地域における就業の機会の創出を通じた自立的で個性豊かな地域社会の形成並びに新たな事業の創出並びに産業の健全な発展及び国際競争力の強化を図ることにより、活力ある日本社会の実現に寄与することを旨として、行われなければならない。\n３　官民データ活用の推進は、国及び地方公共団体における施策の企画及び立案が官民データ活用により得られた情報を根拠として行われることにより、効果的かつ効率的な行政の推進に資することを旨として、行われなければならない。\n４　官民データ活用の推進に当たっては、情報通信技術（デジタル社会形成基本法第二条に規定する情報通信技術をいう。以下同じ。）の利用における安全性及び信頼性が確保されるとともに、個人及び法人の権利利益、国の安全等が害されることのないようにされなければならない。\n５　官民データ活用の推進に当たっては、国民の利便性の向上を図るとともに、行政運営の簡素化及び効率化に資するよう、国民の利便性の向上に資する分野及び当該分野以外の行政分野において、情報通信技術の更なる活用の促進が図られなければならない。\n６　官民データ活用の推進に当たっては、個人及び法人の権利利益を保護しつつ、個人に関する官民データの適正な活用を図るために必要な基盤の整備がなされなければならない。\n７　官民データ活用の推進に当たっては、官民データを活用する多様な主体の連携を確保するため、情報システムに係る規格の整備及び互換性の確保その他の官民データの円滑な流通の確保を図るために必要な基盤の整備がなされなければならない。\n８　官民データ活用の推進に当たっては、官民データの効果的かつ効率的な活用を図るため、人工知能関連技術、インターネット・オブ・シングス活用関連技術、クラウド・コンピューティング・サービス関連技術その他の先端的な技術の活用が促進されなければならない。",
+   "text": "官民データ活用の推進は、個人情報保護法等の関係法律による施策と相まって、個人及び法人の権利利益を保護しつつ情報の円滑な流通を確保することを旨とする（1項）。個人に関する官民データの適正な活用のための基盤の整備（6項）、AI等の先端技術の活用の促進（8項）を掲げる。"
+  },
+  {
+   "id": "jp-ppc-gl-3-1-1",
+   "inst": "jp-ppc-gl",
+   "cite": "3-1-1",
+   "title": "利用目的の特定（法第17条第1項関係）",
+   "axes": [
+    "consent",
+    "purpose"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "個人情報取扱事業者は、個人情報を取り扱うに当たっては、利用目的をできる限り具体的に特定しなければならないが、利用目的の特定に当たっては、利用目的を単に抽象的、一般的に特定するのではなく、個人情報が個人情報取扱事業者において、最終的にどのような事業の用に供され、どのような目的で個人情報を利用されるのかが、本人にとって一般的かつ合理的に想定できる程度に具体的に特定することが望ましい（※1）（※2）。\n［中略］\n【具体的に利用目的を特定していない事例】\n事例1）「事業活動に用いるため」\n事例2）「マーケティング活動に用いるため」\n（※1）「利用目的の特定」の趣旨は、個人情報を取り扱う者が、個人情報がどのような事業の用に供され、どのような目的で利用されるかについて明確な認識を持ち、できるだけ具体的に明確にすることにより、個人情報が取り扱われる範囲を確定するとともに、本人の予測を可能とすることである。\n本人が、自らの個人情報がどのように取り扱われることとなるか、利用目的から合理的に予測・想定できないような場合は、この趣旨に沿ってできる限り利用目的を特定したことにはならない。\n例えば、本人から得た情報から、本人に関する行動・関心等の情報を分析する場合、個人情報取扱事業者は、どのような取扱いが行われているかを本人が予測・想定できる程度に利用目的を特定しなければならない。\n【本人から得た情報から、行動・関心等の情報を分析する場合に具体的に利用目的を特定している事例】\n事例1）「取得した閲覧履歴や購買履歴等の情報を分析して、趣味・嗜好に応じた新商品・サービスに関する広告のために利用いたします。」\n事例2）「取得した行動履歴等の情報を分析し、信用スコアを算出した上で、当該スコアを第三者へ提供いたします。」\n［中略］\nまた、単に「事業活動」、「お客様のサービスの向上」等のように抽象的、一般的な内容を利用目的とすることは、できる限り具体的に特定したことにはならないと解される。",
+   "text": "利用目的は、本人にとって一般的かつ合理的に想定できる程度に具体的に特定することが望ましい。本人から得た情報から行動・関心等を分析する場合は、どのような取扱いが行われているかを本人が予測・想定できる程度に利用目的を特定しなければならない。「事業活動」「お客様のサービスの向上」等の抽象的な目的は、できる限り具体的に特定したことにはならない。"
+  },
+  {
+   "id": "jp-ppc-gl-2-16",
+   "inst": "jp-ppc-gl",
+   "cite": "2-16",
+   "title": "「本人の同意」",
+   "axes": [
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "「本人の同意」とは、本人の個人情報が、個人情報取扱事業者によって示された取扱方法で取り扱われることを承諾する旨の当該本人の意思表示をいう（当該本人であることを確認できていることが前提となる。）。\nまた、「本人の同意を得（る）」とは、本人の承諾する旨の意思表示を当該個人情報取扱事業者が認識することをいい、事業の性質及び個人情報の取扱状況に応じ、本人が同意に係る判断を行うために必要と考えられる合理的かつ適切な方法によらなければならない。\nなお、個人情報の取扱いに関して同意したことによって生ずる結果について、未成年者、成年被後見人、被保佐人及び被補助人が判断できる能力を有していないなどの場合は、親権者や法定代理人等から同意を得る必要がある。",
+   "text": "「本人の同意」は、事業者によって示された取扱方法で取り扱われることを承諾する旨の意思表示をいう。同意を得るには、事業の性質及び取扱状況に応じ、本人が同意に係る判断を行うために必要と考えられる合理的かつ適切な方法によらなければならない。"
+  },
+  {
+   "id": "jp-ppc-qa-5-7",
+   "inst": "jp-ppc-qa",
+   "cite": "Q5-7",
+   "title": "従業者を対象とするモニタリングの留意点",
+   "axes": [
+    "consent",
+    "minor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "Ａ５－７\n個人データの取扱いに関する従業者の監督、その他安全管理措置の一環として従業者を対象とするビデオ及びオンラインによるモニタリングを実施する場合は、次のような点に留意することが考えられます。なお、モニタリングに関して、個人情報の取扱いに係る重要事項等を定めるときは、あらかじめ労働組合等に通知し必要に応じて協議を行うことが望ましく、また、その重要事項等を定めたときは、従業者に周知することが望ましいと考えられます。\n○モニタリングの目的をあらかじめ特定した上で、社内規程等に定め、従業者に明示すること\n○モニタリングの実施に関する責任者及びその権限を定めること\n○あらかじめモニタリングの実施に関するルールを策定し、その内容を運用者に徹底すること\n○モニタリングがあらかじめ定めたルールに従って適正に行われているか、確認を行うこと",
+   "text": "従業者を対象とするビデオ・オンラインのモニタリングでは、目的の事前特定と社内規程への明記・明示、責任者と権限の設定、ルールの策定と運用者への徹底、ルール遵守の確認に留意する。重要事項を定めるときは労働組合等への事前通知と協議、従業者への周知が望ましい。"
+  },
+  {
+   "id": "jp-ppc-qa-5-2",
+   "inst": "jp-ppc-qa",
+   "cite": "Q5-2・Q5-3",
+   "title": "個人情報の廃棄時期と「遅滞なく消去する」の意味",
+   "axes": [
+    "erase"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "Ａ５－２\n個人情報保護法では、個人情報の保存期間や廃棄すべき時期について規定していません。もっとも、個人情報取扱事業者は、その取扱いに係る個人データを利用する必要がなくなったときは、当該個人データを遅滞なく消去するよう努めなければなりません（法第22条）。\nＡ５－３\n「遅滞なく」が示す具体的な期間は、個人データの取扱状況等により異なり得ますが、業務の遂行上の必要性や引き続き当該個人データを保管した場合の影響等も勘案し、必要以上に長期にわたることのないようにする必要があると解されます。他方で、事業者のデータ管理のサイクル等、実務上の都合に配慮することは認められます。",
+   "text": "個人情報保護法は保存期間や廃棄時期を定めていない。利用する必要がなくなった個人データは遅滞なく消去するよう努めなければならない（22条、努力義務）。「遅滞なく」の期間は取扱状況により異なり得るが、必要以上に長期にならないようにする必要がある。"
+  },
+  {
+   "id": "jp-ppc-qa-4-18",
+   "inst": "jp-ppc-qa",
+   "cite": "Q4-18",
+   "title": "私立学校等が名簿を作成・配布する場合",
+   "axes": [
+    "consent",
+    "vendor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "full": "Ａ４－18\n私立学校、自治会・町内会、同窓会、PTA等は本人に対し利用目的を明示した上で、個人情報を取得し、名簿を作成することが可能です。名簿を配布するなど、本人以外の者に個人データを提供する場合には、原則として、本人の同意を得る必要があります。\n例えば、掲載されている全員に配布する名簿を作成し、クラス内で配布するなど利用目的及び提供先を明示し、同意の上で所定の用紙に個人情報を記入・提出してもらう方法などが考えられます。",
+   "text": "私立学校等は利用目的を明示して個人情報を取得し名簿を作成できる。名簿の配布など本人以外への提供には原則として本人の同意を要する。利用目的と提供先を明示し、同意の上で所定の用紙に記入・提出してもらう方法が考えられる。"
+  },
+  {
+   "id": "jp-ppc-genai-alert",
+   "inst": "jp-ppc-genai",
+   "cite": "別添1",
+   "title": "生成AIサービスの利用に関する注意喚起等",
+   "axes": [
+    "vendor",
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "text": "個人情報取扱事業者が個人情報を含むプロンプトを入力する場合は、特定された利用目的を達成するために必要な範囲内であることを十分に確認すること、本人の同意なく個人データを入力しそれが応答の出力以外の目的で取り扱われる場合は法違反となるおそれがあるため、提供事業者が個人データを機械学習に利用しないこと等を十分に確認することを求める。行政機関等には、利用目的のための必要最小限の利用又は提供であることの確認等を求める。"
+  },
+  {
+   "id": "jp-mext-ryuiji-kokuritsu",
+   "inst": "jp-mext-ryuiji",
+   "cite": "国立学校編",
+   "title": "国立大学法人が児童生徒の教育データを取り扱う場合の留意事項",
+   "axes": [
+    "consent",
+    "vendor",
+    "erase",
+    "minor"
+   ],
+   "status": "partial",
+   "verified": false,
+   "src": "https://www.mext.go.jp/content/20260423-mxt_syoto01-000028144_02.pdf",
+   "text": "国立大学法人（附属学校）には、個人情報等の取扱いについては個人情報保護法第4章（民間規律）が、開示・訂正・利用停止等と個人情報ファイル簿（75条のみ）については第5章（公的規律）が適用されると整理する。教育データの利活用のすべての場合に児童生徒や保護者の同意が必要なわけではないとしつつ、学校教育の性質上、全児童生徒に対し同意書を必須の提出物とする場合等には注意を促す。民間事業者への委託では、取得したデータを事業者自身のマーケティング等に利用する旨が契約に記載されていないかの確認を求め、委託の範囲外で作成した統計情報を委託先が自社のために用いることはできないとする。保存期間については、利用目的の達成に必要な範囲での規則（卒業後〇か月等）を定めることを求める。"
+  },
+  {
+   "id": "eu-edpb-consent-imbalance",
+   "inst": "eu-edpb-consent",
+   "cite": "paras 16–24",
+   "title": "Imbalance of power（力の不均衡）",
+   "axes": [
+    "consent",
+    "minor"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "text": "公的機関が管理者である場合は明らかな力の不均衡が生じることが多く、公的機関が同意に依拠することは考えにくい（16項）が、同意が全面的に排除されるわけではない（17項）。例4（20項）は、公立学校が印刷物の学生誌に学生の写真を使うために同意を求める場面で、教育やサービスを拒まれない限り真の選択でありうるとする。雇用関係では、従業員が使用者の同意の求めに自由に応じることは考えにくく、使用者が同意に依拠することは問題があるとする（21〜23項）。"
+  },
+  {
+   "id": "eu-edpb-consent-granularity",
+   "inst": "eu-edpb-consent",
+   "cite": "paras 25–45",
+   "title": "Conditionality / Granularity（条件付け・粒度）",
+   "axes": [
+    "consent"
+   ],
+   "status": "explicit",
+   "verified": true,
+   "text": "同意を契約条件と抱き合わせること、又はサービスの提供を必要のない取扱いへの同意に条件付けることは強く望ましくなく、同意は自由でないと推定される（26項）。取扱いが契約の履行に本当に必要なら、同意は適切な法的根拠ではない（31項）。複数の目的がある場合、データ主体はどの目的を受け入れるかを自由に選べるべきであり（42項）、異なる取扱いに個別の同意を与えられない場合は自由でないと推定される（43〜44項）。"
   }
  ],
  "glossary": [
@@ -4446,6 +4951,50 @@ window.DB = {
     "material"
    ],
    "order": 2
+  },
+  {
+   "id": "g-在学契約",
+   "cat": "jp",
+   "term": "在学契約",
+   "reading": "ざいがくけいやく",
+   "en": "",
+   "def": "大学と学生との間の契約。最高裁は、教育役務の提供及び教育施設等の利用と対価の支払を中核的な要素とし、大学の包括的な指導・規律に服するという要素も有する有償双務契約としての私法上の無名契約であるとし、消費者契約法上の消費者契約に当たるとした（最二小判平成18年11月27日民集60巻9号3437頁）。",
+   "refs": [
+    "jp-shohisha-10"
+   ],
+   "axes": [
+    "private",
+    "consent"
+   ]
+  },
+  {
+   "id": "g-定型約款",
+   "cat": "jp",
+   "term": "定型約款",
+   "reading": "ていけいやっかん",
+   "en": "",
+   "def": "定型取引（特定の者が不特定多数の者を相手方として行う取引であって、内容の全部又は一部が画一的であることが双方にとって合理的なもの）において、契約の内容とすることを目的としてその特定の者により準備された条項の総体（民法548条の2第1項）。相手方の利益を一方的に害する条項は合意しなかったものとみなされる（同条2項）。",
+   "refs": [
+    "jp-minpo-548-2"
+   ],
+   "axes": [
+    "private",
+    "consent"
+   ]
+  },
+  {
+   "id": "g-適法性根拠",
+   "cat": "eu",
+   "term": "適法性根拠",
+   "reading": "てきほうせいこんきょ",
+   "en": "lawful basis / legal ground",
+   "def": "GDPR 6条1項が定める、個人データの取扱いを適法とする六つの根拠（同意、契約の履行、法的義務、生命に関する利益、公共の利益・公的権限、正当な利益）。いずれかに当たらない取扱いは違法となる。日本の個人情報保護法にはこれに相当する一般的な仕組みがなく、利用目的の特定とその範囲内での取扱いを基本とし、第三者提供に原則として本人の同意を求める。",
+   "refs": [
+    "eu-gdpr-6-1"
+   ],
+   "axes": [
+    "consent"
+   ]
   }
  ],
  "cases": [
@@ -5255,6 +5804,111 @@ window.DB = {
     "jp-copyright-35"
    ],
    "order": 23
+  },
+  {
+   "id": "c-jp-gakuno",
+   "order": 24,
+   "jur": "jp",
+   "court": "最高裁判所第二小法廷",
+   "date": "2006-11-27",
+   "dateJa": "平成18年11月27日",
+   "docket": "平成17年(受)第1158号",
+   "name": "不当利得返還請求事件（学納金返還訴訟）",
+   "reporters": "民集60巻9号3437頁",
+   "refLaws": "民法第3編第2章，学校教育法52条，消費者契約法2条3項，9条1号ほか",
+   "below": "原審：東京高判平成17年3月10日（平成16年(ネ)第2715号）",
+   "holding": "大学と当該大学の学生との間で締結される在学契約は，大学が学生に対して，講義，実習及び実験等の教育活動を実施するという方法で，大学の目的にかなった教育役務を提供するとともに，これに必要な教育施設等を利用させる義務を負い，他方，学生が大学に対して，これらに対する対価を支払う義務を負うことを中核的な要素とするものであり，学生が部分社会を形成する組織体である大学の構成員としての学生の身分，地位を取得，保持し，大学の包括的な指導，規律に服するという要素も有し，教育法規や教育の理念によって規律されることが予定されている有償双務契約としての性質を有する私法上の無名契約である。（裁判要旨1）／大学の入学試験の合格者と当該大学との間の在学契約又はその予約は，消費者契約法２条３項所定の消費者契約に該当する。（裁判要旨7）",
+   "holdingSrc": "official",
+   "points": [
+    "在学契約を有償双務契約としての私法上の無名契約と性質決定し，教育役務の提供と対価の支払を中核的な要素としつつ，大学の包括的な指導・規律に服するという要素も併有するとした。",
+    "在学契約（又はその予約）は消費者契約法2条3項の消費者契約に当たるとした。したがって在学契約の条項は消費者契約法の審査に服しうる。",
+    "同日に同種の学納金返還事件の判決が複数言い渡されている（平成16年(受)第2117号・民集60巻9号3732頁は特約の公序良俗違反を否定）。"
+   ],
+   "srcs": [
+    {
+     "label": "裁判所 裁判例検索（詳細）",
+     "url": "https://www.courts.go.jp/hanrei/33837/detail2/index.html"
+    },
+    {
+     "label": "同日判決 平成16年(受)第2117号（詳細）",
+     "url": "https://www.courts.go.jp/hanrei/33841/detail2/index.html"
+    }
+   ],
+   "axes": [
+    "private",
+    "consent",
+    "minor"
+   ],
+   "refs": [
+    "jp-shohisha-10",
+    "jp-minpo-548-2"
+   ]
+  },
+  {
+   "id": "c-jp-benesse",
+   "order": 25,
+   "jur": "jp",
+   "court": "最高裁判所第二小法廷",
+   "date": "2017-10-23",
+   "dateJa": "平成29年10月23日",
+   "docket": "平成28年(受)第1892号",
+   "name": "損害賠償請求事件（ベネッセ顧客情報漏えい）",
+   "reporters": "（裁判所ウェブサイト掲載。判例集等の登載は未確認）",
+   "refLaws": "民法709条，710条",
+   "below": "原審：大阪高判平成28年6月29日（平成28年(ネ)第37号）",
+   "holding": "個人情報の漏えいを理由とする損害賠償請求訴訟における損害に関する原審の判断に審理不尽の違法があるとされた事例。",
+   "holdingSrc": "official",
+   "points": [
+    "通信教育事業者の委託先の元従業員が顧客データを持ち出して名簿業者に売却した事案で，未成年の子の氏名・性別・生年月日・郵便番号・住所・電話番号及び保護者の氏名が漏えいした。",
+    "漏えいした個人情報はプライバシーに係る情報として法的保護の対象となり，漏えいによってプライバシーが侵害されたとした。",
+    "迷惑行為や財産的損害など不快感・不安を超える損害の主張立証がないとして請求を棄却した原審について，プライバシー侵害による精神的損害の有無・程度を十分に審理しなかった違法があるとして破棄差戻しとした。"
+   ],
+   "srcs": [
+    {
+     "label": "裁判所 裁判例検索（詳細）",
+     "url": "https://www.courts.go.jp/hanrei/87154/detail2/index.html"
+    },
+    {
+     "label": "全文PDF",
+     "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-87154.pdf"
+    }
+   ],
+   "axes": [
+    "private",
+    "vendor",
+    "minor"
+   ],
+   "refs": []
+  },
+  {
+   "id": "c-jp-juki",
+   "order": 26,
+   "jur": "jp",
+   "court": "最高裁判所第一小法廷",
+   "date": "2008-03-06",
+   "dateJa": "平成20年3月6日",
+   "docket": "平成19年(オ)第403号",
+   "name": "損害賠償請求事件（住基ネット訴訟）",
+   "reporters": "民集62巻3号665頁",
+   "refLaws": "憲法13条，住民基本台帳法30条の5第1項，30条の6，30条の7ほか",
+   "below": "原審：大阪高判平成18年11月30日（平成16年(ネ)第1089号）",
+   "holding": "住民基本台帳ネットワークシステムにより行政機関が住民の本人確認情報を収集，管理又は利用する行為は，当該住民がこれに同意していないとしても，憲法１３条の保障する個人に関する情報をみだりに第三者に開示又は公表されない自由を侵害するものではない。",
+   "holdingSrc": "official",
+   "points": [
+    "本人の同意がなくても，行政機関による情報の収集・管理・利用が直ちに憲法13条に反するものではないとした。",
+    "同意の有無ではなく，システムの構造（情報の性質，法令上の根拠と目的の範囲，目的外利用・漏えいの具体的危険の有無）を審査する枠組みをとる。"
+   ],
+   "srcs": [
+    {
+     "label": "裁判所 裁判例検索（詳細）",
+     "url": "https://www.courts.go.jp/hanrei/35933/detail2/index.html"
+    }
+   ],
+   "axes": [
+    "private",
+    "consent"
+   ],
+   "refs": []
   }
  ],
  "studies": [
@@ -6150,6 +6804,62 @@ window.DB = {
    ],
    "refs": [],
    "order": 49
+  },
+  {
+   "id": "s-digital-overseas2025",
+   "order": 50,
+   "kind": "調査報告書",
+   "authors": "西村あさひ法律事務所・外国法共同事業（デジタル庁委託）",
+   "title": "令和6年度データ利活用に係る欧米等の海外の法制度等に関する調査研究報告書",
+   "venue": "デジタル庁",
+   "year": "2025",
+   "date": "2025-03-28",
+   "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/82a1ea56-128f-4cf6-bbd5-9ef6d4b7bafc/86c511da/20250618_data_utilization_overseas_legal_frameworks.pdf",
+   "note": "EU（オープンデータ指令・DGA・データ法・EHDS・GDPR等）、英国、オーストラリア、米国（FERPAを含む）のデータ利活用法制を調査し、各制度について日本法との比較と示唆を付す。FERPAについては、EdTech事業者への提供が学校関係者の例外によって行われることへの批判を紹介し、日本の第三者提供規制の見直しに際してFERPAの開示規定を参照する可能性を指摘する。GDPRについては、日本法では適法性根拠が求められず、第三者提供には原則として本人同意を要する点を対比する。",
+   "axes": [
+    "vendor",
+    "consent",
+    "infra"
+   ],
+   "refs": [
+    "us-ferpa-official",
+    "eu-gdpr-6-1",
+    "eu-dga-3-2"
+   ]
+  },
+  {
+   "id": "s-solove2013",
+   "order": 51,
+   "kind": "学術論文",
+   "authors": "Daniel J. Solove",
+   "title": "Introduction: Privacy Self-Management and the Consent Dilemma",
+   "venue": "Harvard Law Review, Vol. 126, No. 7",
+   "year": "2013",
+   "pages": "1880―1903",
+   "url": "https://harvardlawreview.org/print/vol-126/introduction-privacy-self-management-and-the-consent-dilemma/",
+   "note": "通知・アクセス・同意の権利によって本人が自らデータを管理する「プライバシーの自己管理」の枠組みは、認知上の問題と構造上の問題（主体の多さ、集積による害、将来の利用の見通しにくさ）のために意味のある統制を与えないと論じ、同意に過度に依存しない規律の方向を提案する。",
+   "axes": [
+    "consent"
+   ],
+   "refs": []
+  },
+  {
+   "id": "s-slade2013",
+   "order": 52,
+   "kind": "学術論文",
+   "authors": "Sharon Slade and Paul Prinsloo",
+   "title": "Learning Analytics: Ethical Issues and Dilemmas",
+   "venue": "American Behavioral Scientist, Vol. 57, No. 10",
+   "year": "2013",
+   "pages": "1510―1529",
+   "doi": "10.1177/0002764213479366",
+   "url": "https://doi.org/10.1177/0002764213479366",
+   "note": "学習分析の倫理的課題として、データの所在と解釈、インフォームド・コンセント、プライバシーと非識別化、データの分類と管理を挙げ、社会批判的な立場から高等教育機関が文脈に応じて対応するための六つの原則を提案する。",
+   "axes": [
+    "consent",
+    "eddata"
+   ],
+   "refs": []
   }
  ],
  "biblio": [
