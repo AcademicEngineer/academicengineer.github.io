@@ -592,6 +592,22 @@ window.DB = {
    "name": "欧州スキル・データスペース（DS4Skills）",
    "full": "Data Space for Skills（DS4Skills）。デジタル・ヨーロッパ・プログラムの準備事業（DIGITALEUROPE が主導）。Blueprint for a European Data Space for Skills & Employment（2024年1月30日公表）と，展開事業の公募 DIGITAL-2024-CLOUD-DATA-06-SKILLS",
    "src": "https://skillsdataspace-blueprint.eu/"
+  },
+  {
+   "id": "eu-edpb-research",
+   "jur": "eu",
+   "kind": "ガイドライン",
+   "name": "EDPB 科学的研究ガイドライン（1/2026）",
+   "full": "European Data Protection Board, Guidelines 1/2026 on processing of personal data for scientific research purposes, adopted on 15 April 2026（意見募集版。意見募集は2026年6月25日締切。確定版は2026年12月11日時点で未確認）",
+   "src": "https://www.edpb.europa.eu/system/files/2026-04/edpb_guidelines_202601_scientificresearch_en.pdf"
+  },
+  {
+   "id": "jp-rodo-shishin",
+   "jur": "jp",
+   "kind": "行政文書",
+   "name": "労働者の個人情報保護に関する行動指針",
+   "full": "労働省「労働者の個人情報保護に関する行動指針」（平成12年12月20日）。厚生労働省は，個人情報保護法の制定・施行前に研究会の考え方を取りまとめたものであるとして，現在は別の指針の参照を案内している",
+   "src": "https://www.mhlw.go.jp/www2/kisya/daijin/20001220_01_d/20001220_01_d_shishin.html"
   }
  ],
  "axes": [
@@ -1383,9 +1399,10 @@ window.DB = {
    "refs": [
     "jp-ppc-gl-2-16",
     "jp-ppc-gl-3-1-1",
-    "jp-ppc-qa-4-18"
+    "jp-ppc-qa-4-18",
+    "jp-rodo-shishin-1"
    ],
-   "summary": "同意の有効性に関する一般規定がない。在学関係に固有の規律もなく、ガイドラインとQ&Aで処理される。ガイドライン通則編2-16は同意を「示された取扱方法」への承諾とし、判断に必要な合理的かつ適切な方法によることを求めるが、任意性には触れない。3-1-1は、行動・関心等を分析する場合には本人が予測・想定できる程度に利用目的を特定しなければならないとする。",
+   "summary": "同意の有効性に関する一般規定がない。在学関係に固有の規律もなく、ガイドラインとQ&Aで処理される。ガイドライン通則編2-16は同意を「示された取扱方法」への承諾とし、判断に必要な合理的かつ適切な方法によることを求めるが、任意性には触れない。3-1-1は、行動・関心等を分析する場合には本人が予測・想定できる程度に利用目的を特定しなければならないとする。労働の分野では，個人情報保護法の制定前の行動指針（平成12年）が，モニタリングについて同意ではなく事前の通知，結果のみに基づく決定の禁止及び労働組合等との協議を求めていた。",
    "verified": false
   },
   {
@@ -1399,9 +1416,10 @@ window.DB = {
     "eu-gdpr-r43",
     "eu-gdpr-7",
     "eu-edpb-consent-imbalance",
-    "eu-edpb-consent-granularity"
+    "eu-edpb-consent-granularity",
+    "eu-edpb-research-3"
    ],
-   "summary": "4条(11)が同意を「自由に与えられた」ものと定義し、7条4項が条件性を戒める。前文43は公的機関との関係など明らかな不均衡がある場合、同意は有効な法的根拠にならないとする。EDPBの同意ガイドラインは、公立学校が学生に同意を求める例を挙げ、教育やサービスを拒まれない限りで真の選択たりうるとする。"
+   "summary": "4条(11)が同意を「自由に与えられた」ものと定義し、7条4項が条件性を戒める。前文43は公的機関との関係など明らかな不均衡がある場合、同意は有効な法的根拠にならないとする。EDPBの同意ガイドラインは、公立学校が学生に同意を求める例を挙げ、教育やサービスを拒まれない限りで真の選択たりうるとする。同ガイドラインは，力の不均衡がある場合の同意の例として生徒を挙げ，包括的な同意を目的の特定を避けるために用いてはならないとする。"
   },
   {
    "axis": "consent",
@@ -1459,9 +1477,11 @@ window.DB = {
     "eu-gdpr-9",
     "eu-opendata-research",
     "eu-dataact-21",
-    "eu-omnibus-gdpr"
+    "eu-omnibus-gdpr",
+    "eu-edpb-research-1",
+    "eu-edpb-research-2"
    ],
-   "summary": "5条1項(b)が研究目的の追加処理を目的外としないとし、89条が保障措置を要求、9条2項(j)が特別カテゴリの例外を置く。"
+   "summary": "5条1項(b)が研究目的の追加処理を目的外としないとし、89条が保障措置を要求、9条2項(j)が特別カテゴリの例外を置く。EDPB Guidelines 1/2026（意見募集版）は，科学的研究を六つの指標で判断し営利の目的を排除しないとしつつ，研究・統計目的の目的外の取扱いについて両立性を推定し，適法化根拠の確認と89条1項の保障措置を別に求める。"
   },
   {
    "axis": "academic",
@@ -4192,6 +4212,62 @@ window.DB = {
    "verified": true,
    "full": "【HaDEA「Data Space for Skills (deployment)」公募ページ】\n\nReference: DIGITAL-2024-CLOUD-DATA-06-SKILLS\nStatus: Closed\nPublication date: 15 February 2024 / Deadline: 29 May 2024, 17:00 (CEST)\n\n\"The objective is to develop and deploy a secure and trusted data space for skills.\"\n\nExpected outcomes（抜粋）:\n\"Technical infrastructure for the deployment of the data space for skills;\"\n\"Data governance documentation, comprising a set of rules of legislative, administrative and contractual nature\"\n\"... with a particular emphasis on ethics, diversity and privacy.\"",
    "text": "スキル・データスペースの展開を目的とする公募（2024年）。成果物として，技術基盤のほか，立法・行政・契約上の規則からなるデータガバナンス文書を求める。ガバナンスは公募の成果物として作られ，分野別の法律は置かれていない。"
+  },
+  {
+   "id": "eu-edpb-research-1",
+   "inst": "eu-edpb-research",
+   "cite": "paras 9–12",
+   "title": "科学的研究の概念（六つの指標）",
+   "axes": [
+    "academic"
+   ],
+   "status": "partial",
+   "verified": true,
+   "full": "【EDPB Guidelines 1/2026（意見募集版）の要旨（WebFetch による抽出。逐語ではない）】\n\npara 9：科学的研究の概念は通常の意味を超えて広げてはならず，真に科学的な研究のみが対象となる。\npara 10：研究は営利の目的で行われ得る。\npara 11：六つの指標 (i) 方法論的な手順，(ii) 倫理基準，(iii) 検証可能性と透明性，(iv) 自律性と独立性，(v) 研究目的（商業的な利益は研究目的を排除しない），(vi) 既存の知識に加える可能性。\npara 12：すべての指標を満たせば科学的研究と推定され，満たさない場合は管理者がなぜ科学的研究に当たるかを説明しなければならない。\n例2（生成AIの偏りの研究）は科学的研究に当たり，例3（小売の販売分析）は当たらない。",
+   "text": "科学的研究に当たるかを六つの指標で判断し，営利の目的であることは研究目的を排除しないとする。"
+  },
+  {
+   "id": "eu-edpb-research-2",
+   "inst": "eu-edpb-research",
+   "cite": "paras 19–24",
+   "title": "両立性の推定と適法化根拠",
+   "axes": [
+    "stat",
+    "academic",
+    "purpose"
+   ],
+   "status": "partial",
+   "verified": true,
+   "full": "【同（要旨）】\n\npara 19：科学的研究のための目的外の取扱いは当初の目的と両立すると推定され，6条4項の両立性の判断を要しない（目的が科学的でない場合は判断を要する）。注30：89条1項の保障措置はなお適用される。注31：公共の利益における保存，歴史的研究及び統計目的も推定の対象となる。\nparas 21–22：適法化根拠の確認はなお必要。当初の根拠を再利用できることが多いが，当初の根拠が同意又は法的義務である場合は常にはできない。\npara 24：特別類型のデータについては9条2項の例外を特定しなければならない。",
+   "text": "研究（及び統計）目的の目的外の取扱いは当初の目的と両立すると推定されるが，適法化根拠の確認と89条1項の保障措置は別に必要であるとする。"
+  },
+  {
+   "id": "eu-edpb-research-3",
+   "inst": "eu-edpb-research",
+   "cite": "paras 36, 40–51",
+   "title": "同意（力の不均衡と包括的な同意）",
+   "axes": [
+    "consent",
+    "minor"
+   ],
+   "status": "partial",
+   "verified": true,
+   "full": "【同（要旨）】\n\npara 36：力の不均衡がある場合の同意には問題があり，例として受刑者，生徒（pupils），失業者等を挙げる。疑わしい場合には同意に依拠すべきでない。\npara 40：研究目的を十分に特定できない場合には，追加の保障措置の下で包括的な同意を用い得る（前文33）。\npara 44：包括的な同意を目的の特定を避けるために用いてはならず，「科学的研究」と述べるだけでは足りない。\nparas 48–49：包括的な同意の保障措置（詳細な情報，監督機関，期間の限定）。paras 41, 51：段階ごとの同意（dynamic consent）。",
+   "text": "力の不均衡がある場合の同意の例として生徒を挙げ，包括的な同意を目的の特定を避けるために用いてはならないとする。"
+  },
+  {
+   "id": "jp-rodo-shishin-1",
+   "inst": "jp-rodo-shishin",
+   "cite": "第2の6(4)〜(6)，第4の1",
+   "title": "職場のモニタリング",
+   "axes": [
+    "consent",
+    "auto"
+   ],
+   "status": "partial",
+   "verified": true,
+   "full": "【労働者の個人情報保護に関する行動指針（平成12年12月）の要旨（WebFetch による要約。逐語ではない）】\n\n第2の6(4)：ビデオカメラやコンピュータ等によるモニタリングを行う場合，使用者は実施の理由，時間帯，収集される情報の内容等を事前に労働者に通知し，個人情報の保護に関する権利を侵害しないよう配慮する（法令に定めがある場合，犯罪その他の重要な不正行為があると認めるに足りる相当の理由がある場合を除く）。\n(5)：常時のモニタリングは，労働者の健康・安全の確保又は業務上の財産の保全に必要な場合に限る。\n(6)：原則として，コンピュータ等による自動処理やモニタリングの結果のみに基づいて労働者を評価し，又は雇用上の決定を行ってはならない。\n第4の1：モニタリング等の導入時には，原則として労働組合等に事前に通知し，必要に応じて協議する。",
+   "text": "職場のモニタリングについて，事前の通知，常時のモニタリングの限定，結果のみに基づく評価・雇用上の決定の原則禁止，導入時の労働組合等への通知と協議を求めていた（現行の指針ではない）。"
   }
  ],
  "glossary": [
@@ -5961,7 +6037,7 @@ window.DB = {
    "dateJa": "平成29年10月23日",
    "docket": "平成28年(受)第1892号",
    "name": "損害賠償請求事件（ベネッセ顧客情報漏えい）",
-   "reporters": "（裁判所ウェブサイト掲載。判例集等の登載は未確認）",
+   "reporters": "判時2351号7頁，判タ1442号46頁（民集登載なし）",
    "refLaws": "民法709条，710条",
    "below": "原審：大阪高判平成28年6月29日（平成28年(ネ)第37号）",
    "holding": "個人情報の漏えいを理由とする損害賠償請求訴訟における損害に関する原審の判断に審理不尽の違法があるとされた事例。",
